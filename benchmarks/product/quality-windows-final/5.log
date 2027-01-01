@@ -1,0 +1,8 @@
+fuzz: elapsed: 1s, gathering baseline coverage: 0/66 completed
+fuzz: elapsed: 1s, gathering baseline coverage: 66/66 completed, now fuzzing with 2 workers
+fuzz: elapsed: 4s, execs: 14681 (4893/sec), new interesting: 2 (total: 68)
+fuzz: elapsed: 7s, execs: 14681 (0/sec), new interesting: 2 (total: 68)
+fuzz: elapsed: 7s, execs: 14681 (0/sec), new interesting: 2 (total: 68)
+PASS
+ok  	github.com/trungvt1108/RunWitness/internal/parser	8.132s
+

@@ -1,0 +1,31 @@
+# Preparing the unsigned development build
+
+## Phase 4 disposition
+
+Keep unsigned 0.1.0-dev.4 locally. Positive forensic performance is NOT DEMONSTRATED and coverage targets remain unmet. Verify with python benchmarks/phase4/check.py and require release acceptance with python benchmarks/phase4/gates.py --require-rc. [Final gates](docs/research/phase4/final-gates.md).
+
+## Phase 3 decision
+
+Keep 0.1.0-dev.3 locally. G03 and G08 are partial, G16 awaits hosted authorization. See [gates](docs/research/phase3/final-gates.md). Build into a fresh folder with go run ./scripts/release NEW_DIRECTORY. Run python benchmarks/phase3/check.py and python benchmarks/phase3/gates.py --require-rc before promotion.
+
+## Phase 2 disposition
+
+**BLOCKED for a release candidate.** The current build is 0.1.0-dev.2. See the [acceptance decision](docs/FINAL-ACCEPTANCE-REPORT.vi.md), [remaining gates](docs/research/remaining-limitations.md) and [frozen candidate](benchmarks/phase2/v2/independent/candidate.json). The sequence below describes the original rehearsal. Build Phase 2 into a new directory with `go run ./scripts/release dist/local-dev2`. Use the executable measured with the collection to replay it. Do not reuse a v1 report directory for a new analysis. Checksums are unsigned, with no public tag or distribution channel for these artifacts.
+
+Run from a source checkout with a patched Go toolchain. The CLI release script writes five executables, a CycloneDX 1.5 dependency inventory and SHA256SUMS to a **new** directory. Build information excludes VCS metadata. Record the source tree digest separately when there is no commit.
+
+```sh
+go version
+go mod verify
+go test ./...
+go vet ./...
+go run ./scripts/checkdocs
+go run ./scripts/release dist/candidate
+cd dist/candidate
+sha256sum -c SHA256SUMS
+./runwitness-linux-amd64 demo
+```
+
+On Windows use `.\runwitness-windows-amd64.exe demo`. Compare `(Get-FileHash .\runwitness-windows-amd64.exe).Hash` with the independently retained release digest. For a source rebuild, first use a fresh destination. The [local build script](scripts/release/main.go) disables CGO and verifies embedded build metadata. Its SBOM covers Go modules and the Go runtime with a single common dependency list. It omits per-target OS libraries, build host packages and attestations.
+
+Windows amd64 and Linux amd64 ran locally. Linux arm64, macOS amd64 and macOS arm64 were cross-compiled. The manual [preparation workflow](.github/workflows/release.yml) uploads an unsigned artifact when explicitly dispatched on GitHub. No GitHub release or tag was created. Hosted CI, signature, reproducible provenance, live runner validation and clean native arm64/macOS installation remain pending. Keep the developer build private until the scope and privacy review is complete. See [acceptance](docs/FINAL-ACCEPTANCE-REPORT.vi.md).

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-count=1",
+    "-coverpkg=./...",
+    "-coverprofile=dist/phase4/coverage.out",
+    "./..."
+  ],
+  "exit": 0,
+  "seconds": 39.28949979999743,
+  "stdout": "ok  \tgithub.com/trungvt1108/RunWitness/benchmarks/perf\t2.683s\tcoverage: 0.0% of statements in ./...\n\tgithub.com/trungvt1108/RunWitness/cmd/runwitness\t\tcoverage: 0.0% of statements\n\tgithub.com/trungvt1108/RunWitness/dist/phase4-independent-contract\t\tcoverage: 0.0% of statements\nok  \tgithub.com/trungvt1108/RunWitness/incidents\t1.648s\tcoverage: 2.5% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t1.910s\tcoverage: 34.0% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t6.333s\tcoverage: 30.8% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/internal/cli\t7.509s\tcoverage: 43.6% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t2.690s\tcoverage: 44.7% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t1.579s\tcoverage: 3.4% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t2.301s\tcoverage: 9.7% of statements in ./...\n\tgithub.com/trungvt1108/RunWitness/internal/reporting\t\tcoverage: 0.0% of statements\nok  \tgithub.com/trungvt1108/RunWitness/lab\t2.657s\tcoverage: 11.3% of statements in ./...\n\tgithub.com/trungvt1108/RunWitness/lab/observations\t\tcoverage: 0.0% of statements\n\tgithub.com/trungvt1108/RunWitness/scripts/checkdocs\t\tcoverage: 0.0% of statements\nok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t3.351s\tcoverage: 32.0% of statements in ./...\n\tgithub.com/trungvt1108/RunWitness/scripts/release\t\tcoverage: 0.0% of statements\nok  \tgithub.com/trungvt1108/RunWitness/tests/integration\t19.792s\tcoverage: 0.1% of statements in ./...\nok  \tgithub.com/trungvt1108/RunWitness/tests/pilot\t1.466s\tcoverage: 0.0% of statements in ./...\n",
+  "stderr": ""
+}

@@ -1,0 +1,21 @@
+# Security reporting
+
+## Phase 4 evidence contract
+
+Plaintext log groups and API success alone cannot authenticate handler entry. Source-reported leads remain visible, while default forensic verdicts withhold unless their scoped evidence is sufficient. Conditional dispatch remains unverified. [Trust model](docs/research/phase4/evidence-trust-model.md) and [limits](docs/research/phase4/remaining-limitations.md) apply to dev.4.
+
+## Current assessment
+
+Dev.3 retains independent attribution defects. Runner-shaped text can mislead joins. The offline step projection requires stronger assumptions about service telemetry. See [limits](docs/research/phase3/remaining-limitations.md).
+
+## Incident use for the measured build
+
+**Development only.** Inspect [the assurance gaps](docs/research/remaining-limitations.md) before classifying exposure. Duplicate step labels and shared boundary timestamps can cause unsupported conclusions in either direction. Treat an alert as a reason to preserve evidence. Keep negative cases open when the label, timestamp, child workflow or scope is ambiguous. Logs from a hostile runner can be fabricated. Handler entry cannot establish secret access, exfiltration or successful completion.
+
+Keep a matching CLI and independently retained manifest digest for each case. Keep checkpoints, runner names, step names and workflow projections under the same access controls as the case. Read-only GitHub collection projects metadata and log events. Treat imported text as supplied observations. Use a fresh export path outside the bundle. Review the lab [oracle scope](lab/observations/main.go) before downloading logs. It reads public disposable job bytes into memory and emits only marker counts and opaque metadata.
+
+This development snapshot is under evaluation. The current development line receives fixes. Use an existing private maintainer channel or the repository's private vulnerability reporting form if the owner enables it. No public reporting inbox has been configured in this workspace. Keep private logs, case bundles, account details and credentials out of public issues. Provide tool and Go versions, platform, expected behavior, a minimal inert fixture and observed exit status.
+
+Run the CLI as an unprivileged user in a private directory. Use the read-only scope in the [investigation guide](docs/investigation-guide.md). Preserve independent references before sharing a snapshot. Review the [threat model](docs/security/threat-model.md), [retention policy](docs/security/privacy.md), [trust boundaries](docs/security/trust-boundaries.md) and [verification procedure](docs/security/evidence-integrity.md).
+
+The separate lab can dispatch real jobs after explicit opt-in. Review [lab safeguards](lab/README.md) before staging any experiment.

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunWitness manifest v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "tool": {
+      "type": "string"
+    },
+    "incident": {
+      "type": "string"
+    },
+    "files": {
+      "type": "object",
+      "properties": {
+        "source.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "incident.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "report.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "report.html": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "report.md": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "source.json",
+        "incident.json",
+        "report.json",
+        "report.html",
+        "report.md"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "version",
+    "tool",
+    "incident",
+    "files"
+  ],
+  "additionalProperties": false
+}

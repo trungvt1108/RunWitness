@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "transformations": [
+    {
+      "path": "benchmarks/phase2/v2/original-reports.zip!docs/development/environment.md",
+      "original_sha256": "36302b8ab5da0204af91ab417d544a269ae914ff125c4493d2b50d8f464d0497",
+      "public_sha256": "a306c15d620be3c6915bc93a519a6265c655f1e7a98067bbcae9f3a3e5d48158",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/phase2/v2/original-reports.zip",
+      "original_sha256": "69e323ae157cb924b5754d44a0c5636812676e887c439e252042fb9ae48f0ffe",
+      "public_sha256": "3874ffa9e410671605cd6ac259e93e76c3851e9e428f2164922cadc95bcc57ed",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/phase3/v3/snapshot/phase2.zip!benchmarks/phase2/v2/original-reports.zip!docs/development/environment.md",
+      "original_sha256": "36302b8ab5da0204af91ab417d544a269ae914ff125c4493d2b50d8f464d0497",
+      "public_sha256": "a306c15d620be3c6915bc93a519a6265c655f1e7a98067bbcae9f3a3e5d48158",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/phase3/v3/snapshot/phase2.zip!benchmarks/phase2/v2/original-reports.zip",
+      "original_sha256": "69e323ae157cb924b5754d44a0c5636812676e887c439e252042fb9ae48f0ffe",
+      "public_sha256": "3874ffa9e410671605cd6ac259e93e76c3851e9e428f2164922cadc95bcc57ed",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/phase3/v3/snapshot/phase2.zip!docs/development/environment.md",
+      "original_sha256": "36302b8ab5da0204af91ab417d544a269ae914ff125c4493d2b50d8f464d0497",
+      "public_sha256": "a306c15d620be3c6915bc93a519a6265c655f1e7a98067bbcae9f3a3e5d48158",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/phase3/v3/snapshot/phase2.zip",
+      "original_sha256": "a64f35e4af2af07ce38aa6974d875ab7ba08a851102811fdc59e58a64a66cbc5",
+      "public_sha256": "f8e6c947ad9ab373cb841c479ffe117b34d40d0a5d08d4d4b56919bc6ef7ca17",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/phase4/checks-final/install.json",
+      "original_sha256": "4f063fb8191ca4acc3c6f051db272907f20b24d3d007e66d570854039414caca",
+      "public_sha256": "f6eb461f8fc6152c9f71244001074838368556b09f5f38acd9dbe91a9030106c",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/product/install-windows.json",
+      "original_sha256": "db1a663dc655eccc97493f3a7d64eb9b7101af9934d6319ed9b7ea660fe12a86",
+      "public_sha256": "2c9cf867c22aa16437302625ab9ff76fb796d20f5e26fe7c99cd79721e54b629",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/product/linux.json",
+      "original_sha256": "3a7d3365fd5e0fd076c0b84818090e8bf164ba4ac3212483c22d97258c0ffb89",
+      "public_sha256": "6ea8e31fbdfaac2805b50a584dc897f7915e02bad2c1e3bce8ee30125b013536",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/product/quality-windows-final/checks.json",
+      "original_sha256": "9cb88a6fbc2e96d3d3ff100e31be8cd1201ff941dd02474e26ffabcfd835dfa3",
+      "public_sha256": "5399b929fff7e6b7269d36c359482bc633a52c9db569297ff3660c1b5168ed7e",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/product/quality-windows/checks.json",
+      "original_sha256": "1cc0dbd5d3a0e2bfcf44bba0bbb6423b55e35b0ce3897da4c3463db87752d921",
+      "public_sha256": "aeab7edf1b63d48413bedfd61bf6373903c9bac64b67b14eee54c311704c0839",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "docs/development/environment.md",
+      "original_sha256": "36302b8ab5da0204af91ab417d544a269ae914ff125c4493d2b50d8f464d0497",
+      "public_sha256": "a306c15d620be3c6915bc93a519a6265c655f1e7a98067bbcae9f3a3e5d48158",
+      "reason": "Local host path metadata redaction; no verdict, label, oracle, normalized evidence or metric alteration."
+    },
+    {
+      "path": "benchmarks/product/check.py",
+      "original_sha256": "4f4c00078c24596dcb52ee43efce93edd7a94959aacc70b8936033fbb3b5c353",
+      "public_sha256": "e86571de7fbb2812c5f7e96bb07d64652fee172d58947dd00c2477e75992e185",
+      "reason": "Publication-only integrity adapter accepts explicitly pinned redacted metadata; scientific labels, detector and candidate sources unchanged."
+    },
+    {
+      "path": "benchmarks/product/preserve.py",
+      "original_sha256": "3d540e8b5016f57d4e9fba6197e2a43fcef2b8761939f15c7d46936ce86b4f64",
+      "public_sha256": "66b8748d3b8caf972859e8e399d21470400854f7510aa186eab68f1a622dc223",
+      "reason": "Publication-only integrity adapter accepts explicitly pinned redacted metadata; scientific labels, detector and candidate sources unchanged."
+    },
+    {
+      "path": "docs/research/phase4/final-report.vi.md",
+      "original_sha256": "6f2dc6f78e0c2a7f33885652fbd2c47803a2a55968ecfdbbd3678d993d8f48df",
+      "public_sha256": "7fab4195f2b8d405336440c9d2220dcee90291b4305f40159f40f426ec1ab74c",
+      "reason": "Publication link migration only; private local artifact destination replaced by explicit audit disposition. Metric/gate prose unchanged."
+    }
+  ]
+}

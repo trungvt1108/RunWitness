@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0-beta.1",
+  "benchmark_candidate": "35cf746f0c7c3bfadbba5eee3d8b0381a2859d17086537e53f0e95c0272782c6",
+  "build": "Go1.27.5,CGO_ENABLED=0,-trimpath,-buildvcs=false",
+  "signed": false,
+  "artifacts": [
+    {
+      "name": "sbom.cdx.json",
+      "sha256": "72d60dda3ec69a94f0ee067afd2793e99e9f20153663dd14b1342a9ed604516c"
+    },
+    {
+      "name": "runwitness-windows-amd64.exe",
+      "sha256": "35cf746f0c7c3bfadbba5eee3d8b0381a2859d17086537e53f0e95c0272782c6"
+    },
+    {
+      "name": "runwitness-linux-amd64",
+      "sha256": "b07dad5038d52085a203815f93909117487a8a7d139d99774f7ed6cbf8ce02e9"
+    },
+    {
+      "name": "runwitness-linux-arm64",
+      "sha256": "0c39d883b63f1fc6f44904d8c5f5cb3006e5b5d8a21ede8995b859a1f1ce1d48"
+    },
+    {
+      "name": "runwitness-darwin-amd64",
+      "sha256": "89eb8c3d96b49377e327b44508b48ee1f03c1ed7f24d031830bf0c2ea4401654"
+    },
+    {
+      "name": "runwitness-darwin-arm64",
+      "sha256": "aabe6514f27b9bcb232fdf62f02ae567d5949904ca197cd77e747bc4f08d0a7a"
+    }
+  ]
+}

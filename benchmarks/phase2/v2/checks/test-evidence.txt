@@ -1,0 +1,142 @@
+﻿=== RUN   TestVerdictTable
+--- PASS: TestVerdictTable (0.00s)
+=== RUN   TestAttributionCounterexamples
+=== RUN   TestAttributionCounterexamples/download_only
+=== RUN   TestAttributionCounterexamples/failed_setup
+=== RUN   TestAttributionCounterexamples/skipped
+=== RUN   TestAttributionCounterexamples/skipped_with_group
+=== RUN   TestAttributionCounterexamples/other_revision
+=== RUN   TestAttributionCounterexamples/two_resolutions
+=== RUN   TestAttributionCounterexamples/duplicate_group
+=== RUN   TestAttributionCounterexamples/outside_step
+=== RUN   TestAttributionCounterexamples/overlap
+=== RUN   TestAttributionCounterexamples/log_spoof
+=== RUN   TestAttributionCounterexamples/renamed
+=== RUN   TestAttributionCounterexamples/no_setup
+=== RUN   TestAttributionCounterexamples/unknown_outcome
+=== RUN   TestAttributionCounterexamples/unobserved
+=== RUN   TestAttributionCounterexamples/unavailable
+=== RUN   TestAttributionCounterexamples/parser
+=== RUN   TestAttributionCounterexamples/post_lookalike
+--- PASS: TestAttributionCounterexamples (0.01s)
+    --- PASS: TestAttributionCounterexamples/download_only (0.00s)
+    --- PASS: TestAttributionCounterexamples/failed_setup (0.00s)
+    --- PASS: TestAttributionCounterexamples/skipped (0.00s)
+    --- PASS: TestAttributionCounterexamples/skipped_with_group (0.00s)
+    --- PASS: TestAttributionCounterexamples/other_revision (0.00s)
+    --- PASS: TestAttributionCounterexamples/two_resolutions (0.00s)
+    --- PASS: TestAttributionCounterexamples/duplicate_group (0.00s)
+    --- PASS: TestAttributionCounterexamples/outside_step (0.00s)
+    --- PASS: TestAttributionCounterexamples/overlap (0.00s)
+    --- PASS: TestAttributionCounterexamples/log_spoof (0.00s)
+    --- PASS: TestAttributionCounterexamples/renamed (0.00s)
+    --- PASS: TestAttributionCounterexamples/no_setup (0.00s)
+    --- PASS: TestAttributionCounterexamples/unknown_outcome (0.00s)
+    --- PASS: TestAttributionCounterexamples/unobserved (0.00s)
+    --- PASS: TestAttributionCounterexamples/unavailable (0.00s)
+    --- PASS: TestAttributionCounterexamples/parser (0.00s)
+    --- PASS: TestAttributionCounterexamples/post_lookalike (0.00s)
+=== RUN   TestLifecycleAndRepeatedSteps
+--- PASS: TestLifecycleAndRepeatedSteps (0.00s)
+=== RUN   TestComponentScope
+--- PASS: TestComponentScope (0.00s)
+=== RUN   TestCoverageAndEvidenceProperties
+--- PASS: TestCoverageAndEvidenceProperties (0.00s)
+=== RUN   TestEventOrderProperty
+--- PASS: TestEventOrderProperty (0.01s)
+=== RUN   TestRoundedAndExtraGroups
+--- PASS: TestRoundedAndExtraGroups (0.00s)
+=== RUN   TestTerminalEvidenceAndIndependentJob
+--- PASS: TestTerminalEvidenceAndIndependentJob (0.01s)
+PASS
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	1.978s
+=== RUN   TestArchives
+--- PASS: TestArchives (0.00s)
+=== RUN   TestRedirectBoundary
+--- PASS: TestRedirectBoundary (0.00s)
+=== RUN   TestStatusLedger
+=== RUN   TestStatusLedger/401
+=== RUN   TestStatusLedger/403
+=== RUN   TestStatusLedger/404
+=== RUN   TestStatusLedger/410
+=== RUN   TestStatusLedger/422
+=== RUN   TestStatusLedger/429
+=== RUN   TestStatusLedger/500
+=== RUN   TestStatusLedger/502
+=== RUN   TestStatusLedger/503
+=== RUN   TestStatusLedger/307
+=== RUN   TestStatusLedger/206
+=== RUN   TestStatusLedger/200
+--- PASS: TestStatusLedger (0.02s)
+    --- PASS: TestStatusLedger/401 (0.01s)
+    --- PASS: TestStatusLedger/403 (0.00s)
+    --- PASS: TestStatusLedger/404 (0.00s)
+    --- PASS: TestStatusLedger/410 (0.00s)
+    --- PASS: TestStatusLedger/422 (0.00s)
+    --- PASS: TestStatusLedger/429 (0.00s)
+    --- PASS: TestStatusLedger/500 (0.00s)
+    --- PASS: TestStatusLedger/502 (0.00s)
+    --- PASS: TestStatusLedger/503 (0.00s)
+    --- PASS: TestStatusLedger/307 (0.00s)
+    --- PASS: TestStatusLedger/206 (0.00s)
+    --- PASS: TestStatusLedger/200 (0.00s)
+=== RUN   TestPartialPagination
+=== RUN   TestPartialPagination/page2
+=== RUN   TestPartialPagination/duplicate
+=== RUN   TestPartialPagination/broken
+=== RUN   TestPartialPagination/null
+=== RUN   TestPartialPagination/oversize
+=== RUN   TestPartialPagination/truncated
+=== RUN   TestPartialPagination/invalid
+=== RUN   TestPartialPagination/limit
+--- PASS: TestPartialPagination (0.01s)
+    --- PASS: TestPartialPagination/page2 (0.00s)
+    --- PASS: TestPartialPagination/duplicate (0.00s)
+    --- PASS: TestPartialPagination/broken (0.00s)
+    --- PASS: TestPartialPagination/null (0.00s)
+    --- PASS: TestPartialPagination/oversize (0.00s)
+    --- PASS: TestPartialPagination/truncated (0.00s)
+    --- PASS: TestPartialPagination/invalid (0.00s)
+    --- PASS: TestPartialPagination/limit (0.00s)
+=== RUN   TestInventoryThroughBundle
+    collector_test.go:211: local REST fixture · 3 workers · 4 runs · first 17.4876ms / 39 calls · resume 16.859ms / 2 calls
+--- PASS: TestInventoryThroughBundle (0.15s)
+=== RUN   TestCancellation
+--- PASS: TestCancellation (0.03s)
+=== RUN   TestRerunWindowAndBudget
+--- PASS: TestRerunWindowAndBudget (0.05s)
+=== RUN   TestCacheCannotEraseGap
+--- PASS: TestCacheCannotEraseGap (0.00s)
+=== RUN   FuzzArchive
+=== RUN   FuzzArchive/seed#0
+--- PASS: FuzzArchive (0.00s)
+    --- PASS: FuzzArchive/seed#0 (0.00s)
+PASS
+ok  	github.com/trungvt1108/RunWitness/internal/collector	0.580s
+=== RUN   TestPrepare
+Dry run only. 10 dispatches, rotating through success, skip, failure, cancel, partial, full, matrix, reuse, composite, repeat, interrupt, revision. No requests sent.
+Prepared three workflows and a synthetic incident locally. Review before use.
+--- PASS: TestPrepare (0.01s)
+=== RUN   TestDispatchProtocolOffline
+Dispatched success run 1
+Dispatched skip run 2
+Dispatched failure run 3
+Dispatched cancel run 4
+Dispatched partial run 5
+Dispatched full run 6
+Dispatched matrix run 7
+Dispatched reuse run 8
+Dispatched composite run 9
+Dispatched repeat run 10
+--- PASS: TestDispatchProtocolOffline (0.01s)
+=== RUN   TestCheckObservations
+101 success    attempts=1 executions=1 download_verdicts=0 gaps=0 
+101 partial    attempts=1 executions=1 download_verdicts=0 gaps=0 attempt inventory mismatch
+--- PASS: TestCheckObservations (0.03s)
+=== RUN   TestDispatchTransportOffline
+--- PASS: TestDispatchTransportOffline (0.00s)
+=== RUN   TestDispatchRefusal
+--- PASS: TestDispatchRefusal (0.00s)
+PASS
+ok  	github.com/trungvt1108/RunWitness/lab	2.168s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]

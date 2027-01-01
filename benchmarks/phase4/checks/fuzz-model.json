@@ -1,0 +1,19 @@
+{
+  "command": [
+    "go",
+    "test",
+    "./internal/model",
+    "-run",
+    "^$",
+    "-fuzz",
+    "FuzzDecode",
+    "-fuzztime",
+    "10s",
+    "-parallel",
+    "2"
+  ],
+  "exit": 0,
+  "seconds": 27.810266100001172,
+  "stdout": "fuzz: elapsed: 1s, gathering baseline coverage: 0/132 completed\nfuzz: elapsed: 2s, gathering baseline coverage: 132/132 completed, now fuzzing with 2 workers\nfuzz: elapsed: 4s, execs: 7789 (2596/sec), new interesting: 4 (total: 136)\nfuzz: elapsed: 7s, execs: 7789 (0/sec), new interesting: 4 (total: 136)\nfuzz: elapsed: 10s, execs: 7789 (0/sec), new interesting: 4 (total: 136)\nfuzz: elapsed: 12s, execs: 7789 (0/sec), new interesting: 4 (total: 136)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t15.449s\n",
+  "stderr": ""
+}

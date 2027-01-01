@@ -1,0 +1,5 @@
+# Counterexample pilot
+
+Before the implementation, `go test -v ./tests/pilot` ran a minimal independent model on Windows. A retained download in the first attempt disappeared from the latest view (H1). A prepared action whose main step was skipped triggered the all-log proxy (H2). With the relevant log hidden, both searches returned false despite a latent execution (H3). An edit changed the digest relative to a separately held reference (H4). This establishes possibility in the model only. Real-world rates, runner attribution, rehashed reports and actual API behavior require separate experiments. See [protocol](experimental-protocol.md) and [competitors](competitor-analysis.md).
+
+[Runner preparation](https://github.com/actions/runner/blob/55f52e57985ab40b2bce0e5747564787525abaae/src/Runner.Worker/ActionManager.cs) emits the download message before acquisition. [Handler](https://github.com/actions/runner/blob/55f52e57985ab40b2bce0e5747564787525abaae/src/Runner.Worker/Handlers/Handler.cs) emits a group heading for repository actions. Both inspected 2026-12-30. This guided the requirement for separate setup, time and step observations.

@@ -1,0 +1,15 @@
+demo --output dist/final-smoke-a9034de8f11a493a984ed96579b350a9 --offline exit 0
+verify dist/final-smoke-a9034de8f11a493a984ed96579b350a9 --strict --digest 358756536e9677dd8d8934c145d3afb949cf38595b5af8e9bfdd2eb2797ce367 exit 0
+explain F-d45f2d36ace6c001 --bundle dist/final-smoke-a9034de8f11a493a984ed96579b350a9 exit 0
+coverage dist/final-smoke-a9034de8f11a493a984ed96579b350a9 exit 0
+gaps dist/final-smoke-a9034de8f11a493a984ed96579b350a9 exit 0
+report dist/final-smoke-a9034de8f11a493a984ed96579b350a9 exit 0
+export dist/final-smoke-a9034de8f11a493a984ed96579b350a9 --format html --output dist/final-smoke-a9034de8f11a493a984ed96579b350a9.html exit 0
+compare dist/final-smoke-a9034de8f11a493a984ed96579b350a9 dist/acceptance exit 0
+analyze dist/final-smoke-a9034de8f11a493a984ed96579b350a9 exit 3
+incidents validate benchmarks/samples/incident.json exit 0
+import benchmarks/samples/data.json --incident benchmarks/samples/incident.json --output dist/final-smoke-a9034de8f11a493a984ed96579b350a9-import exit 1
+verify dist/final-smoke-a9034de8f11a493a984ed96579b350a9-import --strict exit 0
+scan --repo case/demo --offline exit 5
+verify dist/final-smoke-a9034de8f11a493a984ed96579b350a9 --strict --digest 0000000000000000000000000000000000000000000000000000000000000000 exit 4
+doctor exit 0

@@ -1,0 +1,6 @@
+Unsigned candidate. Local checks only. Manifest digest belongs to the synthetic case.
+Windows reference e5143dd492249d65a36c676beb7bd514824ea63ddb8cd7046ad36391ddb0fb69
+Demo manifest 358756536e9677dd8d8934c145d3afb949cf38595b5af8e9bfdd2eb2797ce367
+Catalog verified on Windows with Get-FileHash
+20a3dc316fd69dc79fcc1194434012e2ec7d3d4d329924976adedd5510d43087  sbom.cdx.json e5143dd492249d65a36c676beb7bd514824ea63ddb8cd7046ad36391ddb0fb69  runwitness-windows-amd64.exe 563bc6ce5c4c52eebe3628d7df06bd12e10b01c8a54b7ec667617bd1cd865114  runwitness-linux-amd64 d8a9d2fb94e25cd95f6685165a1b76b1117b6b46de5459ef0d3a1c010843302f  runwitness-linux-arm64 db0c81b52c96a20a19189e5e35a648c5d7992a3496cf99563e9cd9bcbf1ae3d7  runwitness-darwin-amd64 6e42750f4eddd60e5e674c42f2e1d2cecfc2c751cfd9587b402bb4bc312a5c37  runwitness-darwin-arm64
+Re-extracted CLI archive. Offline Windows amd64 demo and anchored replay exit 0. Linux amd64 with networking disabled checked six hashes, accepted the Windows bundle and generated the same manifest. Exit 0.

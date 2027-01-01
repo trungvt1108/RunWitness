@@ -1,0 +1,72 @@
+[
+  {
+    "command": [
+      "go",
+      "install",
+      "-mod=readonly",
+      "-trimpath",
+      "-buildvcs=false",
+      "./cmd/runwitness"
+    ],
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "<TEMP>\\runwitness.exe",
+      "version"
+    ],
+    "code": 0,
+    "stdout": "runwitness 0.1.0-dev.4\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "<TEMP>\\runwitness.exe",
+      "doctor",
+      "--offline"
+    ],
+    "code": 0,
+    "stdout": "windows/amd64 \u00b7 6 incident definitions validated \u00b7 offline ready\nTry runwitness demo --offline. Collection needs Actions and Contents read access.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "<TEMP>\\runwitness.exe",
+      "demo",
+      "--offline",
+      "--output",
+      "fresh"
+    ],
+    "code": 0,
+    "stdout": "RunWitness  lab/example  \u00b7  synthetic  \u00b7  synthetic\nPOTENTIAL_EXPOSURE / CONFLICTING   7 gaps   0 requests\nIncident decision ABSTAIN  \u00b7  Target CONFLICTING  \u00b7  Job outcomes 5\nDirect source projection. API outcomes report service states. Plaintext and log digests cannot authenticate handler entry. No independent entry attestation is supplied.\nF-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_DOWNLOAD\n  REPORTED \u00b7 stage main \u00b7 step success \u00b7 Obtain an independently authenticated, attempt-bound entry receipt before asserting execution.\nF-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION\n  SKIPPED \u00b7 stage main \u00b7 step skipped \u00b7 Preserve remaining logs and review workflow permissions and independent audit records.\nF-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE\n  UNKNOWN \u00b7 stage main \u00b7 step success \u00b7 Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.\nF-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE\n  CONFLICTING \u00b7 stage main \u00b7 step success \u00b7 Compare the opposing observations with independently retained runner records.\n  gap  G-de4c85233b418f0f4242 step unverified_entry_source runs/1/attempts/1/jobs/100 UNRESOLVED\n  gap  G-42b6ff93ac9113965368 job inconsistent_step_timeline runs/1/attempts/2/jobs/101 UNRESOLVED\n  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED\n  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED\nUse gaps for the complete list.\n",
+    "stderr": "Synthetic demo \u00b7 earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the edited copy.\nManifest SHA-256 278ef533bbcc4ef97e004c048ff6e9d112fea5ef5266466d5273502dfd474d9a\n"
+  },
+  {
+    "command": [
+      "<TEMP>\\runwitness.exe",
+      "verify",
+      "fresh",
+      "--strict",
+      "--digest",
+      "278ef533bbcc4ef97e004c048ff6e9d112fea5ef5266466d5273502dfd474d9a"
+    ],
+    "code": 0,
+    "stdout": "trusted digest matched \u00b7 278ef533bbcc4ef97e004c048ff6e9d112fea5ef5266466d5273502dfd474d9a \u00b7 CONFLICTING\nUse --strict --digest with a hash retained independently of this directory.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "<TEMP>\\runwitness.exe",
+      "verify",
+      "fresh",
+      "--strict",
+      "--digest",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "code": 4,
+    "stdout": "",
+    "stderr": "runwitness: trusted manifest digest mismatch\n"
+  }
+]

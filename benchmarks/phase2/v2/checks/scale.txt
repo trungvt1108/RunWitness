@@ -1,0 +1,15 @@
+﻿=== RUN   TestScale
+    perf_test.go:47: runtime=go1.27.5 windows/amd64 GOMAXPROCS=16
+    perf_test.go:99: jobs=100 parse_ms=18.558 jobs_s=5388 analyze_ms=2.902 save_ms=126.785 verify_ms=252.862 alloc_bytes=21827864 max_sampled_heap=6621432 storage_bytes=998340
+    perf_test.go:99: jobs=1000 parse_ms=174.831 jobs_s=5720 analyze_ms=44.836 save_ms=311.584 verify_ms=909.751 alloc_bytes=227507048 max_sampled_heap=27354672 storage_bytes=9880517
+    perf_test.go:99: jobs=10000 parse_ms=903.191 jobs_s=11072 analyze_ms=240.954 save_ms=3614.629 verify_ms=5886.444 alloc_bytes=2250584128 max_sampled_heap=45059264 storage_bytes=99814386
+    perf_test.go:99: jobs=100000 parse_ms=5114.186 jobs_s=19553 analyze_ms=1478.817 save_ms=21131.241 verify_ms=33859.281 alloc_bytes=22666161480 max_sampled_heap=50384736 storage_bytes=1004107234
+--- PASS: TestScale (74.69s)
+goos: windows
+goarch: amd64
+pkg: github.com/trungvt1108/RunWitness/benchmarks/perf
+cpu: 12th Gen Intel(R) Core(TM) i7-12650H
+BenchmarkParse
+BenchmarkParse-16    	   25064	     47261 ns/op	   3.32 MB/s	    5120 B/op	      12 allocs/op
+PASS
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	78.408s

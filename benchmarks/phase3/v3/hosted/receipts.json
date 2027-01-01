@@ -1,0 +1,13 @@
+{
+  "requests": 298,
+  "wall_ms": 68049,
+  "code": 3,
+  "manifest": "fd948f59df8652fc693c51dc3d6a125f4175c367dbf5713d73ce3c9ca056965e",
+  "runs": 48,
+  "jobs": 320,
+  "same_projection_digests": true,
+  "repo": "trungvt1108/runwitness-lab",
+  "started": "2026-12-31T05:18:42Z",
+  "until": "2026-12-31T05:37:00Z",
+  "raw_retained": false
+}

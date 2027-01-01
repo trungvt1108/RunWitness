@@ -1,0 +1,43 @@
+# How to read a verdict
+
+Read each finding along three axes. `execution` describes a lifecycle step, `match` compares historical identity with one selected incident, and the report's `completeness` describes the investigation. A handler may have started and then failed. Some jobs may be missing even when another job has a positive finding.
+
+## From observations to a finding
+
+* **Declaration.** Match a job definition from the projected workflow to job metadata. An action reference or job name alone cannot establish execution. Named steps and matrix suffixes can help align the observations. Repeated or ambiguous labels can leave the mapping unresolved.
+* **Resolution and preparation.** The resolver looks for a timestamped repository download or immutable package source SHA associated with step 1, `Set up job`. A successful setup is also required for the `DOWNLOADED` state. This estimates successful preparation. The [runner code](https://github.com/actions/runner/blob/main/src/Runner.Worker/ActionManager.cs#L1123-L1138) prints a resolution before extraction and can reuse a cache.
+* **Execution.** The engine looks for a unique `Run` group inside a uniquely bounded step matching the declared action. It considers step metadata, conclusion, name and stage. A matched group supports observed handler entry. Step success, a printed SHA or a successful job alone is insufficient. Runner-shaped text is unauthenticated.
+* **Stages.** `Pre`, main and `Post` have distinct metadata. Keep skipped main steps separate from any visible pre stage. The [runner's handler](https://github.com/actions/runner/blob/main/src/Runner.Worker/Handlers/Handler.cs#L95-L134) can print only a generic cleanup line for post. Expect unresolved post attribution in that case.
+* **Identity.** Only an exact SHA for a verified component can establish an exact match. Component matching considers the repository and the action subdirectory. An omitted component path means the repository root. Reference matches can establish potential exposure. `window` uses step start, then attempt start, with run creation as a fallback only for the first attempt. Missing times can leave the window unknown. An exact match outside a published time interval still matters.
+
+Runner source links checked on 2026-12-30. Historical runners and log formats may differ.
+
+## Decision table
+
+Apply the first matching row in [Decide](../internal/analysis/analysis.go).
+
+| Rule | Evidence condition | Verdict |
+| --- | --- | --- |
+| RW01 | Conflicting execution or inconsistent identity | `CONFLICTING_EVIDENCE` |
+| RW02 | Job or lifecycle step skipped | `SKIPPED_ACTION` |
+| RW03 | Exact match, preparation and observed handler entry | `KNOWN_BAD_EXECUTION` |
+| RW04 | Exact match and preparation, unresolved execution | `KNOWN_BAD_DOWNLOAD` |
+| RW05 | Potential match or other exact match | `POTENTIAL_EXPOSURE` |
+| RW06 | Observed execution, resolved revision outside the selected list | `NO_MATCH_OBSERVED` |
+| RW07 | Other combinations | `INCONCLUSIVE` |
+
+`NOT_OBSERVED` means that available logs did not yield adequate attribution. `UNKNOWN` indicates that the available information cannot support the assertion. Neither excludes execution. In particular, a skipped finding can retain both `EXACT_KNOWN_BAD_MATCH` and `DOWNLOADED`.
+
+## Investigation summary
+
+`affected` records a known-bad execution under the chosen definition. `alert` also covers known-bad download and potential exposure. Read the individual findings for their exact stage and rule. The summary prioritizes observed listed execution, then potential exposure, conflict, incomplete evidence and finally no observed match. This ordering leaves the separate completeness field intact.
+
+| Completeness | Interpretation |
+| --- | --- |
+| `COMPLETE_WITHIN_SCOPE` | No gap was recorded for the declared investigation. Read the [population limits](coverage-semantics.md). |
+| `PARTIAL` | Some observations need review or could not be interpreted. |
+| `INCOMPLETE` | A required source or component of the reconstruction is missing or unusable. |
+| `UNKNOWN` | No usable run population was established. |
+| `CONFLICTING` | The evidence contains contradictory observations. |
+
+Any exact execution is a reason to investigate further. No rule establishes successful compromise, token use or data theft.

@@ -1,0 +1,64 @@
+{"kind": "dispatch", "time": 1798779774.6824746, "trial": "p4-b5bf98adb0be-00", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779776.079011, "trial": "p4-b5bf98adb0be-01", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779777.4833603, "trial": "p4-b5bf98adb0be-02", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779778.8380115, "trial": "p4-b5bf98adb0be-03", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779780.1115863, "trial": "p4-b5bf98adb0be-04", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779781.5035071, "trial": "p4-b5bf98adb0be-05", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779782.8508859, "trial": "p4-b5bf98adb0be-06", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779784.1548822, "trial": "p4-b5bf98adb0be-07", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779785.4325886, "trial": "p4-b5bf98adb0be-08", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779786.7449362, "trial": "p4-b5bf98adb0be-09", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779788.1331425, "trial": "p4-b5bf98adb0be-10", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779789.5051937, "trial": "p4-b5bf98adb0be-11", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779791.2507992, "trial": "p4-b5bf98adb0be-12", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779792.6629446, "trial": "p4-b5bf98adb0be-13", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779794.0678184, "trial": "p4-b5bf98adb0be-14", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779795.4557211, "trial": "p4-b5bf98adb0be-15", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779796.8415508, "trial": "p4-b5bf98adb0be-16", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779798.178126, "trial": "p4-b5bf98adb0be-17", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779799.4410086, "trial": "p4-b5bf98adb0be-18", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779800.7316775, "trial": "p4-b5bf98adb0be-19", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779802.1160483, "trial": "p4-b5bf98adb0be-20", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779803.47607, "trial": "p4-b5bf98adb0be-21", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779804.8726285, "trial": "p4-b5bf98adb0be-22", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779806.1790426, "trial": "p4-b5bf98adb0be-23", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779807.4592297, "trial": "p4-b5bf98adb0be-24", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779808.9118803, "trial": "p4-b5bf98adb0be-25", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779810.2008832, "trial": "p4-b5bf98adb0be-26", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779811.664519, "trial": "p4-b5bf98adb0be-27", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779813.019307, "trial": "p4-b5bf98adb0be-28", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779814.3629797, "trial": "p4-b5bf98adb0be-29", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779815.653311, "trial": "p4-b5bf98adb0be-30", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779817.0184174, "trial": "p4-b5bf98adb0be-31", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779818.7242856, "trial": "p4-b5bf98adb0be-32", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779820.08071, "trial": "p4-b5bf98adb0be-33", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779821.492207, "trial": "p4-b5bf98adb0be-34", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779822.7605057, "trial": "p4-b5bf98adb0be-35", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779824.135535, "trial": "p4-b5bf98adb0be-36", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779825.4205253, "trial": "p4-b5bf98adb0be-37", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779826.7438626, "trial": "p4-b5bf98adb0be-38", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779827.9753125, "trial": "p4-b5bf98adb0be-39", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779829.7020493, "trial": "p4-b5bf98adb0be-40", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779831.059207, "trial": "p4-b5bf98adb0be-41", "mode": "partial", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779832.3555384, "trial": "p4-b5bf98adb0be-42", "mode": "normal", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779833.8255365, "trial": "p4-b5bf98adb0be-43", "mode": "spoof", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779835.1664915, "trial": "p4-b5bf98adb0be-44", "mode": "duplicate", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779836.5972857, "trial": "p4-b5bf98adb0be-45", "mode": "nested", "variant": "plain"}
+{"kind": "dispatch", "time": 1798779838.006615, "trial": "p4-b5bf98adb0be-46", "mode": "post", "variant": "cancel"}
+{"kind": "dispatch", "time": 1798779839.7077122, "trial": "p4-b5bf98adb0be-47", "mode": "partial", "variant": "plain"}
+{"kind": "cancel", "run": 53091957261, "time": 1798779842.9017408}
+{"kind": "rerun", "run": 53091959623, "time": 1798779843.5614786}
+{"kind": "cancel", "run": 53091971405, "time": 1798779845.1826155}
+{"kind": "rerun", "run": 53091974408, "time": 1798779846.2340882}
+{"kind": "cancel", "run": 53091985930, "time": 1798779847.7655058}
+{"kind": "rerun", "run": 53091987879, "time": 1798779848.4759045}
+{"kind": "cancel", "run": 53091998175, "time": 1798779850.216183}
+{"kind": "rerun", "run": 53092000268, "time": 1798779850.9145434}
+{"kind": "cancel", "run": 53092011716, "time": 1798779852.5372162}
+{"kind": "rerun", "run": 53092013911, "time": 1798779853.2366662}
+{"kind": "cancel", "run": 53092025675, "time": 1798779854.8305967}
+{"kind": "rerun", "run": 53092028025, "time": 1798779855.7006547}
+{"kind": "cancel", "run": 53092039601, "time": 1798779878.1265645}
+{"kind": "rerun", "run": 53092041681, "time": 1798779878.8189883}
+{"kind": "cancel", "run": 53092053636, "time": 1798779880.4761083}
+{"kind": "rerun", "run": 53092055924, "time": 1798779881.1452773}

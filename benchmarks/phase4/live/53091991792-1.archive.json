@@ -1,0 +1,52 @@
+{
+  "run": 53091991792,
+  "attempt": 1,
+  "sha256": "f37e6187727b7cfcd18ebbee9fc3ed5a8dd667411b4269670942226c0e58d9e7",
+  "members": [
+    {
+      "name": "2_witness.txt",
+      "size": 4198,
+      "sha256": "6236ce50822dc4a6021e3133625dea6580cbc2bbf45a42956db0434cf767a6f2"
+    },
+    {
+      "name": "witness/system.txt",
+      "size": 685,
+      "sha256": "3a684484a034877442f5c1147463f97a4044d021f2fb28623937fac908ec1853"
+    },
+    {
+      "name": "witness/1_Set up job.txt",
+      "size": 2067,
+      "sha256": "77ffda9e72664edc14bae0b9ae445ec6134a4c04e2c1853854e633e7748a0e7d"
+    },
+    {
+      "name": "witness/2_Pre Shared label.txt",
+      "size": 381,
+      "sha256": "92d6a55a5e8a302962776d02482c4b6bef3f286b8d3f75014d00aa464d8d3e72"
+    },
+    {
+      "name": "witness/3_Pre Shared label.txt",
+      "size": 336,
+      "sha256": "a09d273c180dff069d3cec51642e4b32c549e727a832bab4dffe926507a3fb4a"
+    },
+    {
+      "name": "witness/4_Ordinary output.txt",
+      "size": 1163,
+      "sha256": "48642cff9279ab365ab7e0de436a7e70dee73f3cc20349e6e34ce91a8a66ada0"
+    },
+    {
+      "name": "witness/13_Post Shared label.txt",
+      "size": 105,
+      "sha256": "c1bc6b69f9edf1d3ac45c6daae57dabafcfb06ecba11c854141685bfc875eb86"
+    },
+    {
+      "name": "witness/14_Post Shared label.txt",
+      "size": 103,
+      "sha256": "f4fc60d04e1c7c2033bc3915bf751684798ed15770732bd49fea794a29e9271f"
+    },
+    {
+      "name": "witness/15_Complete job.txt",
+      "size": 61,
+      "sha256": "2e3a2f76cccc94218b8b06702e15336b5d883a0372e8015207dc515163de8078"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+* text=auto eol=lf
+*.gz binary
+*.gif binary
+*.zip binary
+*.cast text eol=lf
+benchmarks/phase2/v2/live/case/** -text
+benchmarks/phase2/v2/live/dispatch.jsonl -text
+
+benchmarks/phase3/v3/** -text
+benchmarks/phase3/workflows/** -text
+benchmarks/phase3/historical.json -text
+
+
+benchmarks/phase4/results/** -text
+benchmarks/phase4/live/** -text
+benchmarks/phase4/independent*/** -text
+
+# Preserve recorded research wire bytes across Windows and Linux checkouts.
+benchmarks/product/** -text
+benchmarks/initial/** -text
+benchmarks/results/** -text
+benchmarks/release/** -text
+benchmarks/phase2/** -text
+benchmarks/phase3/** -text
+benchmarks/phase4/** -text

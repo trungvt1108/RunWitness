@@ -1,0 +1,8 @@
+﻿fuzz: elapsed: 0s, gathering baseline coverage: 0/1 completed
+fuzz: elapsed: 0s, gathering baseline coverage: 1/1 completed, now fuzzing with 2 workers
+fuzz: elapsed: 3s, execs: 1810 (603/sec), new interesting: 3 (total: 4)
+fuzz: elapsed: 6s, execs: 120790 (39664/sec), new interesting: 8 (total: 9)
+fuzz: elapsed: 9s, execs: 128367 (2526/sec), new interesting: 9 (total: 10)
+fuzz: elapsed: 9s, execs: 128367 (0/sec), new interesting: 9 (total: 10)
+PASS
+ok  	github.com/trungvt1108/RunWitness/internal/collector	10.472s

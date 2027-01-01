@@ -1,0 +1,82 @@
+{
+  "candidate_sha256": "35cf746f0c7c3bfadbba5eee3d8b0381a2859d17086537e53f0e95c0272782c6",
+  "cast_sha256": "8f3c153f6da7a234bf0d3b26be72c53129d239a19804f74b5e22c6c89a190875",
+  "calls": [
+    {
+      "args": [
+        "doctor",
+        "--offline"
+      ],
+      "code": 0,
+      "stdout_sha256": "6a5a7347156930694916734f874777657b02d1ca1c8da4678c145cf60702fb55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "demo",
+        "--offline",
+        "--quiet",
+        "--output",
+        "demo-case"
+      ],
+      "code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "86344dbed36b6ddb50750a93214829fc5aa129e552c4f23af8a3e1f0e7066da9"
+    },
+    {
+      "args": [
+        "report",
+        "demo-case",
+        "--json"
+      ],
+      "code": 0,
+      "stdout_sha256": "9cf9882213a3d06355e75fa790d0c76da71b49bbb441526ea6ef91c2db13bad8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "triage",
+        "demo-case"
+      ],
+      "code": 0,
+      "stdout_sha256": "d22099d5b1536547f990aefa79afd08a32ac4bee3b2aed73bee89750c5e14149",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "explain",
+        "L-3279794756b2c7193caf",
+        "--bundle",
+        "demo-case"
+      ],
+      "code": 0,
+      "stdout_sha256": "f67c6e3f8266d4c036316ec5974f958da4440327524a35ea34167fd08a58bba3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "verify",
+        "demo-case",
+        "--strict",
+        "--digest",
+        "2190a487ef29ff99f0501ce70a2494d9e3781ed126e60ff6d96211a65b946436"
+      ],
+      "code": 0,
+      "stdout_sha256": "012e0eb8b07b8104eb4e3eac24ec439d345a111b51dec71bbf4fb498545bd22c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "version"
+      ],
+      "code": 0,
+      "stdout_sha256": "8c483bddffcbccbd0f0d78bb101adf0a01dbd8df76b4c5b8360e7d0ec2eaf8a5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "projection": "Only report/explain JSON fields are selected for readability; no output is invented.",
+  "audio": false,
+  "gif_sha256": "d47664631977849802a044ea9da951b5d0fe9b3a5dbeae6a51810d044239079d",
+  "frames": 6,
+  "duration_ms": 30000
+}

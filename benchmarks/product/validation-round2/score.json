@@ -1,0 +1,2606 @@
+{
+  "by_family": {
+    "cancel_before": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 18,
+        "n": 18,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 3,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 18,
+        "reference_valid": 18,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "cancel_during": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "clean_pin": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "evidence_references": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 0,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 0,
+        "reference_valid": 0,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "clean_tag": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "evidence_references": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 0,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 0,
+        "reference_valid": 0,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "cleanup": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "conflict_sha": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 33,
+        "n": 33,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 3,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 33,
+        "reference_valid": 33,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "declared_only": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 18,
+        "n": 18,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 3,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 18,
+        "reference_valid": 18,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "download_skip": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 15,
+        "n": 15,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 3,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 15,
+        "reference_valid": 15,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "duplicate_log": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 24,
+        "n": 24,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 24,
+        "reference_valid": 24,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "duplicate_names": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 33,
+        "n": 33,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 33,
+        "reference_valid": 33,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "equal_times": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "failure": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "foreign": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "evidence_references": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 0,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 0,
+        "reference_valid": 0,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "full_rerun": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 6,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 42,
+        "n": 42,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 12,
+        "n": 12,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 6,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 6,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 6,
+        "identity_valid": 6,
+        "leads": 6,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 6,
+        "reference_total": 42,
+        "reference_valid": 42,
+        "stage_expected": 6,
+        "stage_found": 6,
+        "stage_total": 6,
+        "stage_valid": 6,
+        "tp": 6,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "main": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "matrix": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "missing_attempt": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 3,
+        "missing_total": 3,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "missing_job": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 24,
+        "n": 24,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 3,
+        "missing_total": 3,
+        "predicted": 3,
+        "reference_total": 24,
+        "reference_valid": 24,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "missing_log": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 3,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 3,
+        "missing_total": 3,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "missing_ordinal": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 24,
+        "n": 24,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 24,
+        "reference_valid": 24,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "missing_setup": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 30,
+        "n": 30,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 3,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 30,
+        "reference_valid": 30,
+        "stage_expected": 3,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "multi_job": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 6,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 42,
+        "n": 42,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 12,
+        "n": 12,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 6,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 6,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 6,
+        "identity_valid": 6,
+        "leads": 6,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 6,
+        "reference_total": 42,
+        "reference_valid": 42,
+        "stage_expected": 6,
+        "stage_found": 6,
+        "stage_total": 6,
+        "stage_valid": 6,
+        "tp": 6,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "multi_run": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 6,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 42,
+        "n": 42,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 12,
+        "n": 12,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 6,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 6,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 6,
+        "identity_valid": 6,
+        "leads": 6,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 6,
+        "reference_total": 42,
+        "reference_valid": 42,
+        "stage_expected": 6,
+        "stage_found": 6,
+        "stage_total": 6,
+        "stage_valid": 6,
+        "tp": 6,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "multiple_paths": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 6,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 46,
+        "n": 46,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 3,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 6,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 46,
+        "reference_valid": 46,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "multiple_refs": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "ordinary_prose": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "evidence_references": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 0,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 0,
+        "reference_valid": 0,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "partial_rerun": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "pre_main": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 6,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 42,
+        "n": 42,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 6,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 6,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 42,
+        "reference_valid": 42,
+        "stage_expected": 6,
+        "stage_found": 6,
+        "stage_total": 6,
+        "stage_valid": 6,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "sibling_path": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 24,
+        "n": 24,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 3,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 24,
+        "reference_valid": 24,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "source_spoof": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_f1": {
+        "d": 6,
+        "n": 6,
+        "value": 1.0
+      },
+      "lead_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "lead_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_precision": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "source_stage_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "totals": {
+        "actionable": 3,
+        "configuration": 0,
+        "diagnostic": 0,
+        "duplicates": 0,
+        "expected": 3,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 3,
+        "identity_valid": 3,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 3,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 3,
+        "stage_found": 3,
+        "stage_total": 3,
+        "stage_valid": 3,
+        "tp": 3,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "unbound_job": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 3,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    },
+    "unknown_ref": {
+      "authenticated_positive_performance": "NOT DEMONSTRATED",
+      "count": 3,
+      "duplicate_rate": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "evidence_references": {
+        "d": 21,
+        "n": 21,
+        "value": 1.0
+      },
+      "historical_identity": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_f1": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "lead_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "missing_evidence": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "run_attempt_attribution": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "source_stage_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "totals": {
+        "actionable": 0,
+        "configuration": 0,
+        "diagnostic": 3,
+        "duplicates": 0,
+        "expected": 0,
+        "fn": 0,
+        "fp": 0,
+        "identity_total": 0,
+        "identity_valid": 0,
+        "leads": 3,
+        "missing_found": 0,
+        "missing_total": 0,
+        "predicted": 0,
+        "reference_total": 21,
+        "reference_valid": 21,
+        "stage_expected": 0,
+        "stage_found": 0,
+        "stage_total": 0,
+        "stage_valid": 0,
+        "tp": 0,
+        "unsupported_negatives": 0,
+        "unsupported_positives": 0
+      }
+    }
+  },
+  "candidate_sha256": "10bc05831110c4cc5875e7ad9f9ee720881e01fb4738ef1aa145eef000c0dabe",
+  "failures": 0,
+  "forensic_matrix": {
+    "abstain": {
+      "abstain": 81,
+      "negative": 0,
+      "positive": 0
+    },
+    "negative": {
+      "abstain": 0,
+      "negative": 15,
+      "positive": 0
+    },
+    "positive": {
+      "abstain": 0,
+      "negative": 0,
+      "positive": 0
+    }
+  },
+  "latent_main": {
+    "False/abstain": 3,
+    "False/negative": 9,
+    "True/abstain": 78,
+    "True/negative": 6
+  },
+  "overall": {
+    "authenticated_positive_performance": "NOT DEMONSTRATED",
+    "count": 96,
+    "duplicate_rate": {
+      "d": 99,
+      "n": 0,
+      "value": 0.0
+    },
+    "evidence_references": {
+      "d": 730,
+      "n": 730,
+      "value": 1.0
+    },
+    "historical_identity": {
+      "d": 72,
+      "n": 72,
+      "value": 1.0
+    },
+    "lead_f1": {
+      "d": 162,
+      "n": 162,
+      "value": 1.0
+    },
+    "lead_precision": {
+      "d": 81,
+      "n": 81,
+      "value": 1.0
+    },
+    "lead_recall": {
+      "d": 81,
+      "n": 81,
+      "value": 1.0
+    },
+    "missing_evidence": {
+      "d": 9,
+      "n": 9,
+      "value": 1.0
+    },
+    "run_attempt_attribution": {
+      "d": 81,
+      "n": 81,
+      "value": 1.0
+    },
+    "source_stage_precision": {
+      "d": 60,
+      "n": 60,
+      "value": 1.0
+    },
+    "source_stage_recall": {
+      "d": 63,
+      "n": 60,
+      "value": 0.9523809523809523
+    },
+    "totals": {
+      "actionable": 69,
+      "configuration": 15,
+      "diagnostic": 15,
+      "duplicates": 0,
+      "expected": 81,
+      "fn": 0,
+      "fp": 0,
+      "identity_total": 72,
+      "identity_valid": 72,
+      "leads": 99,
+      "missing_found": 9,
+      "missing_total": 9,
+      "predicted": 81,
+      "reference_total": 730,
+      "reference_valid": 730,
+      "stage_expected": 63,
+      "stage_found": 60,
+      "stage_total": 60,
+      "stage_valid": 60,
+      "tp": 81,
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    }
+  },
+  "predictions_sha256": "88f4ab2341094d4b3269190f217bd42e42857f48f773798a2b20e7532cce5ed8",
+  "seal_sha256": "8361e9f9c49fa2e4543360fe774ac7130dc8a367409f25478a9e75a48933437b",
+  "split": "validation"
+}

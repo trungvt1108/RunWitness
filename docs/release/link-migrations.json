@@ -1,0 +1,7 @@
+[
+  {
+    "document": "docs/research/phase4/final-report.vi.md",
+    "old": "../../../dist/v0.1.0-dev.4/runwitness-windows-amd64.exe",
+    "new": "../../release/publication-audit.md#excluded-local-artifacts"
+  }
+]

@@ -1,0 +1,26 @@
+﻿runwitness-windows-amd64.exe : Synthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. 
+Trusted digest rejected the edited copy.
+At line:3 char:1
++ & dist/v0.1.0-dev.2/runwitness-windows-amd64.exe demo --offline --out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Synthetic demo ...he edited copy.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+RunWitness  lab/example  ·  synthetic  ·  synthetic
+KNOWN_BAD_EXECUTION / CONFLICTING   6 gaps   0 requests
+Incident decision POSITIVE  ·  Target CONFLICTING  ·  Job outcomes 5
+F-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_EXECUTION
+  OBSERVED · stage main · step success · Preserve remaining logs and review workflow permissions and independent audit records.
+F-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION
+  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.
+F-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE
+  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.
+F-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE
+  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.
+  gap  inconsistent_step_timeline  runs/1/attempts/2/jobs/101
+  gap  missing_log  runs/3/attempts/1/jobs/300/logs
+  gap  ambiguous_attribution  runs/3/attempts/1/jobs/300
+  gap  unresolved_identity  runs/3/attempts/1/jobs/300
+  gap  conflict  runs/4/attempts/1/jobs/400
+Use gaps for the complete list.
+Manifest SHA-256 89da35ccf0db497319db5564494b391e01008813e287e94c84cec4908caa59ee

@@ -1,0 +1,113 @@
+go test -race -count=1 ./...
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	2.862s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	1.732s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	2.776s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	5.135s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	6.176s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	7.075s
+ok  	github.com/trungvt1108/RunWitness/internal/model	1.720s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	2.746s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	3.341s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	13.291s
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	4.366s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	1.564s
+
+go test ./...
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	1.600s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	0.682s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	0.958s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	4.162s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	4.191s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	1.539s
+ok  	github.com/trungvt1108/RunWitness/internal/model	1.093s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	2.061s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	1.828s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	3.536s
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	7.251s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	1.403s
+
+go version go1.27.5 linux/amd64
+all modules verified
+go: downloading go.yaml.in/yaml/v4 v4.0.0
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	0.007s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	0.007s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	0.023s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	0.386s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	0.257s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	0.077s
+ok  	github.com/trungvt1108/RunWitness/internal/model	0.008s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	0.044s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	0.036s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	0.551s
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	0.893s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	0.004s
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	1.026s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	1.030s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	1.115s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	1.599s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	1.991s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	1.236s
+ok  	github.com/trungvt1108/RunWitness/internal/model	1.022s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	1.393s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	1.042s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	7.772s
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	1.869s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	1.014s
+sbom.cdx.json: OK
+runwitness-windows-amd64.exe: OK
+runwitness-linux-amd64: OK
+runwitness-linux-arm64: OK
+runwitness-darwin-amd64: OK
+runwitness-darwin-arm64: OK
+runwitness 0.1.0-dev.3
+linux/amd64 · 6 incident definitions validated · offline ready
+Try runwitness demo --offline. Collection needs Actions and Contents read access.
+RunWitness  lab/example  ·  synthetic  ·  synthetic
+KNOWN_BAD_EXECUTION / CONFLICTING   6 gaps   0 requests
+Incident decision POSITIVE  ·  Target CONFLICTING  ·  Job outcomes 5
+F-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_EXECUTION
+  OBSERVED · stage main · step success · Preserve remaining logs and review workflow permissions and independent audit records.
+F-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION
+  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.
+F-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE
+  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.
+F-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE
+  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.
+  gap  G-42b6ff93ac9113965368 job inconsistent_step_timeline runs/1/attempts/2/jobs/101 UNRESOLVED
+  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED
+  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED
+  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED
+  gap  G-408f3ee59d474560f71f job conflict runs/4/attempts/1/jobs/400 UNRESOLVED
+Use gaps for the complete list.
+Synthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the edited copy.
+Manifest SHA-256 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6
+self-consistent · 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6 · CONFLICTING
+Use --strict --digest with a hash retained independently of this directory.
+trusted digest matched · be01715eb4a0d1a6784116c8c3da745d9d5c51bf895e2eb37e67ea5d1b00dde6 · PARTIAL
+Use --strict --digest with a hash retained independently of this directory.
+
+golangci-lint run
+0 issues.
+
+govulncheck ./...
+No vulnerabilities found.

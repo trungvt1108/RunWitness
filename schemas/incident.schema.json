@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunWitness incident v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "repo": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "shas": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            }
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "repo",
+          "shas",
+          "refs"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "start": {
+      "type": "string"
+    },
+    "end": {
+      "type": "string"
+    },
+    "advisories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verified": {
+      "type": "string",
+      "format": "date"
+    },
+    "confidence": {
+      "enum": [
+        "limited",
+        "verified"
+      ]
+    },
+    "limitations": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "title",
+    "description",
+    "components",
+    "start",
+    "end",
+    "advisories",
+    "sources",
+    "verified",
+    "confidence",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,6 @@
+internal\collector\product_security_test.go:76:2: ineffectual assignment to data (ineffassign)
+	data := zipData(t, "job.txt")
+	^
+1 issues:
+* ineffassign: 1
+

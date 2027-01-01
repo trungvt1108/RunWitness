@@ -1,0 +1,19 @@
+{
+  "command": [
+    "go",
+    "test",
+    "./internal/analysis",
+    "-run",
+    "^$",
+    "-fuzz",
+    "Fuzz",
+    "-fuzztime",
+    "10s",
+    "-parallel",
+    "2"
+  ],
+  "exit": 0,
+  "seconds": 28.112403600000107,
+  "stdout": "fuzz: elapsed: 0s, gathering baseline coverage: 0/2 completed\nfuzz: elapsed: 1s, gathering baseline coverage: 2/2 completed, now fuzzing with 2 workers\nfuzz: elapsed: 3s, execs: 1299 (433/sec), new interesting: 2 (total: 4)\nfuzz: elapsed: 6s, execs: 6044 (1582/sec), new interesting: 9 (total: 11)\nfuzz: elapsed: 9s, execs: 11366 (1774/sec), new interesting: 9 (total: 11)\nfuzz: elapsed: 10s, execs: 13874 (2339/sec), new interesting: 9 (total: 11)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t13.379s\n",
+  "stderr": ""
+}

@@ -1,0 +1,14 @@
+name: Local inventory comparison
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Historical candidate
+        uses: lab/probe@1111111111111111111111111111111111111111
+      - name: Different revision
+        uses: lab/probe@2222222222222222222222222222222222222222
+      - name: Mutable reference
+        uses: lab/probe@v1

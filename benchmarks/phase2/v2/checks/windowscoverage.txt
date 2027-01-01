@@ -1,0 +1,16 @@
+﻿ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	1.668s	coverage: [no statements]
+	github.com/trungvt1108/RunWitness/cmd/runwitness		coverage: 0.0% of statements
+ok  	github.com/trungvt1108/RunWitness/incidents	0.806s	coverage: 91.8% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	2.045s	coverage: 93.2% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	3.115s	coverage: 94.4% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/cli	2.782s	coverage: 95.2% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/collector	0.953s	coverage: 86.1% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/model	0.733s	coverage: 87.7% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/parser	0.820s	coverage: 97.6% of statements
+	github.com/trungvt1108/RunWitness/internal/reporting		coverage: 0.0% of statements
+ok  	github.com/trungvt1108/RunWitness/lab	1.368s	coverage: 73.4% of statements
+	github.com/trungvt1108/RunWitness/lab/observations		coverage: 0.0% of statements
+	github.com/trungvt1108/RunWitness/scripts/checkdocs		coverage: 0.0% of statements
+	github.com/trungvt1108/RunWitness/scripts/release		coverage: 0.0% of statements
+ok  	github.com/trungvt1108/RunWitness/tests/integration	4.856s	coverage: [no statements]
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	0.564s	coverage: [no statements]

@@ -1,0 +1,118 @@
+[
+  {
+    "command": [
+      "go",
+      "test",
+      "./...",
+      "-coverpkg=./...",
+      "-coverprofile=benchmarks\\product\\quality-windows\\coverage.out"
+    ],
+    "code": 0,
+    "ns": 16126430400,
+    "log": "0.log",
+    "sha256": "9b58b03b60f064a6ef604e0bf9fa290d692a57aab1b42d2e309e8250a8fd9f2e"
+  },
+  {
+    "command": [
+      "go",
+      "test",
+      "-race",
+      "./..."
+    ],
+    "code": 0,
+    "ns": 29127331600,
+    "log": "1.log",
+    "sha256": "50136c3bccbabfa5d782fdd2e7eec94f0b2ecd2f3f4e320cd781f21bd9b19949"
+  },
+  {
+    "command": [
+      "go",
+      "vet",
+      "./..."
+    ],
+    "code": 0,
+    "ns": 1435824200,
+    "log": "2.log",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "command": [
+      "<WORKSPACE>\\.tools\\golangci-lint.exe",
+      "run"
+    ],
+    "code": 1,
+    "ns": 24136202600,
+    "log": "3.log",
+    "sha256": "51ebaffcd742207630aec40c2c2f34bc3c49cd03c4449ae34b3bac569383446b"
+  },
+  {
+    "command": [
+      "<WORKSPACE>\\.tools\\govulncheck.exe",
+      "./..."
+    ],
+    "code": 0,
+    "ns": 3705600500,
+    "log": "4.log",
+    "sha256": "9cfe113963f01bc61818252ed0a24ab1a8b26df008ab54c7d0b85d14dd645806"
+  },
+  {
+    "command": [
+      "go",
+      "test",
+      "./internal/parser",
+      "-run=^$",
+      "-fuzz=^FuzzLog$",
+      "-fuzztime=5s",
+      "-parallel=2"
+    ],
+    "code": 0,
+    "ns": 11109161700,
+    "log": "5.log",
+    "sha256": "314b68f99ebc70951bede27b7eaf47efe759984edf4573fcd0c4cb95e9bb4b67"
+  },
+  {
+    "command": [
+      "go",
+      "test",
+      "./internal/collector",
+      "-run=^$",
+      "-fuzz=^FuzzArchive$",
+      "-fuzztime=5s",
+      "-parallel=2"
+    ],
+    "code": 0,
+    "ns": 10455867800,
+    "log": "6.log",
+    "sha256": "13fc48be191510b47b8498ddd94822b102087ea4b5a734cd1d36f15e9449f8d2"
+  },
+  {
+    "command": [
+      "go",
+      "test",
+      "./internal/model",
+      "-run=^$",
+      "-fuzz=^FuzzDecode$",
+      "-fuzztime=5s",
+      "-parallel=2"
+    ],
+    "code": 0,
+    "ns": 10009606100,
+    "log": "7.log",
+    "sha256": "94fccd6831bbc73ad647dca9392ce115fe89ea0c2cda413607ba7e2ea74bf5ea"
+  },
+  {
+    "command": [
+      "go",
+      "test",
+      "./internal/analysis",
+      "-run=^$",
+      "-fuzz=^FuzzUnauthenticatedLogCannotUpgrade$",
+      "-fuzztime=5s",
+      "-parallel=2"
+    ],
+    "code": 0,
+    "ns": 11262405900,
+    "log": "8.log",
+    "sha256": "b9a77f46d0b64d75991a85dee63d1106f9d45dcbe00691157fb40bdcf78e72ed"
+  }
+]

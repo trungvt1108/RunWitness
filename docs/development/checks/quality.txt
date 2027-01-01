@@ -1,0 +1,20 @@
+Windows amd64, Go toolchain 1.27.5
+go test -count=1 ./...                         exit 0  windows.txt
+go test -coverprofile=coverage.out ./...      exit 0  coverage.txt
+go test -race ./...                           initially blocked by CGO_ENABLED=0
+go test -race -count=1 ./...                  exit 0  windows-race.txt
+  CGO_ENABLED=1, CC=clang, isolated llvm-mingw 20261215 UCRT x86_64
+  downloaded tool archive checked against published GitHub release asset digest
+go vet ./...                                  exit 0  no diagnostics
+golangci-lint run                             exit 0  lint.txt
+actionlint .github/workflows/ci.yml .github/workflows/release.yml   exit 0, no diagnostics
+govulncheck ./...                             exit 0  govuln.txt
+  Initial toolchain 1.27.4 reported Go standard library symbols for
+  GO-2026-7052, GO-2026-7051, GO-2026-7049 and GO-2026-7038.
+  go.mod now selects toolchain 1.27.5. Retested after the toolchain change.
+go test -v -count=1 ./internal/collector       exit 0  collector.txt
+Linux amd64 Go 1.27.5 Docker bookworm
+go test ./...                                 exit 0  linux.txt
+go test -race ./...                           exit 0  linux.txt
+Native arm64 and Apple platform validation NOT RUN. Hosted CI NOT RUN.
+Credentialed remote end-to-end tests NOT RUN.

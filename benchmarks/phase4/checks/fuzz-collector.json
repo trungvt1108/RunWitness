@@ -1,0 +1,19 @@
+{
+  "command": [
+    "go",
+    "test",
+    "./internal/collector",
+    "-run",
+    "^$",
+    "-fuzz",
+    "FuzzArchive",
+    "-fuzztime",
+    "10s",
+    "-parallel",
+    "2"
+  ],
+  "exit": 0,
+  "seconds": 27.011022099999536,
+  "stdout": "fuzz: elapsed: 0s, gathering baseline coverage: 0/14 completed\nfuzz: elapsed: 0s, gathering baseline coverage: 14/14 completed, now fuzzing with 2 workers\nfuzz: elapsed: 3s, execs: 5445 (1815/sec), new interesting: 0 (total: 14)\nfuzz: elapsed: 6s, execs: 5445 (0/sec), new interesting: 0 (total: 14)\nfuzz: elapsed: 9s, execs: 5445 (0/sec), new interesting: 0 (total: 14)\nfuzz: elapsed: 11s, execs: 5445 (0/sec), new interesting: 0 (total: 14)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t12.869s\n",
+  "stderr": ""
+}

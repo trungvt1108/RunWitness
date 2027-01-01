@@ -1,0 +1,100 @@
+# temporal
+
+Five findings from a read-only review. These are static reproductions using `sample(t)` at [internal/analysis/analysis_test.go:25](internal/analysis/analysis_test.go:25). I didn’t run tests, access holdout material, or make external calls.
+
+1. **High — A shell log can produce a false `KNOWN_BAD_EXECUTION`.** [internal/parser/parser.go:213](internal/parser/parser.go:213) · [internal/analysis/scope.go:286](internal/analysis/scope.go:286) · [internal/analysis/analysis.go:406](internal/analysis/analysis.go:406)  
+   Insert a successful shell step named `emit` before the target. Give both steps start and end `00:00:13Z`, mark the target and job `cancelled`, and keep the setup download. At `13.1Z` and `13.2Z`, have the shell emit `##[group]Run echo hi` followed by `##[group]Run lab/probe@v1`. Supply no target output. The parser counts both groups but discards the first timestamp. `sequence` assigns the second group to the target and reports `ORDER_CORROBORATED` and `KNOWN_BAD_EXECUTION`. Both lines could belong to `emit`, so only the download is established. Preserve every group’s time and identity, and require independent evidence that the preceding step ended before using ordinal order to resolve a tie.
+
+2. **High — A skipped job can produce a false `NEGATIVE` despite successful step records.** [internal/analysis/analysis.go:252](internal/analysis/analysis.go:252) · [internal/analysis/analysis.go:525](internal/analysis/analysis.go:525) · [internal/analysis/scope.go:239](internal/analysis/scope.go:239)  
+   Set `j.Conclusion = "skipped"` and `j.Events = j.Events[:1]`, retaining the successful setup and main steps. The report returns `SKIPPED_ACTION` and `NEGATIVE` without a gap. The successful target step contradicts the job-level skip even though the handler group is missing. This can close an incident on inconsistent evidence. Check skipped jobs for active step outcomes and setup observations before accepting a skip. Record the conflict and abstain.
+
+3. **High — A cleanup lookalike erases an independently observed main entry.** [internal/analysis/analysis.go:430](internal/analysis/analysis.go:430) · [internal/analysis/analysis.go:528](internal/analysis/analysis.go:528)  
+   Append successful step 3, `Post Run lab/probe@v1`, spanning `00:00:15Z`–`00:00:16Z`. Append a second `##[group]Run lab/probe@v1` at `15.5Z` and normalize the log. The post group sets `unsafeJoin` for the entire action, downgrading the uniquely timed main entry to `KNOWN_BAD_DOWNLOAD`. The main witness justifies `POSITIVE` with a cleanup gap. Track group ambiguity per step and reserve action-wide invalidation for evidence affecting the shared identity or timeline.
+
+4. **Medium — Duplicate labels can assign another action’s skip to the target.** [internal/analysis/scope.go:88](internal/analysis/scope.go:88) · [internal/analysis/analysis.go:478](internal/analysis/analysis.go:478) · [internal/analysis/analysis.go:525](internal/analysis/analysis.go:525)  
+   Declare `lab/probe@v1` followed by `other/tool@v1`, both named `check`. Rename step 2 to `check`, retain its target group, and append skipped step 3 named `check`. The report flags `ambiguous_label` yet also emits `SKIPPED_ACTION` for `lab/probe@v1` at step 3. The API establishes that a `check` step skipped, while its action identity still needs a unique binding. This inflates resolved attribution counts. Require a unique declaration-to-step mapping before crediting a step-level skip.
+
+5. **Medium — A timeout is recorded as completion.** [internal/analysis/analysis.go:528](internal/analysis/analysis.go:528) · [internal/analysis/analysis.go:534](internal/analysis/analysis.go:534)  
+   Set both `j.Conclusion` and `j.Steps[1].Conclusion` to `timed_out`, retaining the observed group. The finding contains `STARTED`, `EXECUTION_OBSERVED`, and `COMPLETED`, while the job reports `TIMEOUT`. Entry is supported, but the completion state misrepresents the interruption. Add an explicit `timed_out` branch that records `TIMED_OUT` and preserves the entry witness.
+
+# collection
+
+**1. High — A retry can inherit a known-bad execution from an earlier attempt.** [collect.go:208](internal/collector/collect.go:208) · [analysis.go:249](internal/analysis/analysis.go:249) · [attempts.csv:7](benchmarks/phase2/v2/live/attempts.csv:7)
+
+In all four partial retries, the probe has a new job ID but the same log digest and timestamps as attempt 1. In run `52907736214`, the probe ended at `05:20:19Z`, 14 seconds before attempt 2 started. The [retry-window report](benchmarks/phase2/v2/live/rerun-window/report.json:1) still marks job `163797714583` as `KNOWN_BAD_EXECUTION` and the window as affected. This can double-count executions and falsely implicate a retry. Preserve the API row, flag jobs that finished before their attempt started, and exclude them from fresh execution claims. Use matching prior log digests and timestamps to link the evidence when available.
+
+**2. High — The workflow projection drops the reusable workflow reference.** [parser.go:100](internal/parser/parser.go:100) · [collect.go:186](internal/collector/collect.go:186) · [analysis.go:295](internal/analysis/analysis.go:295)
+
+Filter [attempts.csv](benchmarks/phase2/v2/live/attempts.csv:11) to `reuse`. All four attempts have marker A and zero observed main entries. Run `52907984568` retains `reuse / child` and `KNOWN_BAD_DOWNLOAD`, but the caller’s `uses` is null and its attempt revision is absent. The parser discards the [local call](lab/workflows/reuse.yml:7), and analysis clears every job definition when one job is unsupported. This loses attribution for the child and can also suppress independent jobs. Preserve the caller revision and call path, resolve the [callee](lab/workflows/call.yml:10) at the verified historical commit, and scope uncertainty to unresolved jobs. Require a unique caller-to-child match before claiming execution.
+
+**3. Medium — Archive validation counts files without establishing which jobs they cover.** [collect.go:213](internal/collector/collect.go:213) · [http.go:180](internal/collector/http.go:180) · [collector_test.go:47](internal/collector/collector_test.go:47)
+
+The collector counts every non-skipped row toward the archive minimum. All four partial retries fail that check, including the earlier probe rows in finding 1. Conversely, the test accepts two arbitrary root text files containing `inert` for two jobs. File counts can therefore flag a carried-over job as missing or hide an absent job behind unrelated files. Track ZIP integrity and job coverage separately. Reconcile entries against jobs attributable to that attempt, retain the archive digest for structurally valid ZIPs, and report unmatched or ambiguous entries explicitly. The retained evidence alone cannot establish whether those four ZIPs omitted fresh work.
+
+**4. Medium — Archive gaps lose their run and attempt in the report.** [collect.go:224](internal/collector/collect.go:224) · [analysis.go:143](internal/analysis/analysis.go:143) · [live.py:93](benchmarks/phase2/live.py:93)
+
+Filter [report.json](benchmarks/phase2/v2/live/case/report.json:1) for `invalid_or_partial_archive`. All four gaps have `run=0` and `attempt=0`, although each locator identifies a specific retry. The census filters by structured run ID, so [attempts.csv:7](benchmarks/phase2/v2/live/attempts.csv:7) shows `archive=False` and omits the reason from `missing`. Carry structured run and attempt IDs through collector issues and recover them from recognized locators for older bundles. Verify that each gap appears only on its affected retry.
+
+# scoring
+
+**Phase 2 does not enforce a passing score in `evaluate.py`.** It checks reproducibility and prints counts. **Phase 3 has a narrow oracle input boundary**, but I found no public Phase 3 protocol or interface to confirm which inputs it guarantees. I reviewed source only, without opening labels or held examples, running code, or editing files.
+
+### Scoring and label isolation
+
+- **The gate is incomplete.** `verify()` checks the saved scores and prints two cross-tabulations. It can succeed regardless of accuracy. The independent Phase 2 protocol specifies separate evidence agreement, execution recall, precision, F1, coverage, and false reassurance. The archived protocol assigns the original numerical thresholds to the regression. Pre-register which thresholds apply to the blind evaluation, compute each metric with its stated denominator, and return a failing status when a required gate fails. [evaluate.py:66](benchmarks/phase2/evaluate.py:66) · [Independent protocol:7](benchmarks/phase2/independent/PROTOCOL.md:7) · [Protocol scope:3](benchmarks/phase2/docs/research/experimental-protocol.md:3) · [Original gates:81](docs/research/experimental-protocol.md:81)
+- **Verification failures can look like deliberate abstentions.** The scorer maps invalid output and missing decisions to abstention, accepts arbitrary decision strings, and can stop on malformed reports. This can inflate agreement on inconclusive cases and hide failures from the false-reassurance count. Validate the decision vocabulary, retain a failure reason for every case, and report both the emitted decision and the verified decision. Keep all cases in the denominator. [evaluate.py:24](benchmarks/phase2/evaluate.py:24) · [evaluate.py:36](benchmarks/phase2/evaluate.py:36)
+- **Input filtering is visible, process isolation is unverified.** Phase 3’s `decide()` reads only two serialized inputs. Phase 2 passes a projected case to `measure_cli()`, but materializes the reader’s rows before inference. The reviewed code cannot establish whether the candidate can access scoring data through the filesystem. Give the inference process only projected inputs, seal its predictions independently, then join them to labels in a separate scoring process. [oracle.py:125](benchmarks/phase3/blind/oracle.py:125) · [evaluate.py:24](benchmarks/phase2/evaluate.py:24) · [evaluate.py:48](benchmarks/phase2/evaluate.py:48)
+- **The lock leaves gaps.** Critical checks use `assert`, which Python can disable. Verification recomputes scores from the current raw file without checking an independently recorded prediction digest. Replace assertions with explicit failures, check the expected count and unique IDs again at scoring, and have an independent reviewer retain the input, binary, evaluator, and prediction digests before scoring. [evaluate.py:37](benchmarks/phase2/evaluate.py:37) · [evaluate.py:49](benchmarks/phase2/evaluate.py:49) · [evaluate.py:63](benchmarks/phase2/evaluate.py:63) · [evaluate.py:66](benchmarks/phase2/evaluate.py:66)
+
+### Phase 3 bias and independent controls
+
+- **Scope and completeness assumptions can produce overconfident decisions.** The oracle reads only the first component, checks inventory lengths, and uses display names that can collide or be shortened. If the public interface permits multiple components, duplicate identities, or ambiguous names, relevant evidence can be ignored or misassigned. Publish those constraints and validate them before adjudication. Require unique inventory identities and preserve ambiguity when a name maps to several definitions. [oracle.py:40](benchmarks/phase3/blind/oracle.py:40) · [oracle.py:125](benchmarks/phase3/blind/oracle.py:125)
+- **The evidence rules may favor implementations that share the oracle’s assumptions.** Record association can persist across intervening messages, numeric gap checks depend on a terminal marker, and overlapping timestamps require exact equality. These choices can change which interpretations survive. Specify record boundaries, clock precision, and ordering guarantees publicly. Have a second reviewer independently derive admissible interpretations from that specification using fresh synthetic inputs, then check whether removing evidence can create unwarranted certainty. [oracle.py:19](benchmarks/phase3/blind/oracle.py:19) · [oracle.py:56](benchmarks/phase3/blind/oracle.py:56) · [oracle.py:88](benchmarks/phase3/blind/oracle.py:88)
+
+I’d report **evidence agreement and latent execution recall separately**, with coverage, errors, and false reassurance by observability and workflow family. Freeze the scoring rules before inference and reserve a fresh independently sealed holdout for revisions. The source review identifies possible bias mechanisms. Their frequency and effect on scores remain unmeasured. [Independent protocol:7–9](benchmarks/phase2/independent/PROTOCOL.md:7)
+
+# release
+
+**1. High — Counter-evidence can satisfy the positive-witness check.** [internal/bundle/bundle.go:169](internal/bundle/bundle.go:169)
+
+Move the sole `group` link on a `KNOWN_BAD_EXECUTION` finding from `Evidence` to `Counter` and call `consistent` directly. It still returns true because both lists populate `kinds`. Byte replay catches a manually edited report, but the independent check would miss the same error from the producer. Validate links in both lists and count only supporting evidence toward the required witness. Add a direct regression test for `consistent`.
+
+**2. High — A dev.3 version bump breaks the documented Phase 2 replay with the new CLI.** [internal/bundle/bundle.go:111](internal/bundle/bundle.go:111) · [docs/phase2-cli.md:3](docs/phase2-cli.md:3)
+
+Trace the casebook’s `verify`, `analyze`, and `compare` commands with a dev.2 manifest and a dev.3 executable. Each returns exit 4 because verification requires an exact tool-version match. The casebook asks readers to put the measured executable on `PATH`, where dev.3 may take precedence. Pin the dev.2 executable explicitly in those examples, document the same-version requirement for `compare`, and report both versions on mismatch.
+
+**3. Medium — `--quiet` suppresses the manifest digest needed for later verification.** [internal/cli/cli.go:154](internal/cli/cli.go:154) · [docs/cli-reference.md:45](docs/cli-reference.md:45)
+
+Trace `demo --output fresh-case --quiet` with stdout and stderr captured separately. The CLI creates the case but skips the digest on stderr. The reference says `--quiet` suppresses normal stdout, so automation following it loses the collection-time reference. Emit the digest on stderr whenever a case is published and test both streams.
+
+**4. High — Release artifacts still identify themselves as dev.2.** [internal/model/model.go:20](internal/model/model.go:20) · [scripts/release/main.go:59](scripts/release/main.go:59) · [RELEASE.md:5](RELEASE.md:5)
+
+Trace `model.Version` through `version`, manifest creation, and SBOM generation. All currently report `0.1.0-dev.2`, so a fresh build would share the frozen candidate’s identity. Set the shared version to `0.1.0-dev.3`, update the release instructions and changelog, and have the release smoke test compare the packaged CLI, demo manifest, and SBOM against the expected version.
+
+This was a read-only local review. I traced the reproductions in source without running builds or tests, accessing heldout data, or making remote connections.
+
+# census
+
+Implemented [custodian.py](/benchmarks/phase3/custodian.py). Only that file changed. Synthetic checks passed for all 12 metrics, malformed batches, digest mismatches, and report generation. I used no private or final rows and ran no oracle.
+
+**Trial compatibility remains unverified.** The public specs omit the prediction filename and `closures.json` schema. The scorer expects `predictions.jsonl` and a `closures.json` object containing `split`, `count`, `candidate_sha256`, `seal_sha256`, `predictions_sha256`, `valid: true`, and zero integer counts for `crashes`, `import_failures`, `missing`, `duplicates`, and `invalid`. It rejects a different handoff before scoring.
+
+Set `RUNWITNESS_CANDIDATE_SHA256` and `RUNWITNESS_HELD_SEAL` to the independently retained lowercase SHA-256 digests, then run:
+
+```powershell
+python benchmarks/phase3/custodian.py benchmarks/phase3/v3/final
+```
+
+The scorer prints a short summary and writes `score.json`, `matrix.csv`, and `failures.csv` in the prediction directory. It refuses to overwrite existing reports. The candidate check compares the recorded digest with your supplied value. It does not independently establish which binary ran.
+
+# independent
+
+[benchmarks/phase3/blind/](benchmarks/phase3/blind/) contains 1,408 final cases and 110 validation cases across 22 families.
+
+- [interface.md](benchmarks/phase3/blind/interface.md) defines the detector inputs, held output, primary decision and denominators.
+- [protocol.md](benchmarks/phase3/blind/protocol.md) defines the seal and scoring procedure.
+- [Final index](benchmarks/phase3/blind/final/index.jsonl) and [validation index](benchmarks/phase3/blind/validation/index.jsonl) pair each CLI import with its incident and SHA-256 hashes.
+- `private/<split>.schedule.jsonl` and `private/<split>.oracle.jsonl` hold the two truth layers. Predictions use one JSONL record per case with `id` and `decision`.
+- [Manifest](benchmarks/phase3/blind/manifest.json) and [seal](benchmarks/phase3/blind/SEAL.sha256) verified. In-memory replay matched every data hash. Windows blocked disk replay and left an empty `tmp54yb9o67/` directory.
+
+Manifest SHA-256 `6f950670ab5cb4ec24bfd47bdf2ddab771ff1d7d3edb4328482520feb5910230`

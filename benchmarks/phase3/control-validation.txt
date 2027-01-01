@@ -1,0 +1,18 @@
+﻿Verified preserved v1 reports and production sources, plus all original ledger paths available
+Frozen implementation inputs agree with both trials and the hosted measurement
+Verified 1000 rows, summaries and 4 marked documentation claims. Unexpected CLI outcomes: 311.
+Verified 1000 rows, summaries and 2 marked documentation claims. Unexpected CLI outcomes: 0.
+answer changed in 198/1000 cases de5beb060f7f2c30 7188a39f0f288205 165b7d9570d2d12c 3a8678e32c3cfcde 06894860dc9d88d5 643bd73e2fc11587 b23251387745f7f8 070ff374c52d0591 4ae90f07b8f0ded7 79fc6fc4776ae980
+report changed in 1000/1000 cases de5beb060f7f2c30 7188a39f0f288205 f2271c2e450b0c72 92789e18cb601299 165b7d9570d2d12c c8aa847c93d6b709 8f8711b0591aac71 3a8678e32c3cfcde 06894860dc9d88d5 643bd73e2fc11587
+trusted changed in 1000/1000 cases de5beb060f7f2c30 7188a39f0f288205 f2271c2e450b0c72 92789e18cb601299 165b7d9570d2d12c c8aa847c93d6b709 8f8711b0591aac71 3a8678e32c3cfcde 06894860dc9d88d5 643bd73e2fc11587
+identical changed in 0/1000 cases
+exit_codes changed in 384/1000 cases de5beb060f7f2c30 7188a39f0f288205 165b7d9570d2d12c 3a8678e32c3cfcde 06894860dc9d88d5 643bd73e2fc11587 b23251387745f7f8 070ff374c52d0591 4ae90f07b8f0ded7 79fc6fc4776ae980
+Verified preserved v1 reports and production sources, plus all original ledger paths available
+Ledger 639 {'A': 175, 'decided': 136, 'B': 99, 'D': 55, 'C': 74, 'E': 100}
+Moves {('A', 'abstain', 'negative'): 175, ('decided', 'positive', 'positive'): 136, ('B', 'abstain', 'abstain'): 99, ('D', 'abstain', 'abstain'): 55, ('C', 'abstain', 'abstain'): 74, ('E', 'abstain', 'abstain'): 100}
+Terminal locations {'different-job,during': 20, 'later-step': 140, 'different-job,later-step': 55, 'different-job': 35, 'during,later-step': 18, 'during': 43}
+Cases 1728 Verified 1728
+truth {(1, 'abstain'): 408, (0, 'abstain'): 576, (1, 'positive'): 399, (0, 'negative'): 345}
+label {('abstain', 'abstain'): 888, ('positive', 'positive'): 351, ('negative', 'negative'): 297, ('abstain', 'negative'): 48, ('abstain', 'positive'): 48, ('negative', 'abstain'): 72, ('positive', 'abstain'): 24}
+Original / regression decisions 397 572
+Independent agreement 1536

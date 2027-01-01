@@ -1,0 +1,68 @@
+﻿[
+    {
+        "command":  "version",
+        "code":  0,
+        "ms":  19,
+        "lines":  1
+    },
+    {
+        "command":  "doctor --offline",
+        "code":  0,
+        "ms":  16,
+        "lines":  2
+    },
+    {
+        "command":  "verify benchmarks/phase2/v2/live/case --strict --digest ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe",
+        "code":  0,
+        "ms":  97,
+        "lines":  2
+    },
+    {
+        "command":  "coverage benchmarks/phase2/v2/live/case --json",
+        "code":  0,
+        "ms":  83,
+        "lines":  1
+    },
+    {
+        "command":  "gaps benchmarks/phase2/v2/live/case --json",
+        "code":  0,
+        "ms":  80,
+        "lines":  1
+    },
+    {
+        "command":  "explain F-424ac49f8906a68a --bundle benchmarks/phase2/v2/live/case --json",
+        "code":  0,
+        "ms":  85,
+        "lines":  1
+    },
+    {
+        "command":  "report benchmarks/phase2/v2/live/case --format text",
+        "code":  0,
+        "ms":  99,
+        "lines":  51
+    },
+    {
+        "command":  "analyze benchmarks/phase2/v2/live/case --json",
+        "code":  3,
+        "ms":  126,
+        "lines":  1
+    },
+    {
+        "command":  "compare benchmarks/phase2/v2/live/case benchmarks/phase2/v2/live/cache-read --json",
+        "code":  0,
+        "ms":  167,
+        "lines":  1
+    },
+    {
+        "command":  "verify benchmarks/phase2/v2/live/limit2 --strict",
+        "code":  0,
+        "ms":  86,
+        "lines":  2
+    },
+    {
+        "command":  "verify benchmarks/phase2/v2/live/rerun-window --strict",
+        "code":  0,
+        "ms":  96,
+        "lines":  2
+    }
+]

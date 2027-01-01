@@ -1,0 +1,15 @@
+{
+  "candidate_sha256": "dd88fe87902956c71c4997718dc20ee7c52aced244a29b3197f6589381cfc85f",
+  "count": 1728,
+  "crashes": 0,
+  "duplicates": 0,
+  "errors": 0,
+  "import_failures": 0,
+  "invalid": 0,
+  "missing": 0,
+  "predictions_sha256": "872024a5884fd46fbc58e15625d5fe358782cf1c0e7f1975087a966e608ccae5",
+  "raw": "5f573c030d063a9cc2ce580908f111418dbd45b90aa739838265ad796815ac10",
+  "seal_sha256": "6f950670ab5cb4ec24bfd47bdf2ddab771ff1d7d3edb4328482520feb5910230",
+  "split": "legacy",
+  "valid": true
+}

@@ -1,0 +1,71 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  native:
+    name: Native ${{ matrix.target }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-2025
+            target: windows-amd64
+          - os: ubuntu-24.04
+            target: linux-amd64
+          - os: ubuntu-24.04-arm
+            target: linux-arm64
+          - os: macos-15-intel
+            target: darwin-amd64
+          - os: macos-15
+            target: darwin-arm64
+    runs-on: ${{ matrix.os }}
+    env:
+      GOTOOLCHAIN: local
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Build native CLI
+        shell: bash
+        run: |
+          name=runwitness-ci
+          if [[ "$RUNNER_OS" == Windows ]]; then name=runwitness-ci.exe; fi
+          CGO_ENABLED=0 go build -mod=readonly -trimpath -buildvcs=false -o "$name" ./cmd/runwitness
+      - name: Unit and integration tests
+        run: go test ./...
+      - name: Static analysis
+        run: go vet ./...
+      - name: Race detector
+        if: runner.os == 'Linux' || runner.os == 'macOS'
+        run: go test -race ./...
+      - name: Documentation links
+        run: go run ./scripts/checkdocs
+      - name: Native offline CLI and evidence verification
+        run: python scripts/ci_smoke.py
+      - name: Research consistency and publication audit
+        if: matrix.target == 'linux-amd64'
+        run: |
+          python3 scripts/publication_audit.py
+          python3 benchmarks/product/check.py
+          python3 benchmarks/product/verify-original.py
+          python3 benchmarks/phase4/live/verify.py
+          python3 benchmarks/dataset.py --check
+          python3 benchmarks/check_tables.py
+          python3 benchmarks/test_verifier.py
+      - name: Lint and known vulnerability checks
+        if: matrix.target == 'linux-amd64'
+        run: |
+          go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0 run
+          go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...

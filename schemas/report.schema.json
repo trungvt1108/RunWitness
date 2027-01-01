@@ -1,0 +1,948 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunWitness report v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "tool": {
+      "type": "string"
+    },
+    "repo": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "string"
+    },
+    "incident": {
+      "type": "string"
+    },
+    "collected": {
+      "type": "string"
+    },
+    "since": {
+      "type": "string"
+    },
+    "until": {
+      "type": "string"
+    },
+    "completeness": {
+      "type": "string"
+    },
+    "affected": {
+      "type": "boolean"
+    },
+    "alert": {
+      "type": "boolean"
+    },
+    "verdict": {
+      "type": "string"
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "observed": {
+            "type": "integer"
+          },
+          "expected": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "observed",
+          "expected",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "integer"
+          },
+          "attempt": {
+            "type": "integer"
+          },
+          "job": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer"
+          },
+          "id": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "stage": {
+            "type": "string"
+          },
+          "sha": {
+            "type": "string"
+          },
+          "states": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "execution": {
+            "enum": [
+              "OBSERVED",
+              "SKIPPED",
+              "NOT_OBSERVED",
+              "CONFLICTING",
+              "UNKNOWN",
+              "REPORTED"
+            ]
+          },
+          "match": {
+            "enum": [
+              "EXACT_KNOWN_BAD_MATCH",
+              "POTENTIAL_MATCH",
+              "NO_KNOWN_MATCH",
+              "UNKNOWN"
+            ]
+          },
+          "window": {
+            "type": "string"
+          },
+          "verdict": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "missing": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "counter_evidence": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "limitation": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "reasoning": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "alternatives": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "invocation_completeness": {
+            "type": "string"
+          },
+          "step_status": {
+            "type": "string"
+          },
+          "job_status": {
+            "type": "string"
+          },
+          "stage_evidence": {
+            "type": "object",
+            "properties": {
+              "invocation_declared": {
+                "type": "boolean"
+              },
+              "registration": {
+                "type": "string"
+              },
+              "entry": {
+                "type": "string"
+              },
+              "outcome": {
+                "type": "string"
+              },
+              "join": {
+                "type": "string"
+              },
+              "declaration_ordinal": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": false
+          },
+          "source_trust": {
+            "type": "string"
+          },
+          "reported_execution": {
+            "type": "string"
+          },
+          "unresolved_assumptions": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "run",
+          "attempt",
+          "job",
+          "step",
+          "id",
+          "rule",
+          "action",
+          "stage",
+          "sha",
+          "states",
+          "execution",
+          "match",
+          "window",
+          "verdict",
+          "explanation",
+          "evidence",
+          "missing",
+          "counter_evidence",
+          "limitation",
+          "next"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "integer"
+          },
+          "attempt": {
+            "type": "integer"
+          },
+          "job": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "impact": {
+            "type": "string"
+          },
+          "recovery": {
+            "type": "string"
+          },
+          "affected_evidence": {
+            "type": "string"
+          },
+          "affected_decisions": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "run",
+          "attempt",
+          "job",
+          "step",
+          "kind",
+          "locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "exposure": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "run": {
+                "type": "integer"
+              },
+              "workflow": {
+                "type": "string"
+              },
+              "configured": {
+                "type": "object",
+                "properties": {
+                  "digest": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "permissions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "jobs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "key": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "uses": {
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "action": {
+                                    "type": "string"
+                                  },
+                                  "name": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required": [
+                                  "action"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "permissions": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "environment": {
+                          "type": "string"
+                        },
+                        "runner": {
+                          "type": "string"
+                        },
+                        "deployment": {
+                          "type": "boolean"
+                        },
+                        "publication": {
+                          "type": "boolean"
+                        },
+                        "calls": {
+                          "type": "string"
+                        },
+                        "call_chain": {
+                          "type": "string"
+                        },
+                        "call_digest": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "key",
+                        "name",
+                        "uses",
+                        "deployment",
+                        "publication"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "secret_names": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "digest",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "effective_permissions": {
+                "type": "string"
+              },
+              "impact": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "run",
+              "workflow",
+              "configured",
+              "effective_permissions",
+              "impact"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "integer"
+          },
+          "attempt": {
+            "type": "integer"
+          },
+          "job": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer"
+          },
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string"
+          },
+          "observation": {
+            "type": "string"
+          },
+          "digest": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "run",
+          "attempt",
+          "job",
+          "step",
+          "id",
+          "type",
+          "locator",
+          "observation",
+          "digest"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "requests": {
+      "type": "integer"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "jobs": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "integer"
+          },
+          "attempt": {
+            "type": "integer"
+          },
+          "job": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "conclusion": {
+            "type": "string"
+          },
+          "progress": {
+            "type": "string"
+          },
+          "cause": {
+            "type": "string"
+          },
+          "relevance": {
+            "type": "string"
+          },
+          "log_availability": {
+            "type": "string"
+          },
+          "step_evidence": {
+            "type": "string"
+          },
+          "target_attribution": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "uncertainty": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "local_gap_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "blocking_gap_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "inherited_gap_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "context_gap_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "run",
+          "attempt",
+          "job",
+          "step",
+          "name",
+          "conclusion",
+          "progress",
+          "cause",
+          "relevance",
+          "log_availability",
+          "step_evidence",
+          "target_attribution",
+          "scope",
+          "uncertainty"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "inventory_scope": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "enum": [
+            "created",
+            "attempt_started"
+          ]
+        },
+        "created_from": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "budget": {
+          "type": "integer"
+        },
+        "exhausted": {
+          "type": "boolean"
+        },
+        "visible_only": {
+          "type": "boolean"
+        },
+        "resume_hits": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "filter",
+        "limit",
+        "budget",
+        "exhausted",
+        "visible_only",
+        "resume_hits"
+      ],
+      "additionalProperties": false
+    },
+    "target_completeness": {
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "POSITIVE",
+        "NEGATIVE",
+        "ABSTAIN"
+      ]
+    },
+    "scope_notes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "archive_receipts": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "integer"
+          },
+          "attempt": {
+            "type": "integer"
+          },
+          "job": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer"
+          },
+          "origin": {
+            "type": "string"
+          },
+          "native": {
+            "type": "string"
+          },
+          "retained": {
+            "type": "string"
+          },
+          "recovery": {
+            "type": "string"
+          },
+          "expected": {
+            "type": "integer"
+          },
+          "observed": {
+            "type": "integer"
+          },
+          "root_log_digests": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "receipts": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "object",
+              "properties": {
+                "run": {
+                  "type": "integer"
+                },
+                "attempt": {
+                  "type": "integer"
+                },
+                "job": {
+                  "type": "integer"
+                },
+                "locator": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "digest": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidence_policy": {
+      "type": "string"
+    },
+    "leads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "repo": {
+            "type": "string"
+          },
+          "workflow": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "sha": {
+            "type": "string"
+          },
+          "stage": {
+            "type": "string"
+          },
+          "priority": {
+            "enum": [
+              "HIGH_PRIORITY_REVIEW",
+              "POTENTIAL_EXPOSURE",
+              "CONFIGURATION_REFERENCE",
+              "INSUFFICIENT_EVIDENCE"
+            ]
+          },
+          "ioc_match": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "source_trust": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "run": {
+            "type": "integer"
+          },
+          "attempt": {
+            "type": "integer"
+          },
+          "job": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer"
+          },
+          "findings": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "uncertainty": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "counter_evidence": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "gap_ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "repo",
+          "workflow",
+          "action",
+          "sha",
+          "stage",
+          "priority",
+          "ioc_match",
+          "source",
+          "source_trust",
+          "next",
+          "run",
+          "attempt",
+          "job",
+          "step",
+          "findings",
+          "evidence",
+          "uncertainty",
+          "counter_evidence",
+          "gap_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "triage_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "observed": {
+            "type": "integer"
+          },
+          "expected": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "observed",
+          "expected",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "triage_definitions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "tool",
+    "repo",
+    "origin",
+    "incident",
+    "collected",
+    "completeness",
+    "affected",
+    "alert",
+    "verdict",
+    "coverage",
+    "findings",
+    "gaps",
+    "exposure",
+    "evidence",
+    "requests",
+    "limitations",
+    "leads",
+    "triage_counts",
+    "triage_definitions"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,26 @@
+go mod verify exit 0
+all modules verified
+go vet ./... exit 0
+golangci-lint run exit 0
+0 issues.
+actionlint CI and release exit 0
+go run ./scripts/checkdocs exit 0
+Checked 363 local Markdown file links
+python benchmarks/dataset.py --check exit 0
+{"seed":42,"sha256":{"development":"7e6e7867e637cd1d3a220804a680703b934573542187c229c31c765ebbc434fa","holdout":"6d61c2d32da3ead29177ff66382b4cafd2b6d57a08bcaae6f3a286783f28083d","validation":"2cba70d6005113329373571defe3482625017a7827f7c1d9f146904a817599e5"},"version":"1.0"}
+python benchmarks/verify.py exit 0
+Verified 1000 rows, summaries and 4 marked documentation claims. Unexpected CLI outcomes: 311.
+python benchmarks/verify.py benchmarks/release --compare benchmarks/results exit 0
+Verified 1000 rows, summaries and 4 marked documentation claims. Unexpected CLI outcomes: 311.
+Verified 1000 rows, summaries and 4 marked documentation claims. Unexpected CLI outcomes: 311.
+answer changed in 0/1000 cases
+report changed in 0/1000 cases
+trusted changed in 0/1000 cases
+identical changed in 0/1000 cases
+exit_codes changed in 0/1000 cases
+python benchmarks/test_verifier.py exit 0
+python benchmarks/check_release.py exit 0
+Verified 19 production file digests
+Measured candidate SHA-256 matched
+python benchmarks/check_tables.py exit 0
+Reconciled 24 execution, ablation, scaling and research claims

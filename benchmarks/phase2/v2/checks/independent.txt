@@ -1,0 +1,3 @@
+﻿Cases 1728 Verified 1728
+truth {(1, 'abstain'): 408, (0, 'abstain'): 576, (1, 'positive'): 399, (0, 'negative'): 345}
+label {('abstain', 'abstain'): 888, ('positive', 'positive'): 351, ('negative', 'negative'): 297, ('abstain', 'negative'): 48, ('abstain', 'positive'): 48, ('negative', 'abstain'): 72, ('positive', 'abstain'): 24}

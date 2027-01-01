@@ -1,0 +1,65 @@
+name: RunWitness lab
+run-name: RunWitness lab ${{ inputs.mode }}
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        required: true
+        type: choice
+        options: [success, skip, failure, cancel, partial, full, matrix, composite, repeat, interrupt, revision]
+permissions: {}
+jobs:
+  probe:
+    if: ${{ !contains(fromJSON('["matrix","composite","repeat","interrupt","revision"]'), inputs.mode) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: echo 'RunWitness synthetic start'
+      - uses: LAB_REPO/probe@SHA_A
+        if: inputs.mode != 'skip'
+        with:
+          fail: ${{ inputs.mode == 'failure' }}
+      - name: Wait for cancellation
+        if: inputs.mode == 'cancel'
+        run: sleep 120
+  retry:
+    if: inputs.mode == 'partial' || inputs.mode == 'full' || inputs.mode == 'revision'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: LAB_REPO/probe@SHA_B
+        with:
+          fail: ${{ inputs.mode == 'partial' && github.run_attempt == '1' }}
+  matrix:
+    if: inputs.mode == 'matrix'
+    strategy:
+      matrix:
+        lane: [one, two]
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: LAB_REPO/probe@SHA_A
+  composite:
+    if: inputs.mode == 'composite'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: LAB_REPO/composite@SHA_B
+  repeat:
+    if: inputs.mode == 'repeat'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: LAB_REPO/probe@SHA_A
+      - uses: LAB_REPO/probe@SHA_B
+      - name: Named repeat
+        uses: LAB_REPO/probe@SHA_A
+  interrupt:
+    if: inputs.mode == 'interrupt'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Cancel during main
+        uses: LAB_REPO/probe@SHA_A
+        with:
+          wait: 'true'

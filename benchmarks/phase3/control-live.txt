@@ -1,0 +1,6 @@
+﻿Ledger 48 56 320 76 294
+Per-attempt Counter({(True, True): 40, (False, False): 12, (True, False): 4})
+Current archives Counter({(True, 1): 32, (False, 0): 8, (False, 1): 4, (True, 0): 4})
+Main entry count 52 48
+Incomplete archives 4
+Project scope POSITIVE PARTIAL 178

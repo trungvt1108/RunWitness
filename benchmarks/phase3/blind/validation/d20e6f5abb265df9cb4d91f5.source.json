@@ -1,0 +1,1 @@
+{"collected":"2026-04-18T09:30:00.000Z","expected_runs":1,"repo":"lunar-team/indigo-service","runs":[{"attempts":1,"created":"2026-04-18T08:58:00.000Z","event":"workflow_dispatch","head":"d91c866ea9a63678f432130b9eaaa482f93f455d","history":[{"expected_jobs":1,"jobs":[],"number":1}],"id":67353075,"workflow":".github/workflows/ci.yml"}],"version":"1"}

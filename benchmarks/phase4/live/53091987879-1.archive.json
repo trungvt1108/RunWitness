@@ -1,0 +1,92 @@
+{
+  "run": 53091987879,
+  "attempt": 1,
+  "sha256": "1fded77d0c14f7af28826b109c3c9525b319ff4a568aca6658fba56945708110",
+  "members": [
+    {
+      "name": "0_carried.txt",
+      "size": 2810,
+      "sha256": "0c9e5e787992dad8d6aa6fcb49eb08a35d77289c28a4e36f0009fd0626a92155"
+    },
+    {
+      "name": "carried/system.txt",
+      "size": 689,
+      "sha256": "e33e0c8b75994e46810a838d76160bdaf5b1d450a6d87a59f903860f15f24878"
+    },
+    {
+      "name": "carried/1_Set up job.txt",
+      "size": 1895,
+      "sha256": "dd3baf895d1bb3cd51b9ab95829b936ac495c91b024c87866727e93e85c09c12"
+    },
+    {
+      "name": "carried/2_Pre Run trungvt1108_runwitness-lab_phase4@4fbc38b06d0b2eeb5a9da18af51921189b62e936.txt",
+      "size": 381,
+      "sha256": "530e3f1e6def4753afaf6b5a04215f69df8978a85d919addcd06e9e25022aec6"
+    },
+    {
+      "name": "carried/3_Run trungvt1108_runwitness-lab_phase4@4fbc38b06d0b2eeb5a9da18af51921189b62e936.txt",
+      "size": 382,
+      "sha256": "9255efeebd60aabee8cf62e52f77820609c14680420e9d858c7bc141a5e5addf"
+    },
+    {
+      "name": "carried/6_Post Run trungvt1108_runwitness-lab_phase4@4fbc38b06d0b2eeb5a9da18af51921189b62e936.txt",
+      "size": 103,
+      "sha256": "fec571b5b1daf7dffcba8c9080f52a6bfb45cfe15cd76c1ca36e938f50acf08d"
+    },
+    {
+      "name": "carried/7_Complete job.txt",
+      "size": 61,
+      "sha256": "3f1847c474acb3cb54ea7af01fd85cc186853e7ffea13fcfaad12ac47835d25e"
+    },
+    {
+      "name": "2_witness.txt",
+      "size": 4239,
+      "sha256": "d704895040d2820a0deed0f1812e27fd93c6893b71748733003bf25ee9ac982b"
+    },
+    {
+      "name": "witness/system.txt",
+      "size": 687,
+      "sha256": "0c226e221c3b170caa3611d1b4b85738d61f79d5e3fe78f89a965ed127157162"
+    },
+    {
+      "name": "witness/1_Set up job.txt",
+      "size": 2068,
+      "sha256": "e8af6de9383750f46b7ae0d499db2325ac3f358612d284923c2b25c2114143eb"
+    },
+    {
+      "name": "witness/2_Pre Shared label.txt",
+      "size": 380,
+      "sha256": "abda3b34c12a68612c22931fe523730efc2eaea7a6da35bae9ca97e6f164c43c"
+    },
+    {
+      "name": "witness/3_Pre Shared label.txt",
+      "size": 336,
+      "sha256": "15002052eed1c986b2f6cef6eafd799129dc361931bc87ddd49f55c0b54162bf"
+    },
+    {
+      "name": "witness/4_Ordinary output.txt",
+      "size": 826,
+      "sha256": "21dfb2f2acd6ce603502d4cd89b09e4f77dcbb6c2628d30d4cbce5ce6caef9bc"
+    },
+    {
+      "name": "witness/5_Shared label.txt",
+      "size": 381,
+      "sha256": "3a89de24f074c1f7c86f8c11a68fed37da7111dde597b92e8f2b04fd5556e2eb"
+    },
+    {
+      "name": "witness/13_Post Shared label.txt",
+      "size": 105,
+      "sha256": "cd194dc498e44da06e0a5595fc387ab81cd4b31b91e29e2f99b86ad295247f69"
+    },
+    {
+      "name": "witness/14_Post Shared label.txt",
+      "size": 103,
+      "sha256": "82741dc5701e3ab1be0db7100c1c871c4316ccad0681793d4ab5c6ce9e772f61"
+    },
+    {
+      "name": "witness/15_Complete job.txt",
+      "size": 61,
+      "sha256": "12d6a95f05bac0b1ccc823bc7b7200852ffa1cb017abf4447e43576d0ee7997b"
+    }
+  ]
+}

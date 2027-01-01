@@ -1,0 +1,207 @@
+{
+  "wincheck": {
+    "exit": 0,
+    "command": "go test -count=1 ./...",
+    "output": "ok  \tgithub.com/trungvt1108/RunWitness/benchmarks/perf\t1.496s\n?   \tgithub.com/trungvt1108/RunWitness/cmd/runwitness\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/incidents\t0.869s\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t1.164s\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t2.606s\nok  \tgithub.com/trungvt1108/RunWitness/internal/cli\t3.096s\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t0.627s\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t0.613s\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t0.774s\n?   \tgithub.com/trungvt1108/RunWitness/internal/reporting\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/lab\t2.493s\n?   \tgithub.com/trungvt1108/RunWitness/lab/observations\t[no test files]\n?   \tgithub.com/trungvt1108/RunWitness/scripts/checkdocs\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t2.419s\n?   \tgithub.com/trungvt1108/RunWitness/scripts/release\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/tests/integration\t3.492s\nok  \tgithub.com/trungvt1108/RunWitness/tests/pilot\t0.475s\n"
+  },
+  "winrace": {
+    "exit": 0,
+    "command": "$env:CC=(Get-ChildItem .tools/llvm*/bin/x86_64-w64-mingw32-clang.exe).FullName\n$env:CGO_ENABLED=1\ngo test -race -count=1 ./...",
+    "output": "ok  \tgithub.com/trungvt1108/RunWitness/benchmarks/perf\t3.078s\n?   \tgithub.com/trungvt1108/RunWitness/cmd/runwitness\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/incidents\t1.678s\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t2.043s\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t4.090s\nok  \tgithub.com/trungvt1108/RunWitness/internal/cli\t5.678s\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t6.252s\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t1.819s\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t2.831s\n?   \tgithub.com/trungvt1108/RunWitness/internal/reporting\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/lab\t2.504s\n?   \tgithub.com/trungvt1108/RunWitness/lab/observations\t[no test files]\n?   \tgithub.com/trungvt1108/RunWitness/scripts/checkdocs\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t13.920s\n?   \tgithub.com/trungvt1108/RunWitness/scripts/release\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/tests/integration\t4.393s\nok  \tgithub.com/trungvt1108/RunWitness/tests/pilot\t1.557s\n"
+  },
+  "linuxtests": {
+    "exit": 0,
+    "command": "docker run --rm -v \"${PWD}:/src:ro\" -w /src golang:1.27.5-bookworm sh -ec '\nexport GOMAXPROCS=4\ngo version\ngo mod verify\ngo test -count=1 ./...\ngo test -race ./...\ngo vet ./...\ncd dist/v0.1.0-dev.3\nsha256sum -c SHA256SUMS\ncp runwitness-linux-amd64 /tmp/witness\nchmod +x /tmp/witness\ncd /tmp\n./witness version\n./witness doctor\n./witness demo --offline --output demo\n./witness verify demo --strict\n./witness verify /src/benchmarks/phase3/v3/hosted/enriched --strict --digest $(sha256sum /src/benchmarks/phase3/v3/hosted/enriched/manifest.json | cut -c1-64)\n'",
+    "output": "go version go1.27.5 linux/amd64\nall modules verified\ngo: downloading go.yaml.in/yaml/v4 v4.0.0\nok  \tgithub.com/trungvt1108/RunWitness/benchmarks/perf\t0.006s\n?   \tgithub.com/trungvt1108/RunWitness/cmd/runwitness\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/incidents\t0.012s\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t0.028s\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t0.862s\nok  \tgithub.com/trungvt1108/RunWitness/internal/cli\t0.545s\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t0.143s\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t0.013s\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t0.083s\n?   \tgithub.com/trungvt1108/RunWitness/internal/reporting\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/lab\t0.077s\n?   \tgithub.com/trungvt1108/RunWitness/lab/observations\t[no test files]\n?   \tgithub.com/trungvt1108/RunWitness/scripts/checkdocs\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t0.952s\n?   \tgithub.com/trungvt1108/RunWitness/scripts/release\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/tests/integration\t1.274s\nok  \tgithub.com/trungvt1108/RunWitness/tests/pilot\t0.007s\nok  \tgithub.com/trungvt1108/RunWitness/benchmarks/perf\t1.025s\n?   \tgithub.com/trungvt1108/RunWitness/cmd/runwitness\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/incidents\t1.030s\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t1.116s\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t1.592s\nok  \tgithub.com/trungvt1108/RunWitness/internal/cli\t1.996s\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t1.203s\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t1.018s\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t1.330s\n?   \tgithub.com/trungvt1108/RunWitness/internal/reporting\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/lab\t1.035s\n?   \tgithub.com/trungvt1108/RunWitness/lab/observations\t[no test files]\n?   \tgithub.com/trungvt1108/RunWitness/scripts/checkdocs\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t11.178s\n?   \tgithub.com/trungvt1108/RunWitness/scripts/release\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/tests/integration\t1.817s\nok  \tgithub.com/trungvt1108/RunWitness/tests/pilot\t1.017s\nsbom.cdx.json: OK\nrunwitness-windows-amd64.exe: OK\nrunwitness-linux-amd64: OK\nrunwitness-linux-arm64: OK\nrunwitness-darwin-amd64: OK\nrunwitness-darwin-arm64: OK\nrunwitness 0.1.0-dev.3\nlinux/amd64 · 6 incident definitions validated · offline ready\nTry runwitness demo --offline. Collection needs Actions and Contents read access.\nRunWitness  lab/example  ·  synthetic  ·  synthetic\nKNOWN_BAD_EXECUTION / CONFLICTING   6 gaps   0 requests\nIncident decision POSITIVE  ·  Target CONFLICTING  ·  Job outcomes 5\nF-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_EXECUTION\n  OBSERVED · stage main · step success · Preserve remaining logs and review workflow permissions and independent audit records.\nF-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION\n  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.\nF-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE\n  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.\nF-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE\n  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.\n  gap  G-42b6ff93ac9113965368 job inconsistent_step_timeline runs/1/attempts/2/jobs/101 UNRESOLVED\n  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED\n  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-408f3ee59d474560f71f job conflict runs/4/attempts/1/jobs/400 UNRESOLVED\nUse gaps for the complete list.\nSynthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the edited copy.\nManifest SHA-256 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6\nself-consistent · 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6 · CONFLICTING\nUse --strict --digest with a hash retained independently of this directory.\ntrusted digest matched · be01715eb4a0d1a6784116c8c3da745d9d5c51bf895e2eb37e67ea5d1b00dde6 · PARTIAL\nUse --strict --digest with a hash retained independently of this directory.\n"
+  },
+  "linuxclean": {
+    "exit": 0,
+    "command": "docker run --rm -v \"${PWD}:/src:ro\" -w /src golang:1.27.5-bookworm sh -ec '\nexport GOMAXPROCS=4\nmkdir /tmp/clean\ncd /tmp/clean\ncp /src/go.mod /src/go.sum .\ncp -r /src/cmd /src/internal /src/incidents .\nexport CGO_ENABLED=0\nexport GOBIN=/tmp/standalone\ngo mod download\nexport GOPROXY=off\ngo mod verify\ngo install -mod=readonly -trimpath -buildvcs=false ./cmd/runwitness\necho Rebuilt and distributed digests\nsha256sum /tmp/standalone/runwitness /src/dist/v0.1.0-dev.3/runwitness-linux-amd64\ngo version -m /tmp/standalone/runwitness\ngo version -m /src/dist/v0.1.0-dev.3/runwitness-linux-amd64\ncmp /tmp/standalone/runwitness /src/dist/v0.1.0-dev.3/runwitness-linux-amd64\n/tmp/standalone/runwitness doctor --offline\n/tmp/standalone/runwitness demo --offline --output smoke3\n/tmp/standalone/runwitness verify smoke3 --strict --digest $(sha256sum smoke3/manifest.json |cut -c1-64)\n'",
+    "output": "all modules verified\nRebuilt and distributed digests\ne76d55df2ee3ec7bb53a986bc73229f58f275963cf11f859887c151324bae3e9  /tmp/standalone/runwitness\ne76d55df2ee3ec7bb53a986bc73229f58f275963cf11f859887c151324bae3e9  /src/dist/v0.1.0-dev.3/runwitness-linux-amd64\n/tmp/standalone/runwitness: go1.27.5\n\tpath\tgithub.com/trungvt1108/RunWitness/cmd/runwitness\n\tmod\tgithub.com/trungvt1108/RunWitness\t(devel)\t\n\tdep\tgo.yaml.in/yaml/v4\tv4.0.0\th1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\t-trimpath=true\n\tbuild\tDefaultGODEBUG=tracebacklabels=0,x509sslcertoverrideplatform=0\n\tbuild\tCGO_ENABLED=0\n\tbuild\tGOARCH=amd64\n\tbuild\tGOOS=linux\n\tbuild\tGOAMD64=v1\n/src/dist/v0.1.0-dev.3/runwitness-linux-amd64: go1.27.5\n\tpath\tgithub.com/trungvt1108/RunWitness/cmd/runwitness\n\tmod\tgithub.com/trungvt1108/RunWitness\t(devel)\t\n\tdep\tgo.yaml.in/yaml/v4\tv4.0.0\th1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\t-trimpath=true\n\tbuild\tDefaultGODEBUG=tracebacklabels=0,x509sslcertoverrideplatform=0\n\tbuild\tCGO_ENABLED=0\n\tbuild\tGOARCH=amd64\n\tbuild\tGOOS=linux\n\tbuild\tGOAMD64=v1\nlinux/amd64 · 6 incident definitions validated · offline ready\nTry runwitness demo --offline. Collection needs Actions and Contents read access.\nSynthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the edited copy.\nManifest SHA-256 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6\nRunWitness  lab/example  ·  synthetic  ·  synthetic\nKNOWN_BAD_EXECUTION / CONFLICTING   6 gaps   0 requests\nIncident decision POSITIVE  ·  Target CONFLICTING  ·  Job outcomes 5\nF-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_EXECUTION\n  OBSERVED · stage main · step success · Preserve remaining logs and review workflow permissions and independent audit records.\nF-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION\n  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.\nF-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE\n  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.\nF-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE\n  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.\n  gap  G-42b6ff93ac9113965368 job inconsistent_step_timeline runs/1/attempts/2/jobs/101 UNRESOLVED\n  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED\n  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-408f3ee59d474560f71f job conflict runs/4/attempts/1/jobs/400 UNRESOLVED\nUse gaps for the complete list.\ntrusted digest matched · 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6 · CONFLICTING\nUse --strict --digest with a hash retained independently of this directory.\n"
+  },
+  "aftergo": {
+    "exit": 0,
+    "command": "go vet ./...",
+    "output": ""
+  },
+  "linter": {
+    "exit": 0,
+    "command": ".tools/golangci-lint.exe run",
+    "output": "0 issues.\n"
+  },
+  "fmt": {
+    "exit": 0,
+    "command": "gofmt -l cmd internal incidents scripts",
+    "output": ""
+  },
+  "vuln": {
+    "exit": 0,
+    "command": ".tools/govulncheck.exe ./...",
+    "output": "No vulnerabilities found.\n"
+  },
+  "actionlint2": {
+    "exit": 0,
+    "command": ".tools/actionlint.exe",
+    "output": ""
+  },
+  "smoke": {
+    "exit": 0,
+    "command": "$env:GH_TOKEN=$null\n$env:GITHUB_TOKEN=$null\n$rootdir='dist/phase3/windows-'+[guid]::NewGuid().ToString('N')\n$env:GOBIN=[System.IO.Path]::GetFullPath($rootdir)\ngo install -mod=readonly -trimpath -buildvcs=false ./cmd/runwitness\nif($LASTEXITCODE){exit 7}\n$bin=Join-Path $env:GOBIN 'runwitness.exe'\nif((Get-FileHash $bin).Hash -ne (Get-FileHash dist/v0.1.0-dev.3/runwitness-windows-amd64.exe).Hash){ throw 'build drift'}\nSet-Location $rootdir\n& $bin version\n& $bin doctor --offline\n& $bin demo --offline --output fresh\nif($LASTEXITCODE -ne 0){exit 8}\n$hash=(Get-FileHash fresh/manifest.json).Hash.ToLower()\n& $bin verify fresh --strict --digest $hash\nif($LASTEXITCODE){exit 9}\n& $bin verify fresh --strict --digest ('0'*64)\nif($LASTEXITCODE -ne 4){exit 10}\nexit 0",
+    "output": "runwitness 0.1.0-dev.3\nwindows/amd64 · 6 incident definitions validated · offline ready\nTry runwitness demo --offline. Collection needs Actions and Contents read access.\nSynthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the edited copy.\nRunWitness  lab/example  ·  synthetic  ·  synthetic\nKNOWN_BAD_EXECUTION / CONFLICTING   6 gaps   0 requests\nIncident decision POSITIVE  ·  Target CONFLICTING  ·  Job outcomes 5\nF-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_EXECUTION\n  OBSERVED · stage main · step success · Preserve remaining logs and review workflow permissions and independent audit records.\nF-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION\n  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.\nF-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE\n  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.\nF-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE\n  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.\n  gap  G-42b6ff93ac9113965368 job inconsistent_step_timeline runs/1/attempts/2/jobs/101 UNRESOLVED\n  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED\n  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED\n  gap  G-408f3ee59d474560f71f job conflict runs/4/attempts/1/jobs/400 UNRESOLVED\nUse gaps for the complete list.\nManifest SHA-256 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6\ntrusted digest matched · 57daa997359043040c616cc7ffc0e7a487e09312dadf74af1acae11083937ff6 · CONFLICTING\nUse --strict --digest with a hash retained independently of this directory.\nrunwitness: trusted manifest digest mismatch\n"
+  },
+  "freshzip": {
+    "exit": 0,
+    "command": "go run ./scripts/release dist/phase3/clean-rebuild",
+    "output": "runwitness-windows-amd64.exe go1.27.5\nrunwitness-linux-amd64 go1.27.5\nrunwitness-linux-arm64 go1.27.5\nrunwitness-darwin-amd64 go1.27.5\nrunwitness-darwin-arm64 go1.27.5\n"
+  },
+  "schemasV3": {
+    "exit": 0,
+    "command": "$env:PYTHONPATH='.tools/schema'\npython benchmarks/phase3/schemas.py",
+    "output": "source literal 0 []\nsource enriched 0 []\nsource readonly 0 []\nreport literal 0 []\nreport enriched 0 []\nreport readonly 0 []\nincident literal 0 []\nincident enriched 0 []\nincident readonly 0 []\nmanifest literal 0 []\nmanifest enriched 0 []\nmanifest readonly 0 []\n"
+  },
+  "fuzzlog": {
+    "exit": 0,
+    "command": "go test ./internal/parser -run \"^$\" -fuzz FuzzLog -fuzztime 10s -parallel 2",
+    "output": "fuzz: elapsed: 0s, gathering baseline coverage: 0/58 completed\nfuzz: elapsed: 1s, gathering baseline coverage: 58/58 completed, now fuzzing with 2 workers\nfuzz: elapsed: 3s, execs: 28675 (9557/sec), new interesting: 4 (total: 62)\nfuzz: elapsed: 6s, execs: 42200 (4508/sec), new interesting: 6 (total: 64)\nfuzz: elapsed: 9s, execs: 42200 (0/sec), new interesting: 6 (total: 64)\nfuzz: elapsed: 11s, execs: 42200 (0/sec), new interesting: 6 (total: 64)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t13.259s\n"
+  },
+  "fuzzzip": {
+    "exit": 0,
+    "command": "go test ./internal/collector -run \"^$\" -fuzz FuzzArchive -fuzztime 10s -parallel 2",
+    "output": "fuzz: elapsed: 0s, gathering baseline coverage: 0/12 completed\nfuzz: elapsed: 0s, gathering baseline coverage: 12/12 completed, now fuzzing with 2 workers\nfuzz: elapsed: 3s, execs: 8671 (2890/sec), new interesting: 2 (total: 14)\nfuzz: elapsed: 6s, execs: 8671 (0/sec), new interesting: 2 (total: 14)\nfuzz: elapsed: 9s, execs: 8671 (0/sec), new interesting: 2 (total: 14)\nfuzz: elapsed: 11s, execs: 8671 (0/sec), new interesting: 2 (total: 14)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t13.051s\n"
+  },
+  "fuzzjson": {
+    "exit": 0,
+    "command": "go test ./internal/model -run \"^$\" -fuzz FuzzDecode -fuzztime 10s -parallel 2",
+    "output": "fuzz: elapsed: 0s, gathering baseline coverage: 0/121 completed\nfuzz: elapsed: 1s, gathering baseline coverage: 121/121 completed, now fuzzing with 2 workers\nfuzz: elapsed: 3s, execs: 14453 (4817/sec), new interesting: 11 (total: 132)\nfuzz: elapsed: 6s, execs: 14453 (0/sec), new interesting: 11 (total: 132)\nfuzz: elapsed: 9s, execs: 14453 (0/sec), new interesting: 11 (total: 132)\nfuzz: elapsed: 11s, execs: 14453 (0/sec), new interesting: 11 (total: 132)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t12.765s\n"
+  },
+  "tamper": {
+    "exit": 0,
+    "command": "go test -v -count=1 -run \"TestRejectTamperingEvenWithRecalculatedDigests|TestOfflineRoundTripAndExternalAnchor\" ./internal/bundle",
+    "output": "=== RUN   TestOfflineRoundTripAndExternalAnchor\n--- PASS: TestOfflineRoundTripAndExternalAnchor (0.41s)\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/duplicate_evidence\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/duplicate_finding\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/dangling_link\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/unsupported_positive\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/coverage\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/summary\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/bad_incident\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/wrong_hierarchy\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/different_observation\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/markup\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/markdown\n--- PASS: TestRejectTamperingEvenWithRecalculatedDigests (1.71s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/duplicate_evidence (0.09s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/duplicate_finding (0.14s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/dangling_link (0.10s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/unsupported_positive (0.09s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/coverage (0.19s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/summary (0.13s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/bad_incident (0.20s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/wrong_hierarchy (0.23s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/different_observation (0.35s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/markup (0.14s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/markdown (0.07s)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t4.604s\n"
+  },
+  "integ": {
+    "exit": 0,
+    "command": "python benchmarks/phase3/integrity.py dist/v0.1.0-dev.3/runwitness-windows-amd64.exe",
+    "output": "Detected 100 changes across report and source against the archived trusted digest.\n"
+  },
+  "strictold": {
+    "exit": 0,
+    "command": "dist/v0.1.0-dev.2/runwitness-windows-amd64.exe verify benchmarks/phase2/v2/live/case --strict --digest ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe",
+    "output": "trusted digest matched · ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe · PARTIAL\nUse --strict --digest with a hash retained independently of this directory.\n"
+  },
+  "strictnegative": {
+    "exit": 0,
+    "command": "& dist/v0.1.0-dev.3/runwitness-windows-amd64.exe verify benchmarks/phase2/v2/live/case --strict\nif ($LASTEXITCODE -ne 4){exit 7}\nexit 0",
+    "output": "runwitness: replay requires the original tool version. Use the matching archived CLI with a separately trusted digest\n"
+  },
+  "trusted": {
+    "exit": 0,
+    "command": "& dist/v0.1.0-dev.3/runwitness-windows-amd64.exe verify benchmarks/phase3/v3/hosted/readonly --strict --digest fd948f59df8652fc693c51dc3d6a125f4175c367dbf5713d73ce3c9ca056965e",
+    "output": "trusted digest matched · fd948f59df8652fc693c51dc3d6a125f4175c367dbf5713d73ce3c9ca056965e · PARTIAL\nUse --strict --digest with a hash retained independently of this directory.\n"
+  },
+  "preflight": {
+    "exit": 0,
+    "command": "python benchmarks/phase2/preflight.py dist/v0.1.0-dev.2/runwitness-windows-amd64.exe",
+    "output": "Verified all five lab projections, including the retained budget stop\nIndependent unsupported calls 96\nChanged scope: 311 execution cases and 73 pre-mutation imports\nAll import transitions {('abstain', 'negative'): 198, ('negative', 'negative'): 70, ('positive', 'positive'): 404, ('abstain', 'abstain'): 328}\nFrozen identity 1ca34590a9824f9d2eafd1b05fc20935802cf4d72425549bc3e0002dec4cfe94\nTrusted manifest ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe\n"
+  },
+  "ciold": {
+    "exit": 0,
+    "command": "python benchmarks/phase3/preserve.py",
+    "output": "verified 136 immutable files\nlab 320 178 Counter({'COUNT_AGREES_WITH_GAPS': 316, 'UNRESOLVED': 4})\nindependent Counter({('abstain', 'abstain'): 888, ('positive', 'positive'): 351, ('negative', 'negative'): 297, ('negative', 'abstain'): 72, ('abstain', 'negative'): 48, ('abstain', 'positive'): 48, ('positive', 'abstain'): 24})\nmandatory Counter({('timestamp_boundary', 'negative'): 24, ('timestamp_boundary', 'positive'): 24, ('identical_steps', 'positive'): 24, ('identical_steps', 'negative'): 24})\nexecution Counter({'positive': 338, 'abstain': 328, 'negative': 234})\nintegrity 100\nreusable ['163798320801', '163800092760', '163801758544', '163803671702']\nreference ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe\n"
+  },
+  "realcoverage": {
+    "exit": 0,
+    "command": "go test -count=1 -cover ./internal/analysis ./internal/collector ./internal/parser",
+    "output": "ok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t1.694s\tcoverage: 81.0% of statements\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t1.720s\tcoverage: 84.8% of statements\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t1.257s\tcoverage: 96.7% of statements\n"
+  },
+  "covall": {
+    "exit": 0,
+    "command": "go tool cover -func dist/phase3/full3.out |select -last 1",
+    "output": "total:\t\t\t\t\t\t\t\t\t(statements)\t\t80.0%\n"
+  },
+  "covc": {
+    "exit": 0,
+    "command": "go tool cover -func dist/phase3/core-final.out | select -last 1",
+    "output": "total:\t\t\t\t\t\t\t\t\t(statements)\t\t88.0%\n"
+  },
+  "trivia": {
+    "exit": 0,
+    "command": "go test -v -count=1 -run TestAttemptCarry ./internal/analysis",
+    "output": "=== RUN   TestAttemptCarry\n--- PASS: TestAttemptCarry (0.00s)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t1.120s\n"
+  },
+  "realtime": {
+    "exit": 0,
+    "command": "go test -v -count=1 -run TestReferenceProof ./internal/collector",
+    "output": "=== RUN   TestReferenceProof\n--- PASS: TestReferenceProof (0.00s)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t0.333s\n"
+  },
+  "omission": {
+    "exit": 0,
+    "command": "go test -count=1 -v ./internal/collector",
+    "output": "=== RUN   TestArchives\n--- PASS: TestArchives (0.00s)\n=== RUN   TestRedirectBoundary\n--- PASS: TestRedirectBoundary (0.00s)\n=== RUN   TestStatusLedger\n=== RUN   TestStatusLedger/401\n=== RUN   TestStatusLedger/403\n=== RUN   TestStatusLedger/404\n=== RUN   TestStatusLedger/410\n=== RUN   TestStatusLedger/422\n=== RUN   TestStatusLedger/429\n=== RUN   TestStatusLedger/500\n=== RUN   TestStatusLedger/502\n=== RUN   TestStatusLedger/503\n=== RUN   TestStatusLedger/307\n=== RUN   TestStatusLedger/206\n=== RUN   TestStatusLedger/200\n--- PASS: TestStatusLedger (0.03s)\n    --- PASS: TestStatusLedger/401 (0.01s)\n    --- PASS: TestStatusLedger/403 (0.00s)\n    --- PASS: TestStatusLedger/404 (0.00s)\n    --- PASS: TestStatusLedger/410 (0.00s)\n    --- PASS: TestStatusLedger/422 (0.00s)\n    --- PASS: TestStatusLedger/429 (0.00s)\n    --- PASS: TestStatusLedger/500 (0.00s)\n    --- PASS: TestStatusLedger/502 (0.00s)\n    --- PASS: TestStatusLedger/503 (0.00s)\n    --- PASS: TestStatusLedger/307 (0.00s)\n    --- PASS: TestStatusLedger/206 (0.00s)\n    --- PASS: TestStatusLedger/200 (0.00s)\n=== RUN   TestPartialPagination\n=== RUN   TestPartialPagination/page2\n=== RUN   TestPartialPagination/duplicate\n=== RUN   TestPartialPagination/broken\n=== RUN   TestPartialPagination/null\n=== RUN   TestPartialPagination/oversize\n=== RUN   TestPartialPagination/truncated\n=== RUN   TestPartialPagination/invalid\n=== RUN   TestPartialPagination/limit\n--- PASS: TestPartialPagination (0.02s)\n    --- PASS: TestPartialPagination/page2 (0.00s)\n    --- PASS: TestPartialPagination/duplicate (0.00s)\n    --- PASS: TestPartialPagination/broken (0.00s)\n    --- PASS: TestPartialPagination/null (0.00s)\n    --- PASS: TestPartialPagination/oversize (0.00s)\n    --- PASS: TestPartialPagination/truncated (0.00s)\n    --- PASS: TestPartialPagination/invalid (0.00s)\n    --- PASS: TestPartialPagination/limit (0.00s)\n=== RUN   TestInventoryThroughBundle\n    collector_test.go:213: local REST fixture · 3 workers · 4 runs · first 23.2609ms / 39 calls · resume 33.7866ms / 2 calls\n--- PASS: TestInventoryThroughBundle (0.15s)\n=== RUN   TestCancellation\n--- PASS: TestCancellation (0.01s)\n=== RUN   TestRerunWindowAndBudget\n--- PASS: TestRerunWindowAndBudget (0.01s)\n=== RUN   TestCacheCannotEraseGap\n--- PASS: TestCacheCannotEraseGap (0.00s)\n=== RUN   TestReferenceProof\n--- PASS: TestReferenceProof (0.00s)\n=== RUN   TestReceiptBoundToAttempt\n--- PASS: TestReceiptBoundToAttempt (0.00s)\n=== RUN   FuzzArchive\n=== RUN   FuzzArchive/seed#0\n--- PASS: FuzzArchive (0.00s)\n    --- PASS: FuzzArchive/seed#0 (0.00s)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t0.567s\n"
+  },
+  "overlay": {
+    "exit": 0,
+    "command": "go test -count=1 ./scripts/phase3replay",
+    "output": "ok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t2.340s\n"
+  },
+  "toolcheck": {
+    "exit": 0,
+    "command": ".tools/golangci-lint.exe version",
+    "output": "golangci-lint has version 2.16.0 built with go1.27.4 from (unknown, modified: ?, mod sum: \"h1:Er6YTUyprObczJMwYGBKo1VGQQL8SkVxeDUWCXrGnl8=\") on (unknown)\n"
+  },
+  "gover": {
+    "exit": 0,
+    "command": "go version",
+    "output": "go version go1.27.5 windows/amd64\n"
+  },
+  "version3": {
+    "exit": 0,
+    "command": "& dist/v0.1.0-dev.3/runwitness-windows-amd64.exe version",
+    "output": "runwitness 0.1.0-dev.3\n"
+  },
+  "vault": {
+    "exit": 0,
+    "command": "python benchmarks/phase2/integrity.py dist/v0.1.0-dev.2/runwitness-windows-amd64.exe",
+    "output": "Detected 100 changes across report and source against the archived trusted digest.\n"
+  },
+  "synth": {
+    "exit": 0,
+    "command": "python benchmarks/dataset.py --check",
+    "output": "{\"seed\":42,\"sha256\":{\"development\":\"7e6e7867e637cd1d3a220804a680703b934573542187c229c31c765ebbc434fa\",\"holdout\":\"6d61c2d32da3ead29177ff66382b4cafd2b6d57a08bcaae6f3a286783f28083d\",\"validation\":\"2cba70d6005113329373571defe3482625017a7827f7c1d9f146904a817599e5\"},\"version\":\"1.0\"}\n"
+  },
+  "holdref": {
+    "exit": 0,
+    "command": "python benchmarks/verify.py benchmarks/release --compare benchmarks/results",
+    "output": "Verified 1000 rows, summaries and 4 marked documentation claims. Unexpected CLI outcomes: 311.\nVerified 1000 rows, summaries and 4 marked documentation claims. Unexpected CLI outcomes: 311.\nanswer changed in 0/1000 cases\nreport changed in 0/1000 cases\ntrusted changed in 0/1000 cases\nidentical changed in 0/1000 cases\nexit_codes changed in 0/1000 cases\n"
+  },
+  "docs2": {
+    "exit": 0,
+    "command": "python benchmarks/check_tables.py",
+    "output": "Reconciled 24 execution, ablation, scaling and research claims\n"
+  },
+  "legacyanchor": {
+    "exit": 0,
+    "command": "python benchmarks/phase3/check.py dist/v0.1.0-dev.3/runwitness-windows-amd64.exe",
+    "output": "verified 136 immutable files\nlab 320 178 Counter({'COUNT_AGREES_WITH_GAPS': 316, 'UNRESOLVED': 4})\nindependent C\nVerified preserved v1 reports and production sources, plus all original ledger paths available\nFrozen implementat\nVerified 1000 rows, summaries and 3 marked documentation claims. Unexpected CLI outcomes: 0.\nVerified 6f950670ab5cb4ec24bfd47bdf2ddab771ff1d7d3edb4328482520feb5910230\nvalidation predictions SHA-256 b07eeeaa608e1d7bff2cba32f67dd0d900f43f55afe81d9afbab5853a8954eaf\nprimary_exact_agr\nfinal predictions SHA-256 3589a9eb6df7b5b0dc1e6e478e439868428e813f4251ca0bcfa2e37dffe82dc6\nprimary_exact_agreemen\nValidated 1000 + 1728 + 1408 records and inventory for all three hosted projections.\nThe extra collector regression is test-only. Every locked byte matches.\ntrusted digest matched · dc212d211460e24e3b140a675da2ce05c2bc4f52f6bdd165049adec60d875369 · PARTIAL\nUse --strict -\ntrusted digest matched · be01715eb4a0d1a6784116c8c3da745d9d5c51bf895e2eb37e67ea5d1b00dde6 · PARTIAL\nUse --strict -\ntrusted digest matched · fd948f59df8652fc693c51dc3d6a125f4175c367dbf5713d73ce3c9ca056965e · PARTIAL\nUse --strict -\nMeasurements reproduced. RC blocked.\n"
+  },
+  "scoretest": {
+    "exit": 0,
+    "command": "python benchmarks/phase3/custodian.py --self-check",
+    "output": "Synthetic checks passed\n"
+  },
+  "auth": {
+    "exit": 0,
+    "command": "go test -count=1 -run \"TestRejectTamperingEvenWithRecalculatedDigests|TestOfflineRoundTripAndExternalAnchor\" -v ./internal/bundle",
+    "output": "=== RUN   TestOfflineRoundTripAndExternalAnchor\n--- PASS: TestOfflineRoundTripAndExternalAnchor (0.11s)\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/duplicate_evidence\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/duplicate_finding\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/dangling_link\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/unsupported_positive\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/coverage\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/summary\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/bad_incident\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/wrong_hierarchy\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/different_observation\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/markup\n=== RUN   TestRejectTamperingEvenWithRecalculatedDigests/markdown\n--- PASS: TestRejectTamperingEvenWithRecalculatedDigests (0.50s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/duplicate_evidence (0.05s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/duplicate_finding (0.06s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/dangling_link (0.04s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/unsupported_positive (0.04s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/coverage (0.05s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/summary (0.04s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/bad_incident (0.04s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/wrong_hierarchy (0.05s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/different_observation (0.06s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/markup (0.04s)\n    --- PASS: TestRejectTamperingEvenWithRecalculatedDigests/markdown (0.03s)\nPASS\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t1.767s\n"
+  },
+  "frozenclean": {
+    "exit": 0,
+    "command": "Get-Content dist/v0.1.0-dev.3/SHA256SUMS |%{ $s,$f=$_ -split \"  \"; if($s -ne (Get-FileHash \"dist/v0.1.0-dev.3/$f\").Hash){throw \"drift\"} }\nexit 0",
+    "output": ""
+  },
+  "unitbench": {
+    "exit": 0,
+    "command": "python benchmarks/test_verifier.py",
+    "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 5.798s\n\nOK\n"
+  }
+}

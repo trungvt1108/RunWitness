@@ -1,0 +1,57 @@
+﻿[
+    {
+        "trial":  "rerun-window",
+        "exitcode":  0,
+        "digest":  "285729b9b4ab8a9eafd89d2fc753ff6d373ef11e13567bd555072b3286d429c4",
+        "attempts":  6,
+        "inventory":  5,
+        "requests":  17,
+        "decision":  "POSITIVE",
+        "scope":  "PARTIAL",
+        "gaps":  4
+    },
+    {
+        "trial":  "cache-read",
+        "exitcode":  0,
+        "digest":  "ca885a31fa74f6af8bedbc5ad76b6a5e225451972c6c8cafdff674d9c19f2a15",
+        "attempts":  56,
+        "inventory":  48,
+        "requests":  66,
+        "decision":  "POSITIVE",
+        "scope":  "PARTIAL",
+        "gaps":  178
+    },
+    {
+        "trial":  "created-only",
+        "exitcode":  0,
+        "digest":  "814aaa8752ee4d43e9d23e1ada94305233a24bf50acb378ab941ecbfcde08949",
+        "attempts":  0,
+        "inventory":  0,
+        "requests":  2,
+        "decision":  "ABSTAIN",
+        "scope":  "UNKNOWN",
+        "gaps":  1
+    },
+    {
+        "trial":  "limit2",
+        "exitcode":  0,
+        "digest":  "73fab1eccf6dfcc48e2c40f7b5727985fbc782af7aee8f21befc6a1a01b46f23",
+        "attempts":  0,
+        "inventory":  2,
+        "requests":  2,
+        "decision":  "ABSTAIN",
+        "scope":  "INCOMPLETE",
+        "gaps":  8
+    },
+    {
+        "trial":  "case",
+        "exitcode":  0,
+        "digest":  "ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe",
+        "attempts":  56,
+        "inventory":  48,
+        "requests":  294,
+        "decision":  "POSITIVE",
+        "scope":  "PARTIAL",
+        "gaps":  178
+    }
+]

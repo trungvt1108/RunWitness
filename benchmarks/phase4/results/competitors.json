@@ -1,0 +1,2933 @@
+{
+  "pins": {
+    "B3": "6b5471d62ed9b3a752d33270ded4c16522ecedb5",
+    "B4": "506f4e12e2f0a2d5917c1c27adccf78813503b9b"
+  },
+  "results": {
+    "pins": {
+      "B3": "6b5471d62ed9b3a752d33270ded4c16522ecedb5",
+      "B4": "506f4e12e2f0a2d5917c1c27adccf78813503b9b"
+    },
+    "filter": {
+      "aquasecurity/trivy-action": [
+        "ddb9da4475c1cef7d5389062bdfdfbdbd1394648"
+      ],
+      "aquasecurity/setup-trivy": [
+        "8afa9b9f9183b4e00c46e2b82d34047e3c177bd0"
+      ],
+      "fixture/sample": [
+        "1111111111111111111111111111111111111111"
+      ]
+    },
+    "paired": {
+      "B3": {
+        "times_ms": [
+          2791.5,
+          2676.28,
+          2817.72
+        ],
+        "exit": 0,
+        "requests": 34,
+        "ids": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          7,
+          10,
+          12
+        ],
+        "hits": 8,
+        "warnings": [
+          "Failed to fetch logs from {origin}/repos/fixture/demo/actions/runs/9/logs: 404. This may be due to the logs being too old, or the workflow having not run due to an error."
+        ],
+        "report": [
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 1,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 2,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 5,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": "0.34.2",
+            "digest": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 6,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 7,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/setup-trivy",
+            "version": "v1",
+            "sha": "8afa9b9f9183b4e00c46e2b82d34047e3c177bd0",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 7,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 10,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "fixture/sample",
+            "version": "v1",
+            "sha": "1111111111111111111111111111111111111111",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 12,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          }
+        ],
+        "trace": [
+          [
+            "/repos/fixture/demo/actions/runs?per_page=100&created=2026-03-19T17%3A00%3A00Z..2026-03-20T06%3A00%3A00Z",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/1/logs",
+            302
+          ],
+          [
+            "/zip/1",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/2/logs",
+            302
+          ],
+          [
+            "/zip/2",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/3/logs",
+            302
+          ],
+          [
+            "/zip/3",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/4/logs",
+            302
+          ],
+          [
+            "/zip/4",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/5/logs",
+            302
+          ],
+          [
+            "/zip/5",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/6/logs",
+            302
+          ],
+          [
+            "/zip/6",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/7/logs",
+            302
+          ],
+          [
+            "/zip/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/8/logs",
+            302
+          ],
+          [
+            "/zip/8",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/9/logs",
+            404
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/10/logs",
+            302
+          ],
+          [
+            "/zip/10",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/11/logs",
+            302
+          ],
+          [
+            "/zip/11",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/12/logs",
+            302
+          ],
+          [
+            "/zip/12",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ]
+        ]
+      },
+      "B4": {
+        "times_ms": [
+          1254.93,
+          65.16,
+          66.1
+        ],
+        "exit": 0,
+        "requests": 26,
+        "ids": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          11,
+          12
+        ],
+        "hits": 15,
+        "warnings": [
+          "time=2027-01-01T13:32:21.437+07:00 level=WARN msg=\"logs not found (purged?)\" repo=fixture/demo run_id=9"
+        ],
+        "report": {
+          "scanned_at": "2027-01-01T06:32:21.4448941Z",
+          "total_repos": 1,
+          "total_runs_scanned": 12,
+          "total_findings": 7,
+          "findings": [
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 1,
+              "run_url": "{origin}/fixture/demo/actions/runs/1",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/1_Set up job.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                }
+              ]
+            },
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 2,
+              "run_url": "{origin}/fixture/demo/actions/runs/2",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/1_Set up job.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                }
+              ]
+            },
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 3,
+              "run_url": "{origin}/fixture/demo/actions/runs/3",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:03.0000000Z Complete job initialization\n2026-03-19T19:00:04.0000000Z Review aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648\n2026-03-19T19:00:05.0000000Z Cleaning up"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/2_Check.txt",
+                  "snippet": "2026-03-19T19:00:00.0000000Z Review aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648\n"
+                }
+              ]
+            },
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 6,
+              "run_url": "{origin}/fixture/demo/actions/runs/6",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                }
+              ]
+            },
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 7,
+              "run_url": "{origin}/fixture/demo/actions/runs/7",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/setup-trivy@8afa9b9f9183b4e00c46e2b82d34047e3c177bd0",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/setup-trivy@v1' (SHA:8afa9b9f9183b4e00c46e2b82d34047e3c177bd0)\n2026-03-1"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/setup-trivy@v1' (SHA:8afa9b9f9183b4e00c46e2b82d34047e3c177bd0)\n2026-03-19T19:00:04.0000000Z Download action repository 'aquasecuri"
+                },
+                {
+                  "pattern": "aquasecurity/setup-trivy@8afa9b9f9183b4e00c46e2b82d34047e3c177bd0",
+                  "file": "build/1_Set up job.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/setup-trivy@v1' (SHA:8afa9b9f9183b4e00c46e2b82d34047e3c177bd0)\n2026-03-1"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/1_Set up job.txt",
+                  "snippet": "2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/setup-trivy@v1' (SHA:8afa9b9f9183b4e00c46e2b82d34047e3c177bd0)\n2026-03-19T19:00:04.0000000Z Download action repository 'aquasecuri"
+                }
+              ]
+            },
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 11,
+              "run_url": "{origin}/fixture/demo/actions/runs/11",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:04.0000000Z Example follows\n2026-03-19T19:00:05.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026-03-19T19:00:"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/2_Check.txt",
+                  "snippet": "2026-03-19T19:00:00.0000000Z Example follows\n2026-03-19T19:00:01.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n"
+                }
+              ]
+            },
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 12,
+              "run_url": "{origin}/fixture/demo/actions/runs/12",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648' (SHA:ddb9da4475c1"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/1_Set up job.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648' (SHA:ddb9da4475c1"
+                }
+              ]
+            }
+          ]
+        },
+        "trace": [
+          [
+            "/user",
+            200
+          ],
+          [
+            "/rate_limit",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs?created=2026-03-19T17%3A00%3A00Z..2026-03-20T06%3A00%3A00Z&per_page=100",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/1/logs",
+            302
+          ],
+          [
+            "/zip/1",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/2/logs",
+            302
+          ],
+          [
+            "/zip/2",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/3/logs",
+            302
+          ],
+          [
+            "/zip/3",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/4/logs",
+            302
+          ],
+          [
+            "/zip/4",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/5/logs",
+            302
+          ],
+          [
+            "/zip/5",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/6/logs",
+            302
+          ],
+          [
+            "/zip/6",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/7/logs",
+            302
+          ],
+          [
+            "/zip/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/8/logs",
+            302
+          ],
+          [
+            "/zip/8",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/9/logs",
+            404
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/10/logs",
+            302
+          ],
+          [
+            "/zip/10",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/11/logs",
+            302
+          ],
+          [
+            "/zip/11",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/12/logs",
+            302
+          ],
+          [
+            "/zip/12",
+            200
+          ]
+        ]
+      },
+      "inventory": {
+        "times_ms": [
+          3445.56
+        ],
+        "exit": 0,
+        "requests": 34,
+        "ids": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          7,
+          8,
+          10,
+          12
+        ],
+        "hits": 10,
+        "warnings": [
+          "Failed to fetch logs from {origin}/repos/fixture/demo/actions/runs/9/logs: 404. This may be due to the logs being too old, or the workflow having not run due to an error."
+        ],
+        "report": [
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 1,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 2,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 4,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "1111111111111111111111111111111111111111",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 5,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": "0.34.2",
+            "digest": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 6,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 7,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/setup-trivy",
+            "version": "v1",
+            "sha": "8afa9b9f9183b4e00c46e2b82d34047e3c177bd0",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 7,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 8,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "0.34.2",
+            "sha": "1111111111111111111111111111111111111111",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 10,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "fixture/sample",
+            "version": "v1",
+            "sha": "1111111111111111111111111111111111111111",
+            "immutable_version": null,
+            "digest": null
+          },
+          {
+            "org": "fixture",
+            "repo": "demo",
+            "workflow": ".github/workflows/build.yml",
+            "run_id": 12,
+            "created_at": "2026-03-19T19:00:00Z",
+            "name": "aquasecurity/trivy-action",
+            "version": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "sha": "ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+            "immutable_version": null,
+            "digest": null
+          }
+        ],
+        "trace": [
+          [
+            "/repos/fixture/demo/actions/runs?per_page=100&created=2026-03-19T17%3A00%3A00Z..2026-03-20T06%3A00%3A00Z",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/1/logs",
+            302
+          ],
+          [
+            "/zip/1",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/2/logs",
+            302
+          ],
+          [
+            "/zip/2",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/3/logs",
+            302
+          ],
+          [
+            "/zip/3",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/4/logs",
+            302
+          ],
+          [
+            "/zip/4",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/5/logs",
+            302
+          ],
+          [
+            "/zip/5",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/6/logs",
+            302
+          ],
+          [
+            "/zip/6",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/7/logs",
+            302
+          ],
+          [
+            "/zip/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/8/logs",
+            302
+          ],
+          [
+            "/zip/8",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/9/logs",
+            404
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/10/logs",
+            302
+          ],
+          [
+            "/zip/10",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/11/logs",
+            302
+          ],
+          [
+            "/zip/11",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/12/logs",
+            302
+          ],
+          [
+            "/zip/12",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ]
+        ]
+      }
+    },
+    "pagination": {
+      "B3": {
+        "times_ms": [
+          24120.4
+        ],
+        "exit": 0,
+        "requests": 301,
+        "ids": [],
+        "hits": 0,
+        "warnings": [],
+        "report": [],
+        "trace": [
+          [
+            "/repos/fixture/demo/actions/runs?per_page=100&created=2026-03-19T17%3A00%3A00Z..2026-03-20T06%3A00%3A00Z",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/101/logs",
+            302
+          ],
+          [
+            "/zip/101",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/102/logs",
+            302
+          ],
+          [
+            "/zip/102",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/103/logs",
+            302
+          ],
+          [
+            "/zip/103",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/104/logs",
+            302
+          ],
+          [
+            "/zip/104",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/105/logs",
+            302
+          ],
+          [
+            "/zip/105",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/106/logs",
+            302
+          ],
+          [
+            "/zip/106",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/107/logs",
+            302
+          ],
+          [
+            "/zip/107",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/108/logs",
+            302
+          ],
+          [
+            "/zip/108",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/109/logs",
+            302
+          ],
+          [
+            "/zip/109",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/110/logs",
+            302
+          ],
+          [
+            "/zip/110",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/111/logs",
+            302
+          ],
+          [
+            "/zip/111",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/112/logs",
+            302
+          ],
+          [
+            "/zip/112",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/113/logs",
+            302
+          ],
+          [
+            "/zip/113",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/114/logs",
+            302
+          ],
+          [
+            "/zip/114",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/115/logs",
+            302
+          ],
+          [
+            "/zip/115",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/116/logs",
+            302
+          ],
+          [
+            "/zip/116",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/117/logs",
+            302
+          ],
+          [
+            "/zip/117",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/118/logs",
+            302
+          ],
+          [
+            "/zip/118",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/119/logs",
+            302
+          ],
+          [
+            "/zip/119",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/120/logs",
+            302
+          ],
+          [
+            "/zip/120",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/121/logs",
+            302
+          ],
+          [
+            "/zip/121",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/122/logs",
+            302
+          ],
+          [
+            "/zip/122",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/123/logs",
+            302
+          ],
+          [
+            "/zip/123",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/124/logs",
+            302
+          ],
+          [
+            "/zip/124",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/125/logs",
+            302
+          ],
+          [
+            "/zip/125",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/126/logs",
+            302
+          ],
+          [
+            "/zip/126",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/127/logs",
+            302
+          ],
+          [
+            "/zip/127",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/128/logs",
+            302
+          ],
+          [
+            "/zip/128",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/129/logs",
+            302
+          ],
+          [
+            "/zip/129",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/130/logs",
+            302
+          ],
+          [
+            "/zip/130",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/131/logs",
+            302
+          ],
+          [
+            "/zip/131",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/132/logs",
+            302
+          ],
+          [
+            "/zip/132",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/133/logs",
+            302
+          ],
+          [
+            "/zip/133",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/134/logs",
+            302
+          ],
+          [
+            "/zip/134",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/135/logs",
+            302
+          ],
+          [
+            "/zip/135",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/136/logs",
+            302
+          ],
+          [
+            "/zip/136",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/137/logs",
+            302
+          ],
+          [
+            "/zip/137",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/138/logs",
+            302
+          ],
+          [
+            "/zip/138",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/139/logs",
+            302
+          ],
+          [
+            "/zip/139",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/140/logs",
+            302
+          ],
+          [
+            "/zip/140",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/141/logs",
+            302
+          ],
+          [
+            "/zip/141",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/142/logs",
+            302
+          ],
+          [
+            "/zip/142",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/143/logs",
+            302
+          ],
+          [
+            "/zip/143",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/144/logs",
+            302
+          ],
+          [
+            "/zip/144",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/145/logs",
+            302
+          ],
+          [
+            "/zip/145",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/146/logs",
+            302
+          ],
+          [
+            "/zip/146",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/147/logs",
+            302
+          ],
+          [
+            "/zip/147",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/148/logs",
+            302
+          ],
+          [
+            "/zip/148",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/149/logs",
+            302
+          ],
+          [
+            "/zip/149",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/150/logs",
+            302
+          ],
+          [
+            "/zip/150",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/151/logs",
+            302
+          ],
+          [
+            "/zip/151",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/152/logs",
+            302
+          ],
+          [
+            "/zip/152",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/153/logs",
+            302
+          ],
+          [
+            "/zip/153",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/154/logs",
+            302
+          ],
+          [
+            "/zip/154",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/155/logs",
+            302
+          ],
+          [
+            "/zip/155",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/156/logs",
+            302
+          ],
+          [
+            "/zip/156",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/157/logs",
+            302
+          ],
+          [
+            "/zip/157",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/158/logs",
+            302
+          ],
+          [
+            "/zip/158",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/159/logs",
+            302
+          ],
+          [
+            "/zip/159",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/160/logs",
+            302
+          ],
+          [
+            "/zip/160",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/161/logs",
+            302
+          ],
+          [
+            "/zip/161",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/162/logs",
+            302
+          ],
+          [
+            "/zip/162",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/163/logs",
+            302
+          ],
+          [
+            "/zip/163",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/164/logs",
+            302
+          ],
+          [
+            "/zip/164",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/165/logs",
+            302
+          ],
+          [
+            "/zip/165",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/166/logs",
+            302
+          ],
+          [
+            "/zip/166",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/167/logs",
+            302
+          ],
+          [
+            "/zip/167",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/168/logs",
+            302
+          ],
+          [
+            "/zip/168",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/169/logs",
+            302
+          ],
+          [
+            "/zip/169",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/170/logs",
+            302
+          ],
+          [
+            "/zip/170",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/171/logs",
+            302
+          ],
+          [
+            "/zip/171",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/172/logs",
+            302
+          ],
+          [
+            "/zip/172",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/173/logs",
+            302
+          ],
+          [
+            "/zip/173",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/174/logs",
+            302
+          ],
+          [
+            "/zip/174",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/175/logs",
+            302
+          ],
+          [
+            "/zip/175",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/176/logs",
+            302
+          ],
+          [
+            "/zip/176",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/177/logs",
+            302
+          ],
+          [
+            "/zip/177",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/178/logs",
+            302
+          ],
+          [
+            "/zip/178",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/179/logs",
+            302
+          ],
+          [
+            "/zip/179",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/180/logs",
+            302
+          ],
+          [
+            "/zip/180",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/181/logs",
+            302
+          ],
+          [
+            "/zip/181",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/182/logs",
+            302
+          ],
+          [
+            "/zip/182",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/183/logs",
+            302
+          ],
+          [
+            "/zip/183",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/184/logs",
+            302
+          ],
+          [
+            "/zip/184",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/185/logs",
+            302
+          ],
+          [
+            "/zip/185",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/186/logs",
+            302
+          ],
+          [
+            "/zip/186",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/187/logs",
+            302
+          ],
+          [
+            "/zip/187",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/188/logs",
+            302
+          ],
+          [
+            "/zip/188",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/189/logs",
+            302
+          ],
+          [
+            "/zip/189",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/190/logs",
+            302
+          ],
+          [
+            "/zip/190",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/191/logs",
+            302
+          ],
+          [
+            "/zip/191",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/192/logs",
+            302
+          ],
+          [
+            "/zip/192",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/193/logs",
+            302
+          ],
+          [
+            "/zip/193",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/194/logs",
+            302
+          ],
+          [
+            "/zip/194",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/195/logs",
+            302
+          ],
+          [
+            "/zip/195",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/196/logs",
+            302
+          ],
+          [
+            "/zip/196",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/197/logs",
+            302
+          ],
+          [
+            "/zip/197",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/198/logs",
+            302
+          ],
+          [
+            "/zip/198",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/199/logs",
+            302
+          ],
+          [
+            "/zip/199",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/200/logs",
+            302
+          ],
+          [
+            "/zip/200",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/workflows/7",
+            200
+          ]
+        ]
+      },
+      "B4": {
+        "times_ms": [
+          172.23
+        ],
+        "exit": 0,
+        "requests": 206,
+        "ids": [
+          201
+        ],
+        "hits": 2,
+        "warnings": [],
+        "report": {
+          "scanned_at": "2027-01-01T06:32:51.5185113Z",
+          "total_repos": 1,
+          "total_runs_scanned": 101,
+          "total_findings": 1,
+          "findings": [
+            {
+              "org": "fixture",
+              "repo": "fixture/demo",
+              "workflow_name": "build",
+              "run_id": 201,
+              "run_url": "{origin}/fixture/demo/actions/runs/201",
+              "triggered_at": "2026-03-19 19:00:00 +0000 UTC",
+              "matches": [
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "0_build.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                },
+                {
+                  "pattern": "aquasecurity/trivy-action@ddb9da4475c1cef7d5389062bdfdfbdbd1394648",
+                  "file": "build/1_Set up job.txt",
+                  "snippet": "2026-03-19T19:00:02.0000000Z Getting action download info\n2026-03-19T19:00:03.0000000Z Download action repository 'aquasecurity/trivy-action@0.34.2' (SHA:ddb9da4475c1cef7d5389062bdfdfbdbd1394648)\n2026"
+                }
+              ]
+            }
+          ]
+        },
+        "trace": [
+          [
+            "/user",
+            200
+          ],
+          [
+            "/rate_limit",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs?created=2026-03-19T17%3A00%3A00Z..2026-03-20T06%3A00%3A00Z&per_page=100",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs?created=2026-03-19T17%3A00%3A00Z..2026-03-20T06%3A00%3A00Z&page=2&per_page=100",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/101/logs",
+            302
+          ],
+          [
+            "/zip/101",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/102/logs",
+            302
+          ],
+          [
+            "/zip/102",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/103/logs",
+            302
+          ],
+          [
+            "/zip/103",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/104/logs",
+            302
+          ],
+          [
+            "/zip/104",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/105/logs",
+            302
+          ],
+          [
+            "/zip/105",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/106/logs",
+            302
+          ],
+          [
+            "/zip/106",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/107/logs",
+            302
+          ],
+          [
+            "/zip/107",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/108/logs",
+            302
+          ],
+          [
+            "/zip/108",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/109/logs",
+            302
+          ],
+          [
+            "/zip/109",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/110/logs",
+            302
+          ],
+          [
+            "/zip/110",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/111/logs",
+            302
+          ],
+          [
+            "/zip/111",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/112/logs",
+            302
+          ],
+          [
+            "/zip/112",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/113/logs",
+            302
+          ],
+          [
+            "/zip/113",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/114/logs",
+            302
+          ],
+          [
+            "/zip/114",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/115/logs",
+            302
+          ],
+          [
+            "/zip/115",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/116/logs",
+            302
+          ],
+          [
+            "/zip/116",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/117/logs",
+            302
+          ],
+          [
+            "/zip/117",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/118/logs",
+            302
+          ],
+          [
+            "/zip/118",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/119/logs",
+            302
+          ],
+          [
+            "/zip/119",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/120/logs",
+            302
+          ],
+          [
+            "/zip/120",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/121/logs",
+            302
+          ],
+          [
+            "/zip/121",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/122/logs",
+            302
+          ],
+          [
+            "/zip/122",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/123/logs",
+            302
+          ],
+          [
+            "/zip/123",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/124/logs",
+            302
+          ],
+          [
+            "/zip/124",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/125/logs",
+            302
+          ],
+          [
+            "/zip/125",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/126/logs",
+            302
+          ],
+          [
+            "/zip/126",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/127/logs",
+            302
+          ],
+          [
+            "/zip/127",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/128/logs",
+            302
+          ],
+          [
+            "/zip/128",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/129/logs",
+            302
+          ],
+          [
+            "/zip/129",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/130/logs",
+            302
+          ],
+          [
+            "/zip/130",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/131/logs",
+            302
+          ],
+          [
+            "/zip/131",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/132/logs",
+            302
+          ],
+          [
+            "/zip/132",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/133/logs",
+            302
+          ],
+          [
+            "/zip/133",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/134/logs",
+            302
+          ],
+          [
+            "/zip/134",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/135/logs",
+            302
+          ],
+          [
+            "/zip/135",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/136/logs",
+            302
+          ],
+          [
+            "/zip/136",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/137/logs",
+            302
+          ],
+          [
+            "/zip/137",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/138/logs",
+            302
+          ],
+          [
+            "/zip/138",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/139/logs",
+            302
+          ],
+          [
+            "/zip/139",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/140/logs",
+            302
+          ],
+          [
+            "/zip/140",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/141/logs",
+            302
+          ],
+          [
+            "/zip/141",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/142/logs",
+            302
+          ],
+          [
+            "/zip/142",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/143/logs",
+            302
+          ],
+          [
+            "/zip/143",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/144/logs",
+            302
+          ],
+          [
+            "/zip/144",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/145/logs",
+            302
+          ],
+          [
+            "/zip/145",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/146/logs",
+            302
+          ],
+          [
+            "/zip/146",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/147/logs",
+            302
+          ],
+          [
+            "/zip/147",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/148/logs",
+            302
+          ],
+          [
+            "/zip/148",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/149/logs",
+            302
+          ],
+          [
+            "/zip/149",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/150/logs",
+            302
+          ],
+          [
+            "/zip/150",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/151/logs",
+            302
+          ],
+          [
+            "/zip/151",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/152/logs",
+            302
+          ],
+          [
+            "/zip/152",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/153/logs",
+            302
+          ],
+          [
+            "/zip/153",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/154/logs",
+            302
+          ],
+          [
+            "/zip/154",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/155/logs",
+            302
+          ],
+          [
+            "/zip/155",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/156/logs",
+            302
+          ],
+          [
+            "/zip/156",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/157/logs",
+            302
+          ],
+          [
+            "/zip/157",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/158/logs",
+            302
+          ],
+          [
+            "/zip/158",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/159/logs",
+            302
+          ],
+          [
+            "/zip/159",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/160/logs",
+            302
+          ],
+          [
+            "/zip/160",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/161/logs",
+            302
+          ],
+          [
+            "/zip/161",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/162/logs",
+            302
+          ],
+          [
+            "/zip/162",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/163/logs",
+            302
+          ],
+          [
+            "/zip/163",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/164/logs",
+            302
+          ],
+          [
+            "/zip/164",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/165/logs",
+            302
+          ],
+          [
+            "/zip/165",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/166/logs",
+            302
+          ],
+          [
+            "/zip/166",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/167/logs",
+            302
+          ],
+          [
+            "/zip/167",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/168/logs",
+            302
+          ],
+          [
+            "/zip/168",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/169/logs",
+            302
+          ],
+          [
+            "/zip/169",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/170/logs",
+            302
+          ],
+          [
+            "/zip/170",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/171/logs",
+            302
+          ],
+          [
+            "/zip/171",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/172/logs",
+            302
+          ],
+          [
+            "/zip/172",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/173/logs",
+            302
+          ],
+          [
+            "/zip/173",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/174/logs",
+            302
+          ],
+          [
+            "/zip/174",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/175/logs",
+            302
+          ],
+          [
+            "/zip/175",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/176/logs",
+            302
+          ],
+          [
+            "/zip/176",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/177/logs",
+            302
+          ],
+          [
+            "/zip/177",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/178/logs",
+            302
+          ],
+          [
+            "/zip/178",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/179/logs",
+            302
+          ],
+          [
+            "/zip/179",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/180/logs",
+            302
+          ],
+          [
+            "/zip/180",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/181/logs",
+            302
+          ],
+          [
+            "/zip/181",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/182/logs",
+            302
+          ],
+          [
+            "/zip/182",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/183/logs",
+            302
+          ],
+          [
+            "/zip/183",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/184/logs",
+            302
+          ],
+          [
+            "/zip/184",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/185/logs",
+            302
+          ],
+          [
+            "/zip/185",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/186/logs",
+            302
+          ],
+          [
+            "/zip/186",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/187/logs",
+            302
+          ],
+          [
+            "/zip/187",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/188/logs",
+            302
+          ],
+          [
+            "/zip/188",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/189/logs",
+            302
+          ],
+          [
+            "/zip/189",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/190/logs",
+            302
+          ],
+          [
+            "/zip/190",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/191/logs",
+            302
+          ],
+          [
+            "/zip/191",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/192/logs",
+            302
+          ],
+          [
+            "/zip/192",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/193/logs",
+            302
+          ],
+          [
+            "/zip/193",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/194/logs",
+            302
+          ],
+          [
+            "/zip/194",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/195/logs",
+            302
+          ],
+          [
+            "/zip/195",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/196/logs",
+            302
+          ],
+          [
+            "/zip/196",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/197/logs",
+            302
+          ],
+          [
+            "/zip/197",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/198/logs",
+            302
+          ],
+          [
+            "/zip/198",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/199/logs",
+            302
+          ],
+          [
+            "/zip/199",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/200/logs",
+            302
+          ],
+          [
+            "/zip/200",
+            200
+          ],
+          [
+            "/repos/fixture/demo/actions/runs/201/logs",
+            302
+          ],
+          [
+            "/zip/201",
+            200
+          ]
+        ]
+      }
+    }
+  }
+}

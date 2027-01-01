@@ -1,0 +1,17 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "-v",
+    "<WORKSPACE>:/src:ro",
+    "-w",
+    "/src",
+    "golang:1.27.5-bookworm",
+    "sh",
+    "/src/benchmarks/product/linux.sh"
+  ],
+  "code": 0,
+  "ns": 194721926000,
+  "sha256": "99861e3fc200e37ce84f543bf916913515c677021f172e564dc6c7fc50dba0bf"
+}

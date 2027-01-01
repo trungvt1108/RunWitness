@@ -1,0 +1,10 @@
+{
+  "command": [
+    ".tools/govulncheck.exe",
+    "./..."
+  ],
+  "exit": 0,
+  "seconds": 32.28179330000057,
+  "stdout": "No vulnerabilities found.\n",
+  "stderr": ""
+}

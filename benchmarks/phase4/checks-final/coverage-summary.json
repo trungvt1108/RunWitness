@@ -1,0 +1,6 @@
+{
+  "overall": 79.6,
+  "analysis": 88.7,
+  "overall_profile": "dist/phase4/coverage.out",
+  "analysis_profile": "dist/phase4/core-final.out"
+}

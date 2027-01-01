@@ -1,0 +1,96 @@
+{"conditional_main":"abstain","default":"abstain","id":"6291d817a81e5f88c41c9134","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"d5e629766a2eb95e3c926955","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"497802deb45917baaae7531d","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"52c7ca85265fc3d45521b464","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"531d200e9648e265046941bc","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"eea439ea509aa03ec2be9685","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"3274f259696d3d891c6d9394","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"684b697a007d1b3222829046","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"0e1a5426e5bb9f9ef56b531e","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"96ff21854e26fcd22d6dc221","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"13787f713a6eb66508291647","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"3fcadd6a5bb13ff4014ddd99","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"f50dc8fb288691965972b3cd","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"41aaa7837cee499a6e9efc75","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"930b1e2d34f1f469ea8ffad7","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"0f6ac930c3b5c9cf2525e195","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"b2e3f55b4e376e0d0553bbd1","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"52a12330f1c8e43020f053e0","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"734b6154bebf9096233ed465","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"45c44d882e03a795a8181e43","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"2ca4b6ef73c5459ead710364","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"34a1055a4a2ea015617ab0f3","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"ea341249f1bedacfc67b61d6","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"8192d6b92e7bf728f3f47023","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"positive","default":"abstain","id":"4b793232a32fc9bf9525ae58","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"4c4bfe3453cd31231954a677","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"1ac2f427c343739e6f1cc3ab","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"feb362056247d2dbc337d941","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"8da17857bfff45da193d262c","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"ed4a529d2342da1b0fd19995","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"4bcc4f6f2c49e9e33bb19d8d","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"d3f8411f047c2f7f194282c1","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"77fe7f3dca728bf9b41f4faf","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"874ca0d3f69c6dd060913285","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"7dd9833e4d2206376df58b62","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"bc29d8e4bb43911d777613d8","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"d6ffea6825b88847a76d598f","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"ec50a54cc2d4f4cd8419fb30","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"7c3e9b46f5c13bdb7eb900f2","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"68683f4ef8883d3fa4ec89ab","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"5241490bff33ff8e4478d4e6","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"ed42ae415656b5771686e872","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"1f9269c2ed18e2d48fed9205","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"6e12a31441f67dfcb5b41f71","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"dace115796f79a444fcfcf45","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"7d45cfd6488737ee0b7407bd","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"negative","default":"negative","id":"75edd9e0913cb9ff55c1c6cf","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"3978aeb23537d3d4965c69d9","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"2974deebb1ae0bfc8bcd7142","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"a20398b24341929355cae176","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"c03d9a352581e5133df719ef","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"bf8367a70131820d1a1bac41","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"80c58f27ea2ed328ad722a8c","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"fc824c42398de96e17a00064","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"c7864393b5ebf81a9a72469a","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"0536cdbc59811ce60eca4915","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"8239bef82dbc3a0de4efc49d","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"6b0c48a614d9148a535082b9","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"700666bdf1b5ef611d720459","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"0616d32da19b27890d3c6042","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"d868e11a920e38c96abb73e3","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"86982b2752b2a4a99131653c","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"dbd8956f4b0cc08f6b37edb0","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"d5c74fb0702368a2765fe3e4","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"b1fa7e3f6e17c2526f2dad86","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"d6418dda8f8091ece5aa265d","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"77a08ce5f98784b9c2662615","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"a7731172ba534906afe290fc","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"78824478c1bbc3bd1ed43ea1","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"positive","default":"abstain","id":"63e68ed05b07e5e710fa59ef","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"e9361a7a189b31489f57e55b","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"positive","default":"abstain","id":"8e8461873f246b1d6f9782a3","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"bb7ad1118ea79f3a94ab39c0","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"7d29253732ef6a20dcaba84c","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"4ec1509bf2077feb05f0d381","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"ffb18c0964e06c41b2f25dce","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"9880316f56dbc93bbc9ff4c3","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"1cff08009252f04e50a06e06","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"10ddc431cd1aa914ec71530b","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"bb0533c1dc07b5fd5853877e","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"c44881e108b470ede00c0b6a","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"5896f120b349e95f9d05d63c","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"afac8bc94f563fb84f99cf10","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"0db5971597f8c15de223d016","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"da44236283ca33291fcca6b8","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"a3ac3a237b7686f9f879dbd9","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"73edc99e159d21c25da1c8bb","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"3dd117556f7b3e62bace3bfe","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"42acac95becc8b7b16d727ea","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"4782c106d11a03904bebdab1","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"6fbf864445e9f752baef98f0","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"887e4f17dfa897ddc6bfe944","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"positive","default":"abstain","id":"158a4cd744bf09e15844fba6","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"negative","default":"negative","id":"42989a176e32f12584a5cb0a","reason":"closed supplied direct-declaration scope"}
+{"conditional_main":"abstain","default":"abstain","id":"997985ddf445b733d8215e17","reason":"entry channel unauthenticated or scope open"}
+{"conditional_main":"abstain","default":"abstain","id":"1a451a044c0913d1b785b944","reason":"entry channel unauthenticated or scope open"}

@@ -1,0 +1,111 @@
+go version go1.27.5 linux/amd64
+all modules verified
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	0.008s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	0.016s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	0.072s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	0.305s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	0.567s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	0.198s
+ok  	github.com/trungvt1108/RunWitness/internal/model	0.018s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	0.064s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	0.055s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/checkdocs	0.017s
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	1.468s
+ok  	github.com/trungvt1108/RunWitness/scripts/phase4replay	0.790s
+ok  	github.com/trungvt1108/RunWitness/scripts/release	45.720s
+ok  	github.com/trungvt1108/RunWitness/tests/integration	1.001s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	0.003s
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	1.020s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	1.064s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	1.413s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	1.793s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	2.771s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	1.468s
+ok  	github.com/trungvt1108/RunWitness/internal/model	1.115s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	1.652s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	1.127s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/checkdocs	1.042s
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	13.987s
+ok  	github.com/trungvt1108/RunWitness/scripts/phase4replay	6.486s
+ok  	github.com/trungvt1108/RunWitness/scripts/release	5.027s
+ok  	github.com/trungvt1108/RunWitness/tests/integration	1.955s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	1.022s
+sbom.cdx.json: OK
+runwitness-windows-amd64.exe: OK
+runwitness-linux-amd64: OK
+runwitness-linux-arm64: OK
+runwitness-darwin-amd64: OK
+runwitness-darwin-arm64: OK
+runwitness 0.1.0-beta.1
+linux/amd64 · 6 incident definitions validated · offline ready
+Try runwitness demo --offline. Collection needs Actions and Contents read access.
+RunWitness  lab/example  ·  synthetic  ·  synthetic
+POTENTIAL_EXPOSURE / CONFLICTING   6 gaps   0 requests
+Incident decision ABSTAIN  ·  Target CONFLICTING  ·  Job outcomes 5
+Direct source projection. API outcomes report service states. Plaintext and log digests cannot authenticate handler entry. No independent entry attestation is supplied.
+Investigation queue 4 leads | forensic ABSTAIN | CONFLICTING
+L-3279794756b2c7193caf  HIGH_PRIORITY_REVIEW  run 1.1 job 100 step 2 stage main
+  lab/probe@v1 @ 1111111111111111111111111111111111111111
+  Prioritize the reported matching revision and stage. Review independent audit or runner records for entry and impact.
+L-fdd1c09c8f117b681eff  CONFIGURATION_REFERENCE  run 2.1 job 200 step 0 stage unknown
+  lab/probe@v1 @ 1111111111111111111111111111111111111111
+  Review the declaration and skip conditions. A reference or preparation alone does not establish handler entry.
+L-ca4f517d84e1a6597b27  INSUFFICIENT_EVIDENCE  run 3.1 job 300 step 0 stage unknown
+  lab/probe@v2 @ 
+  Review the pinned workflow and attempt-specific evidence. Obtain independent entry evidence before asserting execution.
+L-9518a844837d76421dea  INSUFFICIENT_EVIDENCE  run 4.1 job 400 step 0 stage unknown
+  lab/probe@v1 @ 
+  Review the pinned workflow and attempt-specific evidence. Obtain independent entry evidence before asserting execution.
+  sha_matches 2/2 (ACCOUNTED)
+  reported_main 1/4 (ACCOUNTED)
+  reported_pre 0/0 (NOT_APPLICABLE)
+  reported_post 0/0 (NOT_APPLICABLE)
+  authenticated 0/4 (NOT_DEMONSTRATED)
+  scoped_exclusions 0/1 (ACCOUNTED)
+  unresolved 1/1 (ACCOUNTED)
+  missing_attempts 0/5 (ACCOUNTED)
+  missing_logs 1/5 (ACCOUNTED)
+  nested_gaps 0/6 (ACCOUNTED)
+  conflicts 1/6 (ACCOUNTED)
+F-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_DOWNLOAD
+  REPORTED · stage main · step success · Obtain an independently authenticated, attempt-bound entry receipt before asserting execution.
+F-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION
+  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.
+F-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE
+  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.
+F-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE
+  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.
+  gap  G-de4c85233b418f0f4242 step unverified_entry_source runs/1/attempts/1/jobs/100 UNRESOLVED
+  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED
+  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED
+  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED
+  gap  G-408f3ee59d474560f71f job conflict runs/4/attempts/1/jobs/400 UNRESOLVED
+Use gaps for the complete list.
+Investigation queue 4 leads | forensic ABSTAIN | CONFLICTING
+L-3279794756b2c7193caf  HIGH_PRIORITY_REVIEW  run 1.1 job 100 step 2 stage main
+  lab/probe@v1 @ 1111111111111111111111111111111111111111
+  Prioritize the reported matching revision and stage. Review independent audit or runner records for entry and impact.
+L-fdd1c09c8f117b681eff  CONFIGURATION_REFERENCE  run 2.1 job 200 step 0 stage unknown
+  lab/probe@v1 @ 1111111111111111111111111111111111111111
+  Review the declaration and skip conditions. A reference or preparation alone does not establish handler entry.
+L-ca4f517d84e1a6597b27  INSUFFICIENT_EVIDENCE  run 3.1 job 300 step 0 stage unknown
+  lab/probe@v2 @ 
+  Review the pinned workflow and attempt-specific evidence. Obtain independent entry evidence before asserting execution.
+L-9518a844837d76421dea  INSUFFICIENT_EVIDENCE  run 4.1 job 400 step 0 stage unknown
+  lab/probe@v1 @ 
+  Review the pinned workflow and attempt-specific evidence. Obtain independent entry evidence before asserting execution.
+{"attempts":{"observed":5,"expected":5,"status":"ACCOUNTED"},"attribution":{"observed":1,"expected":4,"status":"PARTIAL"},"incident":{"observed":2,"expected":4,"status":"PARTIAL"},"inventory":{"observed":4,"expected":4,"status":"ACCOUNTED"},"job_evidence":{"observed":2,"expected":5,"status":"PARTIAL"},"jobs":{"observed":5,"expected":5,"status":"ACCOUNTED"},"logs":{"observed":4,"expected":5,"status":"PARTIAL"},"resolution":{"observed":2,"expected":4,"status":"PARTIAL"},"steps":{"observed":10,"expected":0,"status":"UNKNOWN"},"terminal_jobs":{"observed":5,"expected":5,"status":"ACCOUNTED"}}
+[{"id":"G-de4c85233b418f0f4242","scope":"step","source":"synthetic","impact":"BLOCKING","recovery":"UNRESOLVED","affected_evidence":"runs/1/attempts/1/jobs/100","affected_decisions":"blocks exclusion in this scope; independent observations elsewhere remain available","run":1,"attempt":1,"job":100,"step":2,"kind":"unverified_entry_source","locator":"runs/1/attempts/1/jobs/100"},{"id":"G-c558caf9519f9bb93f01","scope":"job","source":"synthetic","impact":"BLOCKING","recovery":"UNRESOLVED","affected_evidence":"runs/3/attempts/1/jobs/300/logs","affected_decisions":"blocks exclusion in this scope; independent observations elsewhere remain available","run":3,"attempt":1,"job":300,"step":0,"kind":"missing_log","locator":"runs/3/attempts/1/jobs/300/logs"},{"id":"G-473397a60d57fd4cef4a","scope":"step","source":"synthetic","impact":"BLOCKING","recovery":"UNRESOLVED","affected_evidence":"runs/3/attempts/1/jobs/300","affected_decisions":"blocks exclusion in this scope; independent observations elsewhere remain available","run":3,"attempt":1,"job":300,"step":2,"kind":"ambiguous_attribution","locator":"runs/3/attempts/1/jobs/300"},{"id":"G-5d7ff4a870a1b2b7d6a5","scope":"step","source":"synthetic","impact":"BLOCKING","recovery":"UNRESOLVED","affected_evidence":"runs/3/attempts/1/jobs/300","affected_decisions":"blocks exclusion in this scope; independent observations elsewhere remain available","run":3,"attempt":1,"job":300,"step":2,"kind":"unresolved_identity","locator":"runs/3/attempts/1/jobs/300"},{"id":"G-408f3ee59d474560f71f","scope":"job","source":"synthetic","impact":"BLOCKING","recovery":"UNRESOLVED","affected_evidence":"runs/4/attempts/1/jobs/400","affected_decisions":"blocks exclusion in this scope; independent observations elsewhere remain available","run":4,"attempt":1,"job":400,"step":0,"kind":"conflict","locator":"runs/4/attempts/1/jobs/400"},{"id":"G-36b9e60443084f071bd5","scope":"step","source":"synthetic","impact":"BLOCKING","recovery":"UNRESOLVED","affected_evidence":"runs/4/attempts/1/jobs/400","affected_decisions":"blocks exclusion in this scope; independent observations elsewhere remain available","run":4,"attempt":1,"job":400,"step":2,"kind":"unresolved_identity","locator":"runs/4/attempts/1/jobs/400"}]
+trusted digest matched · 2190a487ef29ff99f0501ce70a2494d9e3781ed126e60ff6d96211a65b946436 · CONFLICTING
+Use --strict --digest with a hash retained independently of this directory.
+Linux amd64 clean installation and offline workflow passed
+
+go: downloading go.yaml.in/yaml/v4 v4.0.0
+Synthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the edited copy.
+Manifest SHA-256 2190a487ef29ff99f0501ce70a2494d9e3781ed126e60ff6d96211a65b946436

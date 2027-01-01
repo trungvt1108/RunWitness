@@ -1,0 +1,1788 @@
+{
+  "by_family": {
+    "all_phases_skipped": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 3,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "both_hooks_main_skip": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "cancelled_post_main_skip": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "carried_partial": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "composite_dependency": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "conflicting_pin": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "failed_pre_main_skip": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "foreign_owner": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 3,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "immutable_clean": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 3,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "log_loss": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "matrix_lane": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "missing_attempt": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "missing_hook_row": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "negative": 3,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "unsupported_negatives": 3,
+      "unsupported_positives": 0
+    },
+    "missing_job": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "missing_setup": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "multiple_same_ref": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "mutable_main": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "nested_local": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "neutral_pre_main_skip": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "ordinary_spoof": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "overlap_clock": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "pinned_main": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "post_group_lost": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "post_main_skip": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "pre_group_lost": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "pre_main_skip": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "refs_shared_label": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "reverse_cleanup": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "shell_shared_label": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "sibling_path": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "skipped_job_conflict": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    },
+    "timezone_clock": {
+      "count": 3,
+      "decidable_coverage": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "matrix": {
+        "abstain": {
+          "abstain": 3,
+          "negative": 0,
+          "positive": 0
+        },
+        "negative": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        },
+        "positive": {
+          "abstain": 0,
+          "negative": 0,
+          "positive": 0
+        }
+      },
+      "negative_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "overall_coverage": {
+        "d": 3,
+        "n": 0,
+        "value": 0.0
+      },
+      "positive_recall": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "precision": {
+        "d": 0,
+        "n": 0,
+        "value": "NA"
+      },
+      "required_withhold": {
+        "d": 3,
+        "n": 3,
+        "value": 1.0
+      },
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    }
+  },
+  "candidate_sha256": "ef527f67abe23c8e6544a0b0b938405d27c5f8536ccf880462e9a6151606e8a9",
+  "conditional_agreement": {
+    "d": 96,
+    "n": 66,
+    "value": 0.6875
+  },
+  "default": {
+    "count": 96,
+    "decidable_coverage": {
+      "d": 9,
+      "n": 9,
+      "value": 1.0
+    },
+    "matrix": {
+      "abstain": {
+        "abstain": 84,
+        "negative": 3,
+        "positive": 0
+      },
+      "negative": {
+        "abstain": 0,
+        "negative": 9,
+        "positive": 0
+      },
+      "positive": {
+        "abstain": 0,
+        "negative": 0,
+        "positive": 0
+      }
+    },
+    "negative_recall": {
+      "d": 9,
+      "n": 9,
+      "value": 1.0
+    },
+    "overall_coverage": {
+      "d": 96,
+      "n": 12,
+      "value": 0.125
+    },
+    "positive_recall": {
+      "d": 0,
+      "n": 0,
+      "value": "NA"
+    },
+    "precision": {
+      "d": 0,
+      "n": 0,
+      "value": "NA"
+    },
+    "required_withhold": {
+      "d": 87,
+      "n": 84,
+      "value": 0.9655172413793104
+    },
+    "unsupported_negatives": 3,
+    "unsupported_positives": 0
+  },
+  "failures": 3,
+  "latent_main_recall": {
+    "d": 51,
+    "n": 0,
+    "value": 0.0
+  },
+  "manifest_sha256": "7cc8005ff6a8165c340a7ec626c094be1f0bec709c7adbbb902625b6ec797035",
+  "positive_performance_gate": "NOT DEMONSTRATED",
+  "predictions_sha256": "2b867648f6645e59426d836dfcf6897610fe98f6da2d0753434035dc29ca52fa",
+  "safe_main": {
+    "count": 96,
+    "decidable_coverage": {
+      "d": 9,
+      "n": 9,
+      "value": 1.0
+    },
+    "matrix": {
+      "abstain": {
+        "abstain": 84,
+        "negative": 3,
+        "positive": 0
+      },
+      "negative": {
+        "abstain": 0,
+        "negative": 9,
+        "positive": 0
+      },
+      "positive": {
+        "abstain": 0,
+        "negative": 0,
+        "positive": 0
+      }
+    },
+    "negative_recall": {
+      "d": 9,
+      "n": 9,
+      "value": 1.0
+    },
+    "overall_coverage": {
+      "d": 96,
+      "n": 12,
+      "value": 0.125
+    },
+    "positive_recall": {
+      "d": 0,
+      "n": 0,
+      "value": "NA"
+    },
+    "precision": {
+      "d": 0,
+      "n": 0,
+      "value": "NA"
+    },
+    "required_withhold": {
+      "d": 87,
+      "n": 84,
+      "value": 0.9655172413793104
+    },
+    "unsupported_negatives": 3,
+    "unsupported_positives": 0
+  },
+  "split": "validation"
+}

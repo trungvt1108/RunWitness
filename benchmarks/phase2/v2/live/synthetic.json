@@ -1,0 +1,29 @@
+{
+  "advisories": [
+    "LAB"
+  ],
+  "components": [
+    {
+      "path": "probe",
+      "refs": [
+        "e8278af14e1e200cff784caff1dca7ca69a9520d"
+      ],
+      "repo": "trungvt1108/runwitness-lab",
+      "shas": [
+        "e8278af14e1e200cff784caff1dca7ca69a9520d"
+      ]
+    }
+  ],
+  "confidence": "verified",
+  "description": "A deliberately benign test commit marks the first revision only.",
+  "end": "",
+  "id": "lab-probe",
+  "limitations": "Synthetic marker confined to this disposable repository. No threat claim.",
+  "sources": [
+    "https://github.com/trungvt1108/runwitness-lab/commit/e8278af14e1e200cff784caff1dca7ca69a9520d"
+  ],
+  "start": "",
+  "title": "Synthetic probe only",
+  "verified": "2026-12-31",
+  "version": "1"
+}

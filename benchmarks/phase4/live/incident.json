@@ -1,0 +1,25 @@
+{
+  "version": "1",
+  "id": "phase4-inert-probe",
+  "title": "Phase 4 inert lifecycle exercise",
+  "description": "Synthetic action version only",
+  "components": [
+    {
+      "repo": "trungvt1108/runwitness-lab",
+      "path": "phase4",
+      "shas": [
+        "4fbc38b06d0b2eeb5a9da18af51921189b62e936"
+      ],
+      "refs": [
+        "4fbc38b06d0b2eeb5a9da18af51921189b62e936"
+      ]
+    }
+  ],
+  "advisories": [],
+  "sources": [
+    "https://github.com/trungvt1108/runwitness-lab"
+  ],
+  "verified": "2027-01-01",
+  "confidence": "verified",
+  "limitations": "Synthetic local lab only. No real incident or compromise claim."
+}

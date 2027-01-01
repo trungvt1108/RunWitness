@@ -1,0 +1,36 @@
+﻿sbom.cdx.json: OK
+runwitness-windows-amd64.exe: OK
+runwitness-linux-amd64: OK
+runwitness-linux-arm64: OK
+runwitness-darwin-amd64: OK
+runwitness-darwin-arm64: OK
+linux/amd64 · 6 incident definitions validated · offline ready
+Try runwitness demo --offline. Collection needs Actions and Contents read access.
+RunWitness  lab/example  ·  synthetic  ·  synthetic
+KNOWN_BAD_EXECUTION / CONFLICTING   6 gaps   0 requests
+Incident decision POSITIVE  ·  Target CONFLICTING  ·  Job outcomes 5
+F-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_EXECUTION
+  OBSERVED · stage main · step success · Preserve remaining logs and review workflow permissions and independent audit records.
+F-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION
+  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.
+F-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE
+  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.
+F-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE
+  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.
+  gap  inconsistent_step_timeline  runs/1/attempts/2/jobs/101
+  gap  missing_log  runs/3/attempts/1/jobs/300/logs
+  gap  ambiguous_attribution  runs/3/attempts/1/jobs/300
+  gap  unresolved_identity  runs/3/attempts/1/jobs/300
+  gap  conflict  runs/4/attempts/1/jobs/400
+Use gaps for the complete list.
+docker : Synthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected 
+the edited copy.
+At line:3 char:1
++ docker run --rm --network none -v "${PWD}/dist/v0.1.0-dev.2:/b:ro" -w ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Synthetic demo ...he edited copy.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Manifest SHA-256 89da35ccf0db497319db5564494b391e01008813e287e94c84cec4908caa59ee
+self-consistent · 89da35ccf0db497319db5564494b391e01008813e287e94c84cec4908caa59ee · CONFLICTING
+Use --strict --digest with a hash retained independently of this directory.

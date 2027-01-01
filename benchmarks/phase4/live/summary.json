@@ -1,0 +1,38 @@
+{
+  "active_job_receipts": 96,
+  "attempts": 56,
+  "cancellations": 8,
+  "carried_active": 8,
+  "dispatches": 48,
+  "jobs_by_mode": {
+    "duplicate": 8,
+    "nested": 32,
+    "normal": 8,
+    "partial": 32,
+    "post": 8,
+    "spoof": 8
+  },
+  "modes": {
+    "duplicate": 8,
+    "nested": 8,
+    "normal": 8,
+    "partial": 8,
+    "post": 8,
+    "spoof": 8
+  },
+  "reruns": 8,
+  "run_conclusions": {
+    "cancelled": 8,
+    "success": 40
+  },
+  "stages": {
+    "carried_composite": 0,
+    "carried_main": 8,
+    "carried_post": 8,
+    "carried_pre": 8,
+    "new_composite": 8,
+    "new_main": 80,
+    "new_post": 88,
+    "new_pre": 88
+  }
+}

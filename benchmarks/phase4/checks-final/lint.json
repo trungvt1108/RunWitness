@@ -1,0 +1,10 @@
+{
+  "command": [
+    ".tools/golangci-lint.exe",
+    "run"
+  ],
+  "exit": 0,
+  "seconds": 63.26626319999923,
+  "stdout": "0 issues.\n",
+  "stderr": ""
+}

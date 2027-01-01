@@ -1,0 +1,5 @@
+﻿lab\check.go:166:25: QF1001: could apply De Morgan's law (staticcheck)
+		if active != count && !(r.Mode == "partial" && a.Number == 2 && active == 1) {
+		                      ^
+1 issues:
+* staticcheck: 1

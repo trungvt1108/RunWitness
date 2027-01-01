@@ -1,0 +1,4 @@
+﻿Original file ledger verified for all available paths
+Ledger 639 {'A': 175, 'decided': 136, 'B': 99, 'D': 55, 'C': 74, 'E': 100}
+Moves {('A', 'abstain', 'negative'): 175, ('decided', 'positive', 'positive'): 136, ('B', 'abstain', 'abstain'): 99, ('D', 'abstain', 'abstain'): 55, ('C', 'abstain', 'abstain'): 74, ('E', 'abstain', 'abstain'): 100}
+Terminal locations {'different-job,during': 20, 'later-step': 140, 'different-job,later-step': 55, 'different-job': 35, 'during,later-step': 18, 'during': 43}

@@ -1,0 +1,357 @@
+{
+  "candidate": {
+    "version": "0.1.0-beta.1",
+    "binary": "35cf746f0c7c3bfadbba5eee3d8b0381a2859d17086537e53f0e95c0272782c6",
+    "sources": {
+      "cmd/runwitness/main.go": "93e4cc368cebaf434610ecad7b82f8212ce974cbde790698ac8c8c1c6b7267ef",
+      "go.mod": "c47b160b80f1ab4ffe5fbe14425e72eb33116f71f5f9afbe26c29b314b65af96",
+      "go.sum": "4cf50d9068417f0e61d35810113720f9083201adcc5206065681f5856e53b892",
+      "incidents/codfish-2026.json": "81f1979d0c9058d92ae0de1cb60760f33e67a272c10f5739ed378af359ec8ef0",
+      "incidents/kics-2026.json": "c1b0f5988f57caa1c5250c546c1b4cba19fdc37d549fafabcd05f503516ad6f1",
+      "incidents/pack.go": "161eac71e606453ef9fab8054964323bc9c2dcf52497a8de28b2a25b0ca67844",
+      "incidents/reviewdog-2025.json": "855ef0a394a0aa9222693fe073d9d6febe508c22f076f9b93104017e47454292",
+      "incidents/synthetic.json": "05799df6b1bc2514b566b47af655f340631ee51f957d46e779cc12cc9011997c",
+      "incidents/tj-actions-2025.json": "c167b1c8d419bda3bc83a2b1edfcee3e69150fa65ef6f149472134c815503b29",
+      "incidents/trivy-2026.json": "f4a6c02ff29505498270c44051b66d5cb1140fcfb5ed230e0cdc102b980c90bb",
+      "internal/analysis/analysis.go": "833c90410bd7e89564bc679e8ea7df1d7842115dede6adc74ddeda5ce95c4342",
+      "internal/analysis/leads.go": "29f96ca1ce0f670335ef729d61499a20170d7316803c80d52c3d1b9085a32921",
+      "internal/analysis/ownership.go": "50229ffccbc8517f389473c90da0c1e79d47189cbb60e308c2b1199d2236a2aa",
+      "internal/analysis/policy.go": "322c96a4d5253e6f288e54c6cf0f9e185d7cb1b1ad0b033c0b7cf4cf289cdb72",
+      "internal/analysis/scope.go": "db7299d3a7ff4522332319ea87b0af279fcdcaf60f4f6c008cf0825e52557352",
+      "internal/analysis/temporal.go": "0314a481062ec66cd0294920b766755111f04a563850c35127ae9aaff0949faa",
+      "internal/analysis/verdict.go": "845655afc9f25fd4e396ddfb4a65c9ae256fd6905478b0f00f967dc9d478e015",
+      "internal/bundle/bundle.go": "10feed7e11e0a6677e75a49fb44c7807079a757e00e3ed4a949ca8878392eb58",
+      "internal/cli/cli.go": "bc25ed5bfa517990e44f5f72b2abd728460950e9365cfc82b7042c489bb06510",
+      "internal/cli/demo.go": "b261688b5617c481d1745a0d955dd3a0ad1e027decf9bec9d3bdd988cf52200f",
+      "internal/collector/collect.go": "42ce3d1b6ee3b0913aca6ae662a65313e340f711356be370018c67044645a138",
+      "internal/collector/http.go": "e0a9ab6f727c8e1aefd9c4001be84a2d9d1b6606686294af88ae16335098ad7d",
+      "internal/collector/provenance.go": "4dd7c93ee2851274f5667f62858df934baed8af93366247a858dc3d0275bfed6",
+      "internal/model/model.go": "72edc20939612c4e293b13fdbf7c29855a5446578abaf333180df3229d6d87fe",
+      "internal/parser/parser.go": "aef2e5f0902febdae73f93a4c115aca80894d84f3b1324495fb8426dbc207cf8",
+      "internal/reporting/report.go": "8236a7f25653355a0f18556d529657f7b14363c5203c36d2b65856137fca7ce7"
+    },
+    "protocol": "cea6ca878fa547e23c9cb1b6944dea5a683610f8b97c3e8feef65a7a7b73389d",
+    "seal": "8361e9f9c49fa2e4543360fe774ac7130dc8a367409f25478a9e75a48933437b"
+  },
+  "independent": {
+    "authenticated_positive_performance": "NOT DEMONSTRATED",
+    "count": 384,
+    "duplicate_rate": {
+      "d": 396,
+      "n": 0,
+      "value": 0.0
+    },
+    "evidence_references": {
+      "d": 2918,
+      "n": 2918,
+      "value": 1.0
+    },
+    "historical_identity": {
+      "d": 288,
+      "n": 288,
+      "value": 1.0
+    },
+    "lead_f1": {
+      "d": 648,
+      "n": 648,
+      "value": 1.0
+    },
+    "lead_precision": {
+      "d": 324,
+      "n": 324,
+      "value": 1.0
+    },
+    "lead_recall": {
+      "d": 324,
+      "n": 324,
+      "value": 1.0
+    },
+    "missing_evidence": {
+      "d": 36,
+      "n": 36,
+      "value": 1.0
+    },
+    "run_attempt_attribution": {
+      "d": 324,
+      "n": 324,
+      "value": 1.0
+    },
+    "source_stage_precision": {
+      "d": 240,
+      "n": 240,
+      "value": 1.0
+    },
+    "source_stage_recall": {
+      "d": 252,
+      "n": 240,
+      "value": 0.9523809523809523
+    },
+    "totals": {
+      "actionable": 276,
+      "configuration": 60,
+      "diagnostic": 60,
+      "duplicates": 0,
+      "expected": 324,
+      "fn": 0,
+      "fp": 0,
+      "identity_total": 288,
+      "identity_valid": 288,
+      "leads": 396,
+      "missing_found": 36,
+      "missing_total": 36,
+      "predicted": 324,
+      "reference_total": 2918,
+      "reference_valid": 2918,
+      "stage_expected": 252,
+      "stage_found": 240,
+      "stage_total": 240,
+      "stage_valid": 240,
+      "tp": 324,
+      "unsupported_negatives": 0,
+      "unsupported_positives": 0
+    }
+  },
+  "diagnostics": {
+    "expected": 60,
+    "found": 60
+  },
+  "missing_attempts": {
+    "expected": 12,
+    "found": 12
+  },
+  "schema_reports": 384,
+  "hosted": {
+    "old": {
+      "runs": 48,
+      "attempts": 56,
+      "jobs": 320,
+      "manifest": "4aca694c2bf95efcc42c0b1d35aecd762eb19e525850d50535f3c1cd815f0870",
+      "requests": 294,
+      "leads": 323,
+      "priorities": {
+        "POTENTIAL_EXPOSURE": 44,
+        "CONFIGURATION_REFERENCE": 232,
+        "INSUFFICIENT_EVIDENCE": 47
+      },
+      "carried_without_leads": 20,
+      "counts": {
+        "CONFIGURATION_REFERENCE": {
+          "observed": 232,
+          "expected": 323,
+          "status": "ACCOUNTED"
+        },
+        "HIGH_PRIORITY_REVIEW": {
+          "observed": 0,
+          "expected": 323,
+          "status": "ACCOUNTED"
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "observed": 47,
+          "expected": 323,
+          "status": "ACCOUNTED"
+        },
+        "POTENTIAL_EXPOSURE": {
+          "observed": 44,
+          "expected": 323,
+          "status": "ACCOUNTED"
+        },
+        "authenticated": {
+          "observed": 0,
+          "expected": 504,
+          "status": "NOT_DEMONSTRATED"
+        },
+        "conflicts": {
+          "observed": 0,
+          "expected": 459,
+          "status": "ACCOUNTED"
+        },
+        "leads": {
+          "observed": 323,
+          "expected": 504,
+          "status": "ACCOUNTED"
+        },
+        "missing_attempts": {
+          "observed": 0,
+          "expected": 56,
+          "status": "ACCOUNTED"
+        },
+        "missing_logs": {
+          "observed": 0,
+          "expected": 92,
+          "status": "ACCOUNTED"
+        },
+        "nested_gaps": {
+          "observed": 48,
+          "expected": 459,
+          "status": "ACCOUNTED"
+        },
+        "reported_main": {
+          "observed": 72,
+          "expected": 80,
+          "status": "ACCOUNTED"
+        },
+        "reported_post": {
+          "observed": 0,
+          "expected": 76,
+          "status": "ACCOUNTED"
+        },
+        "reported_pre": {
+          "observed": 76,
+          "expected": 76,
+          "status": "ACCOUNTED"
+        },
+        "scoped_exclusions": {
+          "observed": 0,
+          "expected": 1,
+          "status": "ACCOUNTED"
+        },
+        "sha_matches": {
+          "observed": 48,
+          "expected": 73,
+          "status": "ACCOUNTED"
+        },
+        "unresolved": {
+          "observed": 1,
+          "expected": 1,
+          "status": "ACCOUNTED"
+        }
+      },
+      "source_digest_unchanged": true,
+      "forensic_findings_unchanged": true
+    },
+    "new": {
+      "runs": 48,
+      "attempts": 56,
+      "jobs": 240,
+      "manifest": "7f4855eb822d1897b55fedf410d7f8ca9657bed1078d6d527c32ff21174be0a4",
+      "requests": 426,
+      "leads": 210,
+      "priorities": {
+        "POTENTIAL_EXPOSURE": 83,
+        "CONFIGURATION_REFERENCE": 53,
+        "INSUFFICIENT_EVIDENCE": 74
+      },
+      "carried_without_leads": 8,
+      "counts": {
+        "CONFIGURATION_REFERENCE": {
+          "observed": 53,
+          "expected": 210,
+          "status": "ACCOUNTED"
+        },
+        "HIGH_PRIORITY_REVIEW": {
+          "observed": 0,
+          "expected": 210,
+          "status": "ACCOUNTED"
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "observed": 74,
+          "expected": 210,
+          "status": "ACCOUNTED"
+        },
+        "POTENTIAL_EXPOSURE": {
+          "observed": 83,
+          "expected": 210,
+          "status": "ACCOUNTED"
+        },
+        "authenticated": {
+          "observed": 0,
+          "expected": 808,
+          "status": "NOT_DEMONSTRATED"
+        },
+        "conflicts": {
+          "observed": 0,
+          "expected": 1305,
+          "status": "ACCOUNTED"
+        },
+        "leads": {
+          "observed": 210,
+          "expected": 808,
+          "status": "ACCOUNTED"
+        },
+        "missing_attempts": {
+          "observed": 0,
+          "expected": 56,
+          "status": "ACCOUNTED"
+        },
+        "missing_logs": {
+          "observed": 8,
+          "expected": 96,
+          "status": "ACCOUNTED"
+        },
+        "nested_gaps": {
+          "observed": 344,
+          "expected": 1305,
+          "status": "ACCOUNTED"
+        },
+        "reported_main": {
+          "observed": 40,
+          "expected": 280,
+          "status": "ACCOUNTED"
+        },
+        "reported_post": {
+          "observed": 0,
+          "expected": 232,
+          "status": "ACCOUNTED"
+        },
+        "reported_pre": {
+          "observed": 40,
+          "expected": 232,
+          "status": "ACCOUNTED"
+        },
+        "scoped_exclusions": {
+          "observed": 0,
+          "expected": 1,
+          "status": "ACCOUNTED"
+        },
+        "sha_matches": {
+          "observed": 83,
+          "expected": 164,
+          "status": "ACCOUNTED"
+        },
+        "unresolved": {
+          "observed": 1,
+          "expected": 1,
+          "status": "ACCOUNTED"
+        }
+      },
+      "source_digest_unchanged": true,
+      "forensic_findings_unchanged": true
+    }
+  },
+  "legacy": {
+    "phase2": 1728,
+    "phase3": 1408,
+    "positive_observations": 375,
+    "cleanup_main": 24,
+    "mandatory_withholds": 984,
+    "cancellation_cases": 311,
+    "unfinished_job_recurrence": 0,
+    "old96_recurrence": 0,
+    "cancellation_complete": 47
+  },
+  "offline": {
+    "verified": 1000,
+    "deterministic": 1000,
+    "mutations": 100,
+    "detected": 100
+  },
+  "coverage": {
+    "overall": {
+      "covered": 2836,
+      "total": 3201,
+      "percent": 88.59731333958138
+    },
+    "analysis": {
+      "covered": 1160,
+      "total": 1192,
+      "percent": 97.31543624161074
+    }
+  },
+  "runtime": {
+    "windows": "PASS",
+    "linux_amd64": "PASS",
+    "linux_arm64": "CROSS_COMPILE_ONLY",
+    "macos_amd64": "CROSS_COMPILE_ONLY",
+    "macos_arm64": "CROSS_COMPILE_ONLY"
+  }
+}

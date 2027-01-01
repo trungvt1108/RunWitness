@@ -1,0 +1,20 @@
+name: Verify unsigned release build
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - run: go test ./...
+      - run: go run ./scripts/release dist/candidate
+      - run: cd dist/candidate && sha256sum -c SHA256SUMS && ./runwitness-linux-amd64 demo --offline
+      # Local verification only: no Actions artifact storage or publication.

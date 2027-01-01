@@ -1,0 +1,9 @@
+# Phase 4 independent evaluation wire format
+
+Run the public split index in original order. Each record binds source and incident basenames and SHA-256 digests. The CLI receives just those two inputs under fixed names in an isolated offline working directory. Supply neither index IDs nor family, schedules or oracle to the detector. The imported sources have no authenticated execution channel.
+
+After recording a candidate binary digest and all implementation inputs, run every case once. Retain every exit code, raw report digest and default decision. A complete predictions.jsonl has exactly id, decision, conditional_main_dispatch and main_decision, using lowercase positive, negative or abstain. The explicit conditional field can be null if unsupported by the CLI. The main_decision projection is the safe default contract and may differ from the hypothetical conditional dispatch projection.
+
+The adapter retains lock.json before starting and closures.json after the complete stream. Lock fields are candidate_sha256, manifest_sha256, adapter_sha256 and split. Closure fields are valid true, count, crashes, import_failures, missing, duplicates and invalid all zero except count, and predictions_sha256. Run score.py with --candidate-sha256 and --held-seal supplied independently. The scorer refuses incomplete batches before reading private oracle rows. Scores and failures are exclusively created. Replaying requires a new output directory.
+
+Private oracle records have default, conditional_main and reason. The primary evidence matrix scores decision against default. A second matrix scores safe main_decision against the same sufficiency standard. Conditional dispatch agreement is descriptive only. Actual schedules separately report true affected main/pre/post entry and cannot convert an unsupported conclusion into a true positive. Every missing positive denominator is NA. Final case feedback retires that split from unseen evaluation.

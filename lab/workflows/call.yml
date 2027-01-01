@@ -1,0 +1,10 @@
+name: RunWitness lab reusable
+on:
+  workflow_call:
+permissions: {}
+jobs:
+  child:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: LAB_REPO/probe@SHA_A

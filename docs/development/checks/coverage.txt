@@ -1,0 +1,16 @@
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	(cached)	coverage: [no statements]
+	github.com/trungvt1108/RunWitness/cmd/runwitness		coverage: 0.0% of statements
+ok  	github.com/trungvt1108/RunWitness/incidents	(cached)	coverage: 91.8% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	(cached)	coverage: 100.0% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	(cached)	coverage: 94.4% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/cli	(cached)	coverage: 96.8% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/collector	(cached)	coverage: 83.4% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/model	(cached)	coverage: 98.0% of statements
+ok  	github.com/trungvt1108/RunWitness/internal/parser	(cached)	coverage: 99.0% of statements
+	github.com/trungvt1108/RunWitness/internal/reporting		coverage: 0.0% of statements
+ok  	github.com/trungvt1108/RunWitness/lab	(cached)	coverage: 73.2% of statements
+	github.com/trungvt1108/RunWitness/scripts/checkdocs		coverage: 0.0% of statements
+	github.com/trungvt1108/RunWitness/scripts/release		coverage: 0.0% of statements
+ok  	github.com/trungvt1108/RunWitness/tests/integration	3.291s	coverage: [no statements]
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	(cached)	coverage: [no statements]
+total:									(statements)	84.3%

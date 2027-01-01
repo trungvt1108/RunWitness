@@ -1,0 +1,86 @@
+{
+  "conditional_vs_latent": {
+    "False/abstain": 90,
+    "False/negative": 120,
+    "False/positive": 15,
+    "True/abstain": 120,
+    "True/positive": 135
+  },
+  "independent": {
+    "count": 480,
+    "decidable_coverage": {
+      "d": 45,
+      "n": 45,
+      "value": 1.0
+    },
+    "matrix": {
+      "abstain": {
+        "abstain": 435,
+        "negative": 0,
+        "positive": 0
+      },
+      "negative": {
+        "abstain": 0,
+        "negative": 45,
+        "positive": 0
+      },
+      "positive": {
+        "abstain": 0,
+        "negative": 0,
+        "positive": 0
+      }
+    },
+    "negative_recall": {
+      "d": 45,
+      "n": 45,
+      "value": 1.0
+    },
+    "overall_coverage": {
+      "d": 480,
+      "n": 45,
+      "value": 0.09375
+    },
+    "positive_recall": {
+      "d": 0,
+      "n": 0,
+      "value": "NA"
+    },
+    "precision": {
+      "d": 0,
+      "n": 0,
+      "value": "NA"
+    },
+    "required_withhold": {
+      "d": 435,
+      "n": 435,
+      "value": 1.0
+    },
+    "unsupported_negatives": 0,
+    "unsupported_positives": 0
+  },
+  "live": {
+    "active": 96,
+    "carried": 8,
+    "confirmed": 0,
+    "decision": "ABSTAIN",
+    "jobs": 240,
+    "manifest": "fb0d8f511c3ac873e9fca559a0eefd12393c66b91b039b205278f080bbfd43f5",
+    "reported_main": 40,
+    "reported_pre": 40,
+    "requests": 426
+  },
+  "phase2": {
+    "matrix": {
+      "abstain/ABSTAIN": 984,
+      "negative/ABSTAIN": 201,
+      "negative/NEGATIVE": 168,
+      "positive/ABSTAIN": 375
+    }
+  },
+  "phase3": {
+    "decisions": {
+      "ABSTAIN": 1321,
+      "NEGATIVE": 87
+    }
+  }
+}

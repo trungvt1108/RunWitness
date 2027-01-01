@@ -1,0 +1,31 @@
+{
+  "version": "1",
+  "id": "reviewdog-2025",
+  "title": "reviewdog/action-setup v1 tag compromise",
+  "description": "The v1 tag briefly referenced code that exposed secrets in workflow logs. Other actions also invoked this action transitively.",
+  "components": [
+    {
+      "repo": "reviewdog/action-setup",
+      "shas": [
+        "f0d342d24037bb11d26b9bd8496e0808ba32e9ec"
+      ],
+      "refs": [
+        "v1"
+      ]
+    }
+  ],
+  "start": "2025-03-11T18:42:00Z",
+  "end": "2025-03-11T20:31:00Z",
+  "advisories": [
+    "GHSA-qmg3-hpqr-gqvc",
+    "CVE-2025-30154"
+  ],
+  "sources": [
+    "https://github.com/advisories/GHSA-qmg3-hpqr-gqvc",
+    "https://api.github.com/advisories/GHSA-qmg3-hpqr-gqvc",
+    "https://github.com/reviewdog/reviewdog/issues/2079"
+  ],
+  "limitations": "Minute precision. The parent action alone cannot identify the historical revision of a nested dependency.",
+  "verified": "2026-12-30",
+  "confidence": "verified"
+}

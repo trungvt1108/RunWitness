@@ -1,0 +1,10 @@
+{
+  ".github/workflows/phase4.yml": "af70a70d0804466a05c75c1d0f3fbfe61bc7b017f5a0b34d90d024c24b93c90b",
+  ".github/workflows/phase4-child.yml": "f6843f3d998c1e3129b0c16382a056f541670c8c84f2bc36e68c73f92c9cf3c6",
+  ".github/workflows/phase4-intermediate.yml": "eb418de93873d75397c1b6c0a92fa9edc51badfc116dc3b6081bfd9020b2f7f7",
+  "phase4/action.yml": "bfcfb93b56675161d06d754770694bfab64c44393508f0e56c0ae0845fccca3a",
+  "phase4/pre.js": "000683f1907bbefdb40485408c4361f8cf1f477e955ef704e62cca3bba4969f4",
+  "phase4/main.js": "5caec9cda0e017a98a4a0378891cfb0eaaecf62fded1d91ca8665251c99135f8",
+  "phase4/post.js": "8f10775c181186c2a6cd3d995dda1cc112107d6bea520e044e48f3a592caedc5",
+  "phase4-composite/action.yml": "95283b313dea3e7892316807e44e20c9e5adad3df9593b1c9a0815c4f6e4877f"
+}

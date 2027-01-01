@@ -1,0 +1,9 @@
+=== RUN   TestScale
+    perf_test.go:47: runtime=go1.27.5 windows/amd64 GOMAXPROCS=16
+    perf_test.go:99: jobs=100 parse_ms=5.991 jobs_s=16691 analyze_ms=2.143 save_ms=34.636 verify_ms=98.864 alloc_bytes=29773776 max_sampled_heap=8444400 storage_bytes=1311298
+    perf_test.go:99: jobs=1000 parse_ms=52.033 jobs_s=19219 analyze_ms=20.160 save_ms=245.652 verify_ms=407.672 alloc_bytes=292927368 max_sampled_heap=76225816 storage_bytes=13010483
+    perf_test.go:99: jobs=10000 parse_ms=538.268 jobs_s=18578 analyze_ms=181.841 save_ms=2383.946 verify_ms=4286.568 alloc_bytes=2971521760 max_sampled_heap=75592840 storage_bytes=131557884
+    perf_test.go:99: jobs=100000 parse_ms=6262.090 jobs_s=15969 analyze_ms=2100.883 save_ms=26968.295 verify_ms=47713.411 alloc_bytes=29503743584 max_sampled_heap=76881560 storage_bytes=1324146844
+--- PASS: TestScale (91.91s)
+PASS
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	94.168s

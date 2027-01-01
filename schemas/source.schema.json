@@ -1,0 +1,501 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunWitness retained projection v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "repo": {
+      "type": "string"
+    },
+    "repo_id": {
+      "type": "integer"
+    },
+    "origin": {
+      "enum": [
+        "synthetic",
+        "import",
+        "github"
+      ]
+    },
+    "collected": {
+      "type": "string"
+    },
+    "since": {
+      "type": "string"
+    },
+    "until": {
+      "type": "string"
+    },
+    "expected_runs": {
+      "type": "integer"
+    },
+    "runs": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "attempts": {
+                "type": "integer"
+              },
+              "workflow": {
+                "type": "string"
+              },
+              "created": {
+                "type": "string"
+              },
+              "event": {
+                "type": "string"
+              },
+              "branch": {
+                "type": "string"
+              },
+              "actor": {
+                "type": "string"
+              },
+              "head": {
+                "type": "string"
+              },
+              "config": {
+                "type": "object",
+                "properties": {
+                  "digest": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "permissions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "jobs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "key": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "uses": {
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "action": {
+                                    "type": "string"
+                                  },
+                                  "name": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required": [
+                                  "action"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "permissions": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "environment": {
+                          "type": "string"
+                        },
+                        "runner": {
+                          "type": "string"
+                        },
+                        "deployment": {
+                          "type": "boolean"
+                        },
+                        "publication": {
+                          "type": "boolean"
+                        },
+                        "calls": {
+                          "type": "string"
+                        },
+                        "call_chain": {
+                          "type": "string"
+                        },
+                        "call_digest": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "key",
+                        "name",
+                        "uses",
+                        "deployment",
+                        "publication"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "secret_names": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "digest",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "history": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "number": {
+                          "type": "integer"
+                        },
+                        "expected_jobs": {
+                          "type": "integer"
+                        },
+                        "jobs": {
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "id": {
+                                    "type": "integer"
+                                  },
+                                  "name": {
+                                    "type": "string"
+                                  },
+                                  "conclusion": {
+                                    "type": "string"
+                                  },
+                                  "start": {
+                                    "type": "string"
+                                  },
+                                  "end": {
+                                    "type": "string"
+                                  },
+                                  "runner": {
+                                    "type": "string"
+                                  },
+                                  "steps": {
+                                    "anyOf": [
+                                      {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "properties": {
+                                            "number": {
+                                              "type": "integer"
+                                            },
+                                            "name": {
+                                              "type": "string"
+                                            },
+                                            "conclusion": {
+                                              "type": "string"
+                                            },
+                                            "start": {
+                                              "type": "string"
+                                            },
+                                            "end": {
+                                              "type": "string"
+                                            }
+                                          },
+                                          "required": [
+                                            "number",
+                                            "name",
+                                            "conclusion"
+                                          ],
+                                          "additionalProperties": false
+                                        }
+                                      },
+                                      {
+                                        "type": "null"
+                                      }
+                                    ]
+                                  },
+                                  "log_status": {
+                                    "type": "string"
+                                  },
+                                  "digest": {
+                                    "type": "string",
+                                    "pattern": "^[a-f0-9]{64}$"
+                                  },
+                                  "events": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "line": {
+                                          "type": "integer"
+                                        },
+                                        "time": {
+                                          "type": "string"
+                                        },
+                                        "kind": {
+                                          "enum": [
+                                            "resolve",
+                                            "group"
+                                          ]
+                                        },
+                                        "action": {
+                                          "type": "string"
+                                        },
+                                        "sha": {
+                                          "type": "string"
+                                        },
+                                        "ordinal": {
+                                          "type": "integer"
+                                        }
+                                      },
+                                      "required": [
+                                        "line",
+                                        "time",
+                                        "kind",
+                                        "action"
+                                      ],
+                                      "additionalProperties": false
+                                    }
+                                  },
+                                  "status": {
+                                    "type": "string"
+                                  },
+                                  "cancellation_cause": {
+                                    "type": "string"
+                                  },
+                                  "run_groups": {
+                                    "type": "integer"
+                                  }
+                                },
+                                "required": [
+                                  "id",
+                                  "name",
+                                  "conclusion",
+                                  "steps",
+                                  "log_status"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "actor": {
+                          "type": "string"
+                        },
+                        "started": {
+                          "type": "string"
+                        },
+                        "archive": {
+                          "type": "string",
+                          "pattern": "^[a-f0-9]{64}$"
+                        },
+                        "workflow_revision": {
+                          "type": "string"
+                        },
+                        "window": {
+                          "enum": [
+                            "IN_SCOPE",
+                            "BEFORE",
+                            "AFTER",
+                            "UNKNOWN"
+                          ]
+                        },
+                        "workflow_projection": {
+                          "$ref": "#/properties/runs/anyOf/0/items/properties/config"
+                        },
+                        "archive_inventory": {
+                          "type": "object",
+                          "properties": {
+                            "origin": {
+                              "type": "string"
+                            },
+                            "native": {
+                              "type": "string"
+                            },
+                            "retained": {
+                              "type": "string"
+                            },
+                            "recovery": {
+                              "type": "string"
+                            },
+                            "expected": {
+                              "type": "integer"
+                            },
+                            "observed": {
+                              "type": "integer"
+                            },
+                            "root_log_digests": {
+                              "type": [
+                                "array",
+                                "null"
+                              ],
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "receipts": {
+                              "type": [
+                                "array",
+                                "null"
+                              ],
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "run": {
+                                    "type": "integer"
+                                  },
+                                  "attempt": {
+                                    "type": "integer"
+                                  },
+                                  "job": {
+                                    "type": "integer"
+                                  },
+                                  "locator": {
+                                    "type": "string"
+                                  },
+                                  "status": {
+                                    "type": "string"
+                                  },
+                                  "digest": {
+                                    "type": "string"
+                                  }
+                                },
+                                "additionalProperties": false
+                              }
+                            }
+                          },
+                          "additionalProperties": false
+                        }
+                      },
+                      "required": [
+                        "number",
+                        "expected_jobs",
+                        "jobs"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "attempts",
+              "workflow",
+              "created",
+              "config",
+              "history"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "recovered": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "kind",
+          "locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "requests": {
+      "type": "integer"
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "filter": {
+          "enum": [
+            "created",
+            "attempt_started"
+          ]
+        },
+        "created_from": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "budget": {
+          "type": "integer"
+        },
+        "exhausted": {
+          "type": "boolean"
+        },
+        "visible_only": {
+          "type": "boolean"
+        },
+        "resume_hits": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "filter",
+        "limit",
+        "budget",
+        "exhausted",
+        "visible_only",
+        "resume_hits"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "version",
+    "repo",
+    "origin",
+    "collected",
+    "expected_runs",
+    "runs",
+    "requests"
+  ],
+  "additionalProperties": false
+}

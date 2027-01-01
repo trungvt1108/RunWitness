@@ -1,0 +1,21 @@
+// Replacement body of NewClient after creation of the static token source.
+	base, err := url.Parse(os.Getenv("GITHUB_BASE_URL"))
+	if err != nil || base.Scheme != "http" || base.Hostname() != "127.0.0.1" ||
+		base.Port() == "" || base.User != nil || base.Path != "/" {
+		panic("expected loopback API")
+	}
+	local := &http.Transport{
+		DialContext: func(ctx context.Context, network, addr string) (net.Conn, error) {
+			if network != "tcp" || addr != base.Host {
+				panic("blocked non-fixture dial")
+			}
+			return (&net.Dialer{}).DialContext(ctx, "tcp4", addr)
+		},
+	}
+	tc := &http.Client{Transport: &oauth2.Transport{Source: ts, Base: local}}
+	gh := github.NewClient(tc)
+	gh.BaseURL, gh.UploadURL = base, base
+	return &Client{
+		GH: gh,
+		PlainHTTP: &http.Client{Transport: local, Timeout: 30 * time.Second},
+	}

@@ -1,0 +1,6 @@
+﻿Verified all five lab projections, including the retained budget stop
+Independent unsupported calls 96
+Changed scope: 311 execution cases and 73 pre-mutation imports
+All import transitions {('abstain', 'negative'): 198, ('negative', 'negative'): 70, ('positive', 'positive'): 404, ('abstain', 'abstain'): 328}
+Frozen identity 1ca34590a9824f9d2eafd1b05fc20935802cf4d72425549bc3e0002dec4cfe94
+Trusted manifest ccc7f7c76d8589e340b4bfead93e5b09c359fde88980fbd992d152747d7a9ebe

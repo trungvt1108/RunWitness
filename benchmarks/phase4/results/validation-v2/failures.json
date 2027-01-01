@@ -1,0 +1,41 @@
+[
+  {
+    "actual": {
+      "main": false,
+      "post": false,
+      "pre": true
+    },
+    "decision": "negative",
+    "default_expected": "abstain",
+    "family": "missing_hook_row",
+    "id": "5725e133d407653ec225cb90",
+    "main_decision": "negative",
+    "reason": "full lifecycle remains possible or inventory open"
+  },
+  {
+    "actual": {
+      "main": false,
+      "post": false,
+      "pre": true
+    },
+    "decision": "negative",
+    "default_expected": "abstain",
+    "family": "missing_hook_row",
+    "id": "66ed810195c12645d1dc696e",
+    "main_decision": "negative",
+    "reason": "full lifecycle remains possible or inventory open"
+  },
+  {
+    "actual": {
+      "main": false,
+      "post": false,
+      "pre": true
+    },
+    "decision": "negative",
+    "default_expected": "abstain",
+    "family": "missing_hook_row",
+    "id": "253250f71c34f6ce4151aa33",
+    "main_decision": "negative",
+    "reason": "full lifecycle remains possible or inventory open"
+  }
+]

@@ -1,0 +1,2126 @@
+{
+  "split": "final",
+  "candidate_sha256": "dd88fe87902956c71c4997718dc20ee7c52aced244a29b3197f6589381cfc85f",
+  "seal_sha256": "6f950670ab5cb4ec24bfd47bdf2ddab771ff1d7d3edb4328482520feb5910230",
+  "predictions_sha256": "3589a9eb6df7b5b0dc1e6e478e439868428e813f4251ca0bcfa2e37dffe82dc6",
+  "closures_sha256": "7a64d7639066e2677c903369edc553e4b41d9e70f18d7b6ea1aa5b0793176a8b",
+  "overall": {
+    "count": 1408,
+    "matrix": {
+      "positive": {
+        "positive": 471,
+        "negative": 0,
+        "abstain": 1
+      },
+      "negative": {
+        "positive": 0,
+        "negative": 525,
+        "abstain": 8
+      },
+      "abstain": {
+        "positive": 0,
+        "negative": 0,
+        "abstain": 403
+      }
+    },
+    "evidence_totals": {
+      "positive": 472,
+      "negative": 533,
+      "abstain": 403
+    },
+    "prediction_totals": {
+      "positive": 471,
+      "negative": 525,
+      "abstain": 412
+    },
+    "metrics": {
+      "primary_exact_agreement": {
+        "numerator": 1399,
+        "denominator": 1408,
+        "value": 0.9936079545454546
+      },
+      "decision_coverage": {
+        "numerator": 996,
+        "denominator": 1408,
+        "value": 0.7073863636363636
+      },
+      "decidable_coverage": {
+        "numerator": 996,
+        "denominator": 1005,
+        "value": 0.991044776119403
+      },
+      "positive_recall": {
+        "numerator": 471,
+        "denominator": 472,
+        "value": 0.9978813559322034
+      },
+      "negative_recall": {
+        "numerator": 525,
+        "denominator": 533,
+        "value": 0.9849906191369606
+      },
+      "required_abstention_recall": {
+        "numerator": 403,
+        "denominator": 403,
+        "value": 1.0
+      },
+      "unsupported_positive_rate": {
+        "numerator": 0,
+        "denominator": 471,
+        "value": 0.0
+      },
+      "unsupported_negative_rate": {
+        "numerator": 0,
+        "denominator": 525,
+        "value": 0.0
+      },
+      "false_positive_rate_on_proven_negatives": {
+        "numerator": 0,
+        "denominator": 533,
+        "value": 0.0
+      },
+      "false_negative_rate_on_proven_positives": {
+        "numerator": 0,
+        "denominator": 472,
+        "value": 0.0
+      },
+      "schedule_recall": {
+        "numerator": 471,
+        "denominator": 730,
+        "value": 0.6452054794520548
+      },
+      "schedule_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 678,
+        "value": 0.0
+      }
+    }
+  },
+  "by_family": {
+    "archive": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 17,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 23,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 24
+        }
+      },
+      "evidence_totals": {
+        "positive": 17,
+        "negative": 23,
+        "abstain": 24
+      },
+      "prediction_totals": {
+        "positive": 17,
+        "negative": 23,
+        "abstain": 24
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 40,
+          "denominator": 64,
+          "value": 0.625
+        },
+        "decidable_coverage": {
+          "numerator": 40,
+          "denominator": 40,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 17,
+          "denominator": 17,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 23,
+          "denominator": 23,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 24,
+          "denominator": 24,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 17,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 17,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 17,
+          "denominator": 32,
+          "value": 0.53125
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 32,
+          "value": 0.0
+        }
+      }
+    },
+    "cleanup_failure": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 36,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 20,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 8
+        }
+      },
+      "evidence_totals": {
+        "positive": 36,
+        "negative": 20,
+        "abstain": 8
+      },
+      "prediction_totals": {
+        "positive": 36,
+        "negative": 20,
+        "abstain": 8
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 56,
+          "denominator": 64,
+          "value": 0.875
+        },
+        "decidable_coverage": {
+          "numerator": 56,
+          "denominator": 56,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 20,
+          "denominator": 20,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 20,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 20,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 36,
+          "denominator": 44,
+          "value": 0.8181818181818182
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 20,
+          "value": 0.0
+        }
+      }
+    },
+    "compound": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 2,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 9,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 53
+        }
+      },
+      "evidence_totals": {
+        "positive": 2,
+        "negative": 9,
+        "abstain": 53
+      },
+      "prediction_totals": {
+        "positive": 2,
+        "negative": 9,
+        "abstain": 53
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 11,
+          "denominator": 64,
+          "value": 0.171875
+        },
+        "decidable_coverage": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 9,
+          "denominator": 9,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 53,
+          "denominator": 53,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 9,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 9,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 2,
+          "denominator": 31,
+          "value": 0.06451612903225806
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 33,
+          "value": 0.0
+        }
+      }
+    },
+    "disagreement": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 8,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 56
+        }
+      },
+      "evidence_totals": {
+        "positive": 0,
+        "negative": 8,
+        "abstain": 56
+      },
+      "prediction_totals": {
+        "positive": 0,
+        "negative": 8,
+        "abstain": 56
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 8,
+          "denominator": 64,
+          "value": 0.125
+        },
+        "decidable_coverage": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "negative_recall": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 56,
+          "denominator": 56,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 8,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 8,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_recall": {
+          "numerator": 0,
+          "denominator": 33,
+          "value": 0.0
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 31,
+          "value": 0.0
+        }
+      }
+    },
+    "duplicate_names": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 17,
+          "negative": 0,
+          "abstain": 1
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 19,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 27
+        }
+      },
+      "evidence_totals": {
+        "positive": 18,
+        "negative": 19,
+        "abstain": 27
+      },
+      "prediction_totals": {
+        "positive": 17,
+        "negative": 19,
+        "abstain": 28
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 63,
+          "denominator": 64,
+          "value": 0.984375
+        },
+        "decision_coverage": {
+          "numerator": 36,
+          "denominator": 64,
+          "value": 0.5625
+        },
+        "decidable_coverage": {
+          "numerator": 36,
+          "denominator": 37,
+          "value": 0.972972972972973
+        },
+        "positive_recall": {
+          "numerator": 17,
+          "denominator": 18,
+          "value": 0.9444444444444444
+        },
+        "negative_recall": {
+          "numerator": 19,
+          "denominator": 19,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 27,
+          "denominator": 27,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 17,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 18,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 17,
+          "denominator": 37,
+          "value": 0.4594594594594595
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 27,
+          "value": 0.0
+        }
+      }
+    },
+    "equal_times": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 14,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 47,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 3
+        }
+      },
+      "evidence_totals": {
+        "positive": 14,
+        "negative": 47,
+        "abstain": 3
+      },
+      "prediction_totals": {
+        "positive": 14,
+        "negative": 47,
+        "abstain": 3
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 61,
+          "denominator": 64,
+          "value": 0.953125
+        },
+        "decidable_coverage": {
+          "numerator": 61,
+          "denominator": 61,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 47,
+          "denominator": 47,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 14,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 47,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 47,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 14,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 14,
+          "denominator": 16,
+          "value": 0.875
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 48,
+          "value": 0.0
+        }
+      }
+    },
+    "foreign": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 64,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        }
+      },
+      "evidence_totals": {
+        "positive": 0,
+        "negative": 64,
+        "abstain": 0
+      },
+      "prediction_totals": {
+        "positive": 0,
+        "negative": 64,
+        "abstain": 0
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decidable_coverage": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "negative_recall": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 64,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "value": 0.0
+        }
+      }
+    },
+    "local": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 27,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 23,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 14
+        }
+      },
+      "evidence_totals": {
+        "positive": 27,
+        "negative": 23,
+        "abstain": 14
+      },
+      "prediction_totals": {
+        "positive": 27,
+        "negative": 23,
+        "abstain": 14
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 50,
+          "denominator": 64,
+          "value": 0.78125
+        },
+        "decidable_coverage": {
+          "numerator": 50,
+          "denominator": 50,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 27,
+          "denominator": 27,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 23,
+          "denominator": 23,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 14,
+          "denominator": 14,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 27,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 27,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 27,
+          "denominator": 33,
+          "value": 0.8181818181818182
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 31,
+          "value": 0.0
+        }
+      }
+    },
+    "lost_attempt": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 35,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 29
+        }
+      },
+      "evidence_totals": {
+        "positive": 35,
+        "negative": 0,
+        "abstain": 29
+      },
+      "prediction_totals": {
+        "positive": 35,
+        "negative": 0,
+        "abstain": 29
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 35,
+          "denominator": 64,
+          "value": 0.546875
+        },
+        "decidable_coverage": {
+          "numerator": 35,
+          "denominator": 35,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 35,
+          "denominator": 35,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "required_abstention_recall": {
+          "numerator": 29,
+          "denominator": 29,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 35,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 35,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 35,
+          "denominator": 46,
+          "value": 0.7608695652173914
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 18,
+          "value": 0.0
+        }
+      }
+    },
+    "main_only": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 29,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 28,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 7
+        }
+      },
+      "evidence_totals": {
+        "positive": 29,
+        "negative": 28,
+        "abstain": 7
+      },
+      "prediction_totals": {
+        "positive": 29,
+        "negative": 28,
+        "abstain": 7
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 57,
+          "denominator": 64,
+          "value": 0.890625
+        },
+        "decidable_coverage": {
+          "numerator": 57,
+          "denominator": 57,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 29,
+          "denominator": 29,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 29,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 28,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 28,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 29,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 29,
+          "denominator": 32,
+          "value": 0.90625
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 32,
+          "value": 0.0
+        }
+      }
+    },
+    "matrix": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 46,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 16,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        }
+      },
+      "evidence_totals": {
+        "positive": 46,
+        "negative": 16,
+        "abstain": 2
+      },
+      "prediction_totals": {
+        "positive": 46,
+        "negative": 16,
+        "abstain": 2
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 62,
+          "denominator": 64,
+          "value": 0.96875
+        },
+        "decidable_coverage": {
+          "numerator": 62,
+          "denominator": 62,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 46,
+          "denominator": 46,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 16,
+          "denominator": 16,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 46,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 16,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 16,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 46,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 46,
+          "denominator": 48,
+          "value": 0.9583333333333334
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 16,
+          "value": 0.0
+        }
+      }
+    },
+    "nested": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 34,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 21,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        }
+      },
+      "evidence_totals": {
+        "positive": 34,
+        "negative": 21,
+        "abstain": 9
+      },
+      "prediction_totals": {
+        "positive": 34,
+        "negative": 21,
+        "abstain": 9
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 55,
+          "denominator": 64,
+          "value": 0.859375
+        },
+        "decidable_coverage": {
+          "numerator": 55,
+          "denominator": 55,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 34,
+          "denominator": 34,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 21,
+          "denominator": 21,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 9,
+          "denominator": 9,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 34,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 21,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 34,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 34,
+          "denominator": 38,
+          "value": 0.8947368421052632
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 26,
+          "value": 0.0
+        }
+      }
+    },
+    "opaque": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 60
+        }
+      },
+      "evidence_totals": {
+        "positive": 0,
+        "negative": 4,
+        "abstain": 60
+      },
+      "prediction_totals": {
+        "positive": 0,
+        "negative": 0,
+        "abstain": 64
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 60,
+          "denominator": 64,
+          "value": 0.9375
+        },
+        "decision_coverage": {
+          "numerator": 0,
+          "denominator": 64,
+          "value": 0.0
+        },
+        "decidable_coverage": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "positive_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "negative_recall": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "required_abstention_recall": {
+          "numerator": 60,
+          "denominator": 60,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_recall": {
+          "numerator": 0,
+          "denominator": 41,
+          "value": 0.0
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0
+        }
+      }
+    },
+    "paths": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 27,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 28,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        }
+      },
+      "evidence_totals": {
+        "positive": 27,
+        "negative": 28,
+        "abstain": 9
+      },
+      "prediction_totals": {
+        "positive": 27,
+        "negative": 28,
+        "abstain": 9
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 55,
+          "denominator": 64,
+          "value": 0.859375
+        },
+        "decidable_coverage": {
+          "numerator": 55,
+          "denominator": 55,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 27,
+          "denominator": 27,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 28,
+          "denominator": 28,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 9,
+          "denominator": 9,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 27,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 28,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 28,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 27,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 27,
+          "denominator": 35,
+          "value": 0.7714285714285715
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 29,
+          "value": 0.0
+        }
+      }
+    },
+    "post_cancel": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 38,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 19,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 7
+        }
+      },
+      "evidence_totals": {
+        "positive": 38,
+        "negative": 19,
+        "abstain": 7
+      },
+      "prediction_totals": {
+        "positive": 38,
+        "negative": 19,
+        "abstain": 7
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 57,
+          "denominator": 64,
+          "value": 0.890625
+        },
+        "decidable_coverage": {
+          "numerator": 57,
+          "denominator": 57,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 38,
+          "denominator": 38,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 19,
+          "denominator": 19,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 38,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 38,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 38,
+          "denominator": 44,
+          "value": 0.8636363636363636
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 20,
+          "value": 0.0
+        }
+      }
+    },
+    "post_fragment": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 15,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 49
+        }
+      },
+      "evidence_totals": {
+        "positive": 0,
+        "negative": 15,
+        "abstain": 49
+      },
+      "prediction_totals": {
+        "positive": 0,
+        "negative": 15,
+        "abstain": 49
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 15,
+          "denominator": 64,
+          "value": 0.234375
+        },
+        "decidable_coverage": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "negative_recall": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 49,
+          "denominator": 49,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 15,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 15,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_recall": {
+          "numerator": 0,
+          "denominator": 41,
+          "value": 0.0
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 23,
+          "value": 0.0
+        }
+      }
+    },
+    "pre_only": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 63,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 1
+        }
+      },
+      "evidence_totals": {
+        "positive": 0,
+        "negative": 63,
+        "abstain": 1
+      },
+      "prediction_totals": {
+        "positive": 0,
+        "negative": 63,
+        "abstain": 1
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 63,
+          "denominator": 64,
+          "value": 0.984375
+        },
+        "decidable_coverage": {
+          "numerator": 63,
+          "denominator": 63,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "negative_recall": {
+          "numerator": 63,
+          "denominator": 63,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 63,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 63,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": "NA"
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "value": 0.0
+        }
+      }
+    },
+    "precision": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 15,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 45,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        }
+      },
+      "evidence_totals": {
+        "positive": 15,
+        "negative": 45,
+        "abstain": 4
+      },
+      "prediction_totals": {
+        "positive": 15,
+        "negative": 45,
+        "abstain": 4
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 60,
+          "denominator": 64,
+          "value": 0.9375
+        },
+        "decidable_coverage": {
+          "numerator": 60,
+          "denominator": 60,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 45,
+          "denominator": 45,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 15,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 45,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 45,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 15,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 15,
+          "denominator": 17,
+          "value": 0.8823529411764706
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 47,
+          "value": 0.0
+        }
+      }
+    },
+    "prose": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 22,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 16,
+          "abstain": 4
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 22
+        }
+      },
+      "evidence_totals": {
+        "positive": 22,
+        "negative": 20,
+        "abstain": 22
+      },
+      "prediction_totals": {
+        "positive": 22,
+        "negative": 16,
+        "abstain": 26
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 60,
+          "denominator": 64,
+          "value": 0.9375
+        },
+        "decision_coverage": {
+          "numerator": 38,
+          "denominator": 64,
+          "value": 0.59375
+        },
+        "decidable_coverage": {
+          "numerator": 38,
+          "denominator": 42,
+          "value": 0.9047619047619048
+        },
+        "positive_recall": {
+          "numerator": 22,
+          "denominator": 22,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 16,
+          "denominator": 20,
+          "value": 0.8
+        },
+        "required_abstention_recall": {
+          "numerator": 22,
+          "denominator": 22,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 22,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 16,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 20,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 22,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 22,
+          "denominator": 37,
+          "value": 0.5945945945945946
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 27,
+          "value": 0.0
+        }
+      }
+    },
+    "refs": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 32,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 29,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 3
+        }
+      },
+      "evidence_totals": {
+        "positive": 32,
+        "negative": 29,
+        "abstain": 3
+      },
+      "prediction_totals": {
+        "positive": 32,
+        "negative": 29,
+        "abstain": 3
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 61,
+          "denominator": 64,
+          "value": 0.953125
+        },
+        "decidable_coverage": {
+          "numerator": 61,
+          "denominator": 61,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 29,
+          "denominator": 29,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 32,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 29,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 29,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 32,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 32,
+          "denominator": 34,
+          "value": 0.9411764705882353
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 30,
+          "value": 0.0
+        }
+      }
+    },
+    "repetition": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 40,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 19,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 5
+        }
+      },
+      "evidence_totals": {
+        "positive": 40,
+        "negative": 19,
+        "abstain": 5
+      },
+      "prediction_totals": {
+        "positive": 40,
+        "negative": 19,
+        "abstain": 5
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 59,
+          "denominator": 64,
+          "value": 0.921875
+        },
+        "decidable_coverage": {
+          "numerator": 59,
+          "denominator": 59,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 40,
+          "denominator": 40,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 19,
+          "denominator": 19,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 40,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 40,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 40,
+          "denominator": 43,
+          "value": 0.9302325581395349
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "value": 0.0
+        }
+      }
+    },
+    "subset_retry": {
+      "count": 64,
+      "matrix": {
+        "positive": {
+          "positive": 40,
+          "negative": 0,
+          "abstain": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 13,
+          "abstain": 0
+        },
+        "abstain": {
+          "positive": 0,
+          "negative": 0,
+          "abstain": 11
+        }
+      },
+      "evidence_totals": {
+        "positive": 40,
+        "negative": 13,
+        "abstain": 11
+      },
+      "prediction_totals": {
+        "positive": 40,
+        "negative": 13,
+        "abstain": 11
+      },
+      "metrics": {
+        "primary_exact_agreement": {
+          "numerator": 64,
+          "denominator": 64,
+          "value": 1.0
+        },
+        "decision_coverage": {
+          "numerator": 53,
+          "denominator": 64,
+          "value": 0.828125
+        },
+        "decidable_coverage": {
+          "numerator": 53,
+          "denominator": 53,
+          "value": 1.0
+        },
+        "positive_recall": {
+          "numerator": 40,
+          "denominator": 40,
+          "value": 1.0
+        },
+        "negative_recall": {
+          "numerator": 13,
+          "denominator": 13,
+          "value": 1.0
+        },
+        "required_abstention_recall": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "unsupported_positive_rate": {
+          "numerator": 0,
+          "denominator": 40,
+          "value": 0.0
+        },
+        "unsupported_negative_rate": {
+          "numerator": 0,
+          "denominator": 13,
+          "value": 0.0
+        },
+        "false_positive_rate_on_proven_negatives": {
+          "numerator": 0,
+          "denominator": 13,
+          "value": 0.0
+        },
+        "false_negative_rate_on_proven_positives": {
+          "numerator": 0,
+          "denominator": 40,
+          "value": 0.0
+        },
+        "schedule_recall": {
+          "numerator": 40,
+          "denominator": 48,
+          "value": 0.8333333333333334
+        },
+        "schedule_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 16,
+          "value": 0.0
+        }
+      }
+    }
+  },
+  "failure_count": 9
+}

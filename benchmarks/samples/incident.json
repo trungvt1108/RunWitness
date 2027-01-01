@@ -1,0 +1,29 @@
+{
+  "version": "1",
+  "id": "lab-2025",
+  "title": "Simulated supply chain incident",
+  "description": "Inert synthetic commit identifiers.",
+  "components": [
+    {
+      "repo": "trial/check",
+      "refs": [
+        "stable"
+      ],
+      "shas": [
+        "bd2723ebdd8268559edb07a9c01094281eb13a11",
+        "9250a5e6d26351fd7d8d6c92e8861caeacc130ac"
+      ]
+    }
+  ],
+  "start": "2025-09-30T01:09:09Z",
+  "end": "2025-10-07T02:09:09Z",
+  "advisories": [
+    "LAB"
+  ],
+  "sources": [
+    "https://example.org/lab"
+  ],
+  "verified": "2026-12-30",
+  "confidence": "verified",
+  "limitations": "Synthetic evidence only."
+}

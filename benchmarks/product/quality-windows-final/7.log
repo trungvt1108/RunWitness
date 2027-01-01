@@ -1,0 +1,8 @@
+fuzz: elapsed: 1s, gathering baseline coverage: 0/138 completed
+fuzz: elapsed: 1s, gathering baseline coverage: 138/138 completed, now fuzzing with 2 workers
+fuzz: elapsed: 4s, execs: 33061 (11019/sec), new interesting: 20 (total: 158)
+fuzz: elapsed: 7s, execs: 33061 (0/sec), new interesting: 20 (total: 158)
+fuzz: elapsed: 7s, execs: 33061 (0/sec), new interesting: 20 (total: 158)
+PASS
+ok  	github.com/trungvt1108/RunWitness/internal/model	8.037s
+

@@ -1,0 +1,78 @@
+go version go1.27.5 linux/amd64
+all modules verified
+docker : go: downloading go.yaml.in/yaml/v4 v4.0.0
+At line:2 char:1
++ docker run --rm -v "${PWD}:/src:ro" -w /src golang:1.27.5-bookworm sh ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (go: downloading.../yaml/v4 v4.0.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	0.009s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	0.014s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	0.049s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	0.689s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	0.331s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	0.105s
+ok  	github.com/trungvt1108/RunWitness/internal/model	0.015s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	0.062s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	0.040s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	0.762s
+?   	github.com/trungvt1108/RunWitness/scripts/phase4replay	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	1.206s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	0.006s
+ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	1.032s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	1.041s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	1.213s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	1.819s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	2.301s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	1.294s
+ok  	github.com/trungvt1108/RunWitness/internal/model	1.027s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	1.425s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	1.055s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+ok  	github.com/trungvt1108/RunWitness/scripts/phase3replay	9.165s
+?   	github.com/trungvt1108/RunWitness/scripts/phase4replay	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	2.142s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	1.014s
+sbom.cdx.json: OK
+runwitness-windows-amd64.exe: OK
+runwitness-linux-amd64: OK
+runwitness-linux-arm64: OK
+runwitness-darwin-amd64: OK
+runwitness-darwin-arm64: OK
+linux/amd64 · 6 incident definitions validated · offline ready
+Try runwitness demo --offline. Collection needs Actions and Contents read access.
+Synthetic demo · earlier attempt, skipped step, missing log, conflicting resolutions. Trusted digest rejected the 
+edited copy.
+Manifest SHA-256 278ef533bbcc4ef97e004c048ff6e9d112fea5ef5266466d5273502dfd474d9a
+RunWitness  lab/example  ·  synthetic  ·  synthetic
+POTENTIAL_EXPOSURE / CONFLICTING   7 gaps   0 requests
+Incident decision ABSTAIN  ·  Target CONFLICTING  ·  Job outcomes 5
+Direct source projection. API outcomes report service states. Plaintext and log digests cannot authenticate handler entry. No independent entry attestation is supplied.
+F-d45f2d36ace6c001  run 1.1  job 100  step 2  lab/probe@v1  KNOWN_BAD_DOWNLOAD
+  REPORTED · stage main · step success · Obtain an independently authenticated, attempt-bound entry receipt before asserting execution.
+F-1573982c8052c2a0  run 2.1  job 200  step 2  lab/probe@v1  SKIPPED_ACTION
+  SKIPPED · stage main · step skipped · Preserve remaining logs and review workflow permissions and independent audit records.
+F-24392961e474c00c  run 3.1  job 300  step 2  lab/probe@v2  INCONCLUSIVE
+  UNKNOWN · stage main · step success · Check retention, read scope and authorized archives for this job. Keep unavailable evidence explicit.
+F-f797a6b67759e4ad  run 4.1  job 400  step 2  lab/probe@v1  CONFLICTING_EVIDENCE
+  CONFLICTING · stage main · step success · Compare the opposing observations with independently retained runner records.
+  gap  G-de4c85233b418f0f4242 step unverified_entry_source runs/1/attempts/1/jobs/100 UNRESOLVED
+  gap  G-42b6ff93ac9113965368 job inconsistent_step_timeline runs/1/attempts/2/jobs/101 UNRESOLVED
+  gap  G-c558caf9519f9bb93f01 job missing_log runs/3/attempts/1/jobs/300/logs UNRESOLVED
+  gap  G-473397a60d57fd4cef4a step ambiguous_attribution runs/3/attempts/1/jobs/300 UNRESOLVED
+  gap  G-5d7ff4a870a1b2b7d6a5 step unresolved_identity runs/3/attempts/1/jobs/300 UNRESOLVED
+Use gaps for the complete list.
+trusted digest matched · 278ef533bbcc4ef97e004c048ff6e9d112fea5ef5266466d5273502dfd474d9a · CONFLICTING
+Use --strict --digest with a hash retained independently of this directory.
+trusted digest matched · fb0d8f511c3ac873e9fca559a0eefd12393c66b91b039b205278f080bbfd43f5 · INCOMPLETE
+Use --strict --digest with a hash retained independently of this directory.

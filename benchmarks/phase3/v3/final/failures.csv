@@ -1,0 +1,10 @@
+id,family,evidence,prediction,actual_main
+06f64207fbb7d4eeb560efc3,prose,negative,abstain,false
+15680c15a93c55b7fc2cf597,prose,negative,abstain,false
+169f1d61cb5105344d5555d3,opaque,negative,abstain,false
+838a7a63c5d8145f2bb5b1bf,prose,negative,abstain,false
+9b6c57bdf71b0ae8b5d489a3,opaque,negative,abstain,false
+a96ebb6e59f04d821e328acf,prose,negative,abstain,false
+abf32e90271eadb75cd609df,duplicate_names,positive,abstain,true
+ca14a7cc752ae711ae9757c7,opaque,negative,abstain,false
+e29f7519f0b020bbc432b908,opaque,negative,abstain,false

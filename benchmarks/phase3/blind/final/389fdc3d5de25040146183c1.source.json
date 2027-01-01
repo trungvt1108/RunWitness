@@ -1,0 +1,1 @@
+{"collected":"2026-04-18T09:30:00.000Z","expected_runs":1,"repo":"jet-team/indigo-service","runs":[{"attempts":1,"created":"2026-04-18T08:58:00.000Z","event":"workflow_dispatch","head":"86db0eafbf8098eb4e969dc00c765d6c4563f3b7","history":[{"expected_jobs":1,"jobs":[],"number":1}],"id":57332954,"workflow":".github/workflows/ci.yml"}],"version":"1"}

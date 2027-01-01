@@ -1,0 +1,12 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-count=1",
+    "./..."
+  ],
+  "exit": 0,
+  "seconds": 31.810760699998355,
+  "stdout": "ok  \tgithub.com/trungvt1108/RunWitness/benchmarks/perf\t2.638s\n?   \tgithub.com/trungvt1108/RunWitness/cmd/runwitness\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/incidents\t0.661s\nok  \tgithub.com/trungvt1108/RunWitness/internal/analysis\t0.913s\nok  \tgithub.com/trungvt1108/RunWitness/internal/bundle\t8.306s\nok  \tgithub.com/trungvt1108/RunWitness/internal/cli\t8.228s\nok  \tgithub.com/trungvt1108/RunWitness/internal/collector\t3.283s\nok  \tgithub.com/trungvt1108/RunWitness/internal/model\t0.966s\nok  \tgithub.com/trungvt1108/RunWitness/internal/parser\t0.811s\n?   \tgithub.com/trungvt1108/RunWitness/internal/reporting\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/lab\t2.654s\n?   \tgithub.com/trungvt1108/RunWitness/lab/observations\t[no test files]\n?   \tgithub.com/trungvt1108/RunWitness/scripts/checkdocs\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/scripts/phase3replay\t2.256s\n?   \tgithub.com/trungvt1108/RunWitness/scripts/phase4replay\t[no test files]\n?   \tgithub.com/trungvt1108/RunWitness/scripts/release\t[no test files]\nok  \tgithub.com/trungvt1108/RunWitness/tests/integration\t20.800s\nok  \tgithub.com/trungvt1108/RunWitness/tests/pilot\t0.550s\n",
+  "stderr": ""
+}

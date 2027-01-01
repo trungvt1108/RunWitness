@@ -1,0 +1,12 @@
+# Independent review log
+
+Four separate reviewers worked on a shared tree. Their reviews provide engineering checks within this project. No separate organization has certified the results.
+
+| Role | Review finding | Response and evidence |
+| --- | --- | --- |
+| A, research | High. A setup resolution can describe an entire repository while an invocation targets a subdirectory. A post cleanup group alone is insufficient. | Scope indicators by component path and reject a post-only handler marker. The earlier Windows binary produced six unintended subpath positives in inert probes. [Attribution regressions](../../internal/analysis/analysis_test.go) cover the fixed component and stage logic. [Runner sources](references.md) |
+| B, implementation | High. CLI flag consumption could defeat offline intent. A shell label could collide with a lifecycle stage. Medium. Projection order and hidden import errors affected repeatability or certainty. | Reject ambiguous inputs and route errors explicitly. [Review and regression cases](implementation-review.md) |
+| C, experiment | Medium. Fully supplied cancellation cases disagree with scope expectations. Evaluation labels are locked. A change to tamper testing could inadvertently invalidate JSON. | Retain all scope discrepancies. Test intact controls and edited reports with and without a new local hash. Verify raw ledgers and signed-off protocol hashes. [Methods](../benchmark-reproduction.md) · [Deviations](../../benchmarks/release/failures.json) |
+| D, developer workflow | High. REST examples can lack a job attempt number and a workflow revision can be uncertain. Medium. Ambiguity in the training example obscured the missing-log result. | Bind job IDs within attempt-specific routes, abstain for uncertain revisions and use an unlisted tag for the missing log. [DX exercise](dx-review.md) · [Golden output](../../tests/integration/demo.golden) |
+
+**Residual concerns.** A cancellation deserves stage-specific completeness checks against a separate, unseen runner data set. Lookalike log messages can fool observers. Job labels can be dynamic. The case projections cannot authenticate the runner. Verified packs are local review assertions and do not auto-update. The measured [earlier work](competitor-analysis.md) already solves useful historical matching tasks. The evidence supports a scoped composition and empirical evaluation. Further deployment needs an authorized [real lab](../../lab/README.md).

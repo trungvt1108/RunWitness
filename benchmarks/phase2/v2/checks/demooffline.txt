@@ -1,0 +1,1 @@
+﻿{"completeness":"CONFLICTING","digest":"89da35ccf0db497319db5564494b391e01008813e287e94c84cec4908caa59ee","trust_boundary":"Offline projection replay. No authentication of the original runner.","verification":"self-consistent"}

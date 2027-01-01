@@ -1,0 +1,33 @@
+{
+  "binary": "ef527f67abe23c8e6544a0b0b938405d27c5f8536ccf880462e9a6151606e8a9",
+  "sources": {
+    "go.mod": "c47b160b80f1ab4ffe5fbe14425e72eb33116f71f5f9afbe26c29b314b65af96",
+    "go.sum": "4cf50d9068417f0e61d35810113720f9083201adcc5206065681f5856e53b892",
+    "cmd/runwitness/main.go": "93e4cc368cebaf434610ecad7b82f8212ce974cbde790698ac8c8c1c6b7267ef",
+    "internal/analysis/analysis.go": "e58caf200c1efd3a34342ad18acf6f1a1cbc1e151ed56475641c4790b96aef24",
+    "internal/analysis/ownership.go": "50229ffccbc8517f389473c90da0c1e79d47189cbb60e308c2b1199d2236a2aa",
+    "internal/analysis/policy.go": "09109351adafc278670fca90754149f85d0a589e5c2ab3b376646c3226b85417",
+    "internal/analysis/scope.go": "db7299d3a7ff4522332319ea87b0af279fcdcaf60f4f6c008cf0825e52557352",
+    "internal/analysis/temporal.go": "0314a481062ec66cd0294920b766755111f04a563850c35127ae9aaff0949faa",
+    "internal/analysis/verdict.go": "845655afc9f25fd4e396ddfb4a65c9ae256fd6905478b0f00f967dc9d478e015",
+    "internal/bundle/bundle.go": "4e417c3d2c87c499a691f05b55b0598a5d4c6b49172b6c0113c354aa5438a59a",
+    "internal/cli/cli.go": "5fd450b2baf94853bd42c76d06241569177674fcdfb7333a20f316b251c62e41",
+    "internal/cli/demo.go": "2b2c2145cd306414b23686813235cce86f6fd3f6113836586b3431a5c1549cab",
+    "internal/collector/collect.go": "42ce3d1b6ee3b0913aca6ae662a65313e340f711356be370018c67044645a138",
+    "internal/collector/http.go": "e0a9ab6f727c8e1aefd9c4001be84a2d9d1b6606686294af88ae16335098ad7d",
+    "internal/collector/provenance.go": "4dd7c93ee2851274f5667f62858df934baed8af93366247a858dc3d0275bfed6",
+    "internal/model/model.go": "6729b81ee25bd19b5bdc8e861ea4c71c0c128087618f913419cef6cf9d29dfaa",
+    "internal/parser/parser.go": "aef2e5f0902febdae73f93a4c115aca80894d84f3b1324495fb8426dbc207cf8",
+    "internal/reporting/report.go": "b89024ec8546b9854f2384b186cec3398ddb02386bcb291d11c6aeedaac1c650",
+    "incidents/codfish-2026.json": "81f1979d0c9058d92ae0de1cb60760f33e67a272c10f5739ed378af359ec8ef0",
+    "incidents/kics-2026.json": "c1b0f5988f57caa1c5250c546c1b4cba19fdc37d549fafabcd05f503516ad6f1",
+    "incidents/pack.go": "161eac71e606453ef9fab8054964323bc9c2dcf52497a8de28b2a25b0ca67844",
+    "incidents/reviewdog-2025.json": "855ef0a394a0aa9222693fe073d9d6febe508c22f076f9b93104017e47454292",
+    "incidents/synthetic.json": "05799df6b1bc2514b566b47af655f340631ee51f957d46e779cc12cc9011997c",
+    "incidents/tj-actions-2025.json": "c167b1c8d419bda3bc83a2b1edfcee3e69150fa65ef6f149472134c815503b29",
+    "incidents/trivy-2026.json": "f4a6c02ff29505498270c44051b66d5cb1140fcfb5ed230e0cdc102b980c90bb"
+  },
+  "go": "go version go1.27.5 windows/amd64",
+  "python": "3.12.10",
+  "round": 2
+}

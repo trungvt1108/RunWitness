@@ -1,0 +1,34 @@
+{
+  "conditional_vs_projection": {
+    "abstain/abstain": 120,
+    "abstain/negative": 20,
+    "abstain/positive": 80,
+    "negative/negative": 60,
+    "positive/abstain": 21,
+    "positive/negative": 19,
+    "positive/positive": 160
+  },
+  "conditional_vs_forensic": {
+    "abstain/abstain": 141,
+    "abstain/negative": 39,
+    "abstain/positive": 240,
+    "negative/negative": 60
+  },
+  "conditional_vs_actual_main": {
+    "False/abstain": 60,
+    "False/negative": 80,
+    "False/positive": 20,
+    "True/abstain": 81,
+    "True/negative": 19,
+    "True/positive": 220
+  },
+  "disagreement_families": {
+    "cleanup_failure": 20,
+    "different_revision": 20,
+    "duplicate_label": 20,
+    "mutable_main": 20,
+    "outside_window": 20,
+    "repeated_reference": 20,
+    "sibling_path": 20
+  }
+}

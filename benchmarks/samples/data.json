@@ -1,0 +1,131 @@
+{
+  "repo": "example/project",
+  "runs": [
+    {
+      "id": 82589149,
+      "workflow": ".github/workflows/build.yml",
+      "created": "2025-09-30T18:09:09Z",
+      "yaml": "on: workflow_dispatch\njobs:\n  compile:\n    runs-on: windows-latest\n    steps:\n      - run: echo ready\n      - run: echo ready\n      - run: echo ready\n      - uses: trial/check@stable\n        if: ${{ vars.RUN_TASK != 'no' }}\n  smoke:\n    runs-on: windows-latest\n    steps:\n      - uses: lab/check@main\n      - run: echo ready\n  unit:\n    runs-on: macos-latest\n    steps:\n      - run: echo ready\n      - uses: lab/check@main\n      - run: echo ready\n",
+      "attempts": 1,
+      "history": [
+        {
+          "number": 1,
+          "expected_jobs": 3,
+          "jobs": [
+            {
+              "id": 1519013339,
+              "name": "smoke",
+              "conclusion": "failure",
+              "steps": [
+                {
+                  "number": 1,
+                  "name": "Set up job",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:10:23Z",
+                  "end": "2025-09-30T18:10:43Z"
+                },
+                {
+                  "number": 2,
+                  "name": "Run lab/check@main",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:10:44Z",
+                  "end": "2025-09-30T18:11:49Z"
+                },
+                {
+                  "number": 3,
+                  "name": "Run echo ready",
+                  "conclusion": "failure",
+                  "start": "2025-09-30T18:11:56Z",
+                  "end": "2025-09-30T18:13:23Z"
+                }
+              ],
+              "log_status": "ok",
+              "log": "2025-09-30T18:10:23Z Current runner version: '2.321.0'\r\n2025-09-30T18:10:25Z Download action repository 'lab/check@main' (SHA:869be63b9a4c6f8b18c0f4fd6b2fc50268e0562e)\r\n2025-09-30T18:10:45Z ##[group]Run lab/check@main\r\n2025-09-30T18:10:46Z ##[endgroup]\r\n2025-09-30T18:11:57Z ##[group]Run echo ready\r\n2025-09-30T18:11:58Z ##[endgroup]\r\n2025-09-30T18:11:59Z text ready\r\n"
+            },
+            {
+              "id": 5331153479,
+              "name": "unit",
+              "conclusion": "failure",
+              "steps": [
+                {
+                  "number": 1,
+                  "name": "Set up job",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:10:42Z",
+                  "end": "2025-09-30T18:11:02Z"
+                },
+                {
+                  "number": 2,
+                  "name": "Run echo ready",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:11:03Z",
+                  "end": "2025-09-30T18:11:24Z"
+                },
+                {
+                  "number": 3,
+                  "name": "Run lab/check@main",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:11:27Z",
+                  "end": "2025-09-30T18:12:12Z"
+                },
+                {
+                  "number": 4,
+                  "name": "Run echo ready",
+                  "conclusion": "failure",
+                  "start": "2025-09-30T18:12:17Z",
+                  "end": "2025-09-30T18:12:50Z"
+                }
+              ],
+              "log_status": "ok",
+              "log": "2025-09-30T18:10:42.123456789Z Current runner version: '2.321.0'\r\n2025-09-30T18:10:44.123456789Z Download action repository 'lab/check@main' (SHA:869be63b9a4c6f8b18c0f4fd6b2fc50268e0562e)\r\n2025-09-30T18:11:04.123456789Z ##[group]Run echo ready\r\n2025-09-30T18:11:05.123456789Z ##[endgroup]\r\n2025-09-30T18:11:06.123456789Z text ready\r\n2025-09-30T18:11:28.123456789Z ##[group]Run lab/check@main\r\n2025-09-30T18:11:29.123456789Z ##[endgroup]\r\n2025-09-30T18:12:18.123456789Z ##[group]Run echo ready\r\n2025-09-30T18:12:19.123456789Z ##[endgroup]\r\n2025-09-30T18:12:20.123456789Z text ready\r\n"
+            },
+            {
+              "id": 3739019182,
+              "name": "compile",
+              "conclusion": "failure",
+              "steps": [
+                {
+                  "number": 1,
+                  "name": "Set up job",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:10:15Z",
+                  "end": "2025-09-30T18:10:35Z"
+                },
+                {
+                  "number": 2,
+                  "name": "Run echo ready",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:10:36Z",
+                  "end": "2025-09-30T18:11:39Z"
+                },
+                {
+                  "number": 3,
+                  "name": "Run echo ready",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:11:41Z",
+                  "end": "2025-09-30T18:12:27Z"
+                },
+                {
+                  "number": 4,
+                  "name": "Run echo ready",
+                  "conclusion": "success",
+                  "start": "2025-09-30T18:12:33Z",
+                  "end": "2025-09-30T18:13:07Z"
+                },
+                {
+                  "number": 5,
+                  "name": "Run trial/check@stable",
+                  "conclusion": "failure",
+                  "start": "2025-09-30T18:13:15Z",
+                  "end": "2025-09-30T18:14:26Z"
+                }
+              ],
+              "log_status": "ok",
+              "log": "2025-09-30T18:10:15.123456789Z Current runner version: '2.321.0'\r\n2025-09-30T18:10:17.123456789Z Download action repository 'trial/check@stable' (SHA:9250a5e6d26351fd7d8d6c92e8861caeacc130ac)\r\n2025-09-30T18:10:37.123456789Z ##[group]Run echo ready\r\n2025-09-30T18:10:38.123456789Z ##[endgroup]\r\n2025-09-30T18:10:39.123456789Z text ready\r\n2025-09-30T18:11:42.123456789Z ##[group]Run echo ready\r\n2025-09-30T18:11:43.123456789Z ##[endgroup]\r\n2025-09-30T18:11:44.123456789Z text ready\r\n2025-09-30T18:12:34.123456789Z ##[group]Run echo ready\r\n2025-09-30T18:12:35.123456789Z ##[endgroup]\r\n2025-09-30T18:12:36.123456789Z text ready\r\n2025-09-30T18:13:16.123456789Z ##[group]Run trial/check@stable\r\n2025-09-30T18:13:17.123456789Z ##[endgroup]\r\n"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

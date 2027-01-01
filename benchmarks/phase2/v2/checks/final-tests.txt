@@ -1,0 +1,16 @@
+﻿ok  	github.com/trungvt1108/RunWitness/benchmarks/perf	1.523s
+?   	github.com/trungvt1108/RunWitness/cmd/runwitness	[no test files]
+ok  	github.com/trungvt1108/RunWitness/incidents	0.589s
+ok  	github.com/trungvt1108/RunWitness/internal/analysis	0.862s
+ok  	github.com/trungvt1108/RunWitness/internal/bundle	3.198s
+ok  	github.com/trungvt1108/RunWitness/internal/cli	2.922s
+ok  	github.com/trungvt1108/RunWitness/internal/collector	0.712s
+ok  	github.com/trungvt1108/RunWitness/internal/model	0.596s
+ok  	github.com/trungvt1108/RunWitness/internal/parser	0.727s
+?   	github.com/trungvt1108/RunWitness/internal/reporting	[no test files]
+ok  	github.com/trungvt1108/RunWitness/lab	2.659s
+?   	github.com/trungvt1108/RunWitness/lab/observations	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/checkdocs	[no test files]
+?   	github.com/trungvt1108/RunWitness/scripts/release	[no test files]
+ok  	github.com/trungvt1108/RunWitness/tests/integration	4.061s
+ok  	github.com/trungvt1108/RunWitness/tests/pilot	0.478s

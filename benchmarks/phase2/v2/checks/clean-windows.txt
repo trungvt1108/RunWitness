@@ -1,0 +1,2 @@
+﻿self-consistent · 89da35ccf0db497319db5564494b391e01008813e287e94c84cec4908caa59ee · CONFLICTING
+Use --strict --digest with a hash retained independently of this directory.
