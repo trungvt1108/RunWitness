@@ -110,14 +110,14 @@ These are bounded experimental results, not real-world prevalence or authenticat
 
 The [comparison](docs/research/final-competitor-comparison.md) runs pinned real CLIs from github/audit-actions-workflow-runs, step-security/trivy-compromise-scanner and JulietSecurity/abom on explicit tasks. RunWitness contributes a historical investigation queue, visible gaps and reproducible offline evidence. Different task and input contracts prevent a single speed or runtime-accuracy ranking. No world-first claim is made.
 
-[Reproduce the benchmarks](benchmarks/product/README.md) from the supplied synthetic cases, source-only oracle, closed prediction streams and normalized authorized-lab evidence. Phase1–4 reports remain historical: old authenticated gates are not relabeled PASS. Public copies redact local host metadata with [explicit original/public digests](docs/release/publication-transformations.json); the [publication audit](docs/release/publication-audit.md) explains that boundary. A sanitized reproduction archive accompanies the release.
+[Reproduce the benchmarks](benchmarks/product/README.md) from the supplied synthetic cases, source-only oracle, closed prediction streams and normalized authorized-lab evidence. Phase1ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“4 reports remain historical: old authenticated gates are not relabeled PASS. Public copies redact local host metadata with [explicit original/public digests](docs/release/publication-transformations.json); the [publication audit](docs/release/publication-audit.md) explains that boundary. A sanitized reproduction archive accompanies the release.
 
 ## Known limitations
 
 - Authenticated execution remains **NOT DEMONSTRATED**; lead metrics do not establish actual historical code execution.
 - Source-stage recall is **240/252**: missing setup can preserve a candidate while losing stage attribution.
 - Evaluation organizational independence is **partial**. No external audit or human analyst usability trial is claimed.
-- The acceptance build's macOS and ARM64 artifacts were **cross-compiled only**. Any subsequent native validation is documented separately with its actual hosted run.
+- The acceptance build's macOS/ARM64 targets were initially cross-compiled only. [Publication CI](https://github.com/trungvt1108/RunWitness/actions/runs/53144151771) subsequently passed native tests and offline CLI verification on all five targets, with matching release binary digests. This does not validate every OS/hardware configuration.
 - Deleted history, expired logs, hostile plaintext, shared timestamps and nested dependencies can leave gaps. Scoped exclusion is not a universal SAFE/CLEAN verdict.
 - Secret access, exfiltration, payload success and a trustworthy runner are not established by a report.
 

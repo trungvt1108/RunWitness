@@ -2,7 +2,7 @@
 
 Obtain RunWitness0.1.0-beta.1 executables and SHA256SUMS from the [public prerelease](https://github.com/trungvt1108/RunWitness/releases/tag/v0.1.0-beta.1). Binaries are unsigned. Compare the checksum file itself with an independently conveyed digest before trusting its contents. The [publication report](PUBLIC-RELEASE-REPORT.vi.md) records actual release/CI/download validation separately from the earlier local acceptance.
 
-Windows amd64 and Linux amd64 receive native runtime and installation checks. Linux arm64, macOS amd64 and macOS arm64 are cross-compiled only; native runtime remains unverified.
+Windows/Linux amd64 have actual public downloaded-artifact installation checks. Hosted publication CI also passed native Linux arm64 and macOS amd64/arm64 tests and offline CLI verification, with byte-identical release binary digests. The original local acceptance only cross-compiled those three targets; both observations are preserved in the publication report.
 
 On Linux, from the binary directory:
 

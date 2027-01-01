@@ -1,0 +1,244 @@
+{
+  "status": "PASS",
+  "repository": "https://github.com/trungvt1108/RunWitness",
+  "release": "https://github.com/trungvt1108/RunWitness/releases/tag/v0.1.0-beta.1",
+  "release_id": 506501034,
+  "tag": "v0.1.0-beta.1",
+  "release_commit": "a8b211186393daed71f2086b09de2adca30f0922",
+  "prerelease": true,
+  "authenticated_execution": "NOT DEMONSTRATED",
+  "unauthenticated_downloads": 11,
+  "assets": [
+    {
+      "name": "LICENSE",
+      "bytes": 1080,
+      "sha256": "9a3ea897d620cbc31981879966be0796e19aa6265174bbe6f125abde5dca8c3b",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/LICENSE"
+    },
+    {
+      "name": "RELEASE-IDENTITY.json",
+      "bytes": 1921,
+      "sha256": "aadaad7b2f8de6ced3ef8fc3038daae0869d879889023d78e55dd30bac8f9c3a",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/RELEASE-IDENTITY.json"
+    },
+    {
+      "name": "RunWitness-0.1.0-beta.1-research.zip",
+      "bytes": 48622160,
+      "sha256": "ff56a6167f32510a40ab79f5f110ea7c08420bd297a9c09dc513afe0ebe40e08",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/RunWitness-0.1.0-beta.1-research.zip"
+    },
+    {
+      "name": "runwitness-darwin-amd64",
+      "bytes": 15319776,
+      "sha256": "89eb8c3d96b49377e327b44508b48ee1f03c1ed7f24d031830bf0c2ea4401654",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/runwitness-darwin-amd64"
+    },
+    {
+      "name": "runwitness-darwin-arm64",
+      "bytes": 14267778,
+      "sha256": "aabe6514f27b9bcb232fdf62f02ae567d5949904ca197cd77e747bc4f08d0a7a",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/runwitness-darwin-arm64"
+    },
+    {
+      "name": "runwitness-linux-amd64",
+      "bytes": 14986605,
+      "sha256": "b07dad5038d52085a203815f93909117487a8a7d139d99774f7ed6cbf8ce02e9",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/runwitness-linux-amd64"
+    },
+    {
+      "name": "runwitness-linux-arm64",
+      "bytes": 13890016,
+      "sha256": "0c39d883b63f1fc6f44904d8c5f5cb3006e5b5d8a21ede8995b859a1f1ce1d48",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/runwitness-linux-arm64"
+    },
+    {
+      "name": "runwitness-windows-amd64.exe",
+      "bytes": 15211520,
+      "sha256": "35cf746f0c7c3bfadbba5eee3d8b0381a2859d17086537e53f0e95c0272782c6",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/runwitness-windows-amd64.exe"
+    },
+    {
+      "name": "sbom.cdx.json",
+      "bytes": 430,
+      "sha256": "72d60dda3ec69a94f0ee067afd2793e99e9f20153663dd14b1342a9ed604516c",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/sbom.cdx.json"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 888,
+      "sha256": "ace9a2e67bf392faa815a8a3f9cf53b40ade91c10b62fb08c66dea1c922bf264",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/SHA256SUMS"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 15103,
+      "sha256": "adeb6cb73d144962ebe7a6e8988bd1146d661e0f46093cc11d06c73e515b9686",
+      "public_unauthenticated_download": "PASS",
+      "url": "https://github.com/trungvt1108/RunWitness/releases/download/v0.1.0-beta.1/THIRD-PARTY-NOTICES.txt"
+    }
+  ],
+  "windows_installation": "PASS",
+  "linux_installation": "PASS",
+  "commands": [
+    {
+      "command": [
+        "runwitness.exe",
+        "version"
+      ],
+      "code": 0,
+      "stdout_sha256": "8c483bddffcbccbd0f0d78bb101adf0a01dbd8df76b4c5b8360e7d0ec2eaf8a5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "doctor",
+        "--offline"
+      ],
+      "code": 0,
+      "stdout_sha256": "6a5a7347156930694916734f874777657b02d1ca1c8da4678c145cf60702fb55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "demo",
+        "--offline",
+        "--output",
+        "case"
+      ],
+      "code": 0,
+      "stdout_sha256": "ea48db3b60f625a8294f960deaa6b6a7521bec257e4d095afc5e9ced36eaa9d7",
+      "stderr_sha256": "61d52f4a2e4b4a2c787c27d5844f1f49dd6d0a9ed86bfe389f9664e91514628e"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "report",
+        "case",
+        "--json"
+      ],
+      "code": 0,
+      "stdout_sha256": "9cf9882213a3d06355e75fa790d0c76da71b49bbb441526ea6ef91c2db13bad8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "triage",
+        "case"
+      ],
+      "code": 0,
+      "stdout_sha256": "d22099d5b1536547f990aefa79afd08a32ac4bee3b2aed73bee89750c5e14149",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "explain",
+        "L-3279794756b2c7193caf",
+        "--bundle",
+        "case"
+      ],
+      "code": 0,
+      "stdout_sha256": "f67c6e3f8266d4c036316ec5974f958da4440327524a35ea34167fd08a58bba3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "coverage",
+        "case"
+      ],
+      "code": 0,
+      "stdout_sha256": "220f68cbacbea1d2ca91431557ab5a47cac2789f7054b37c58bf270da2cbf7d2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "gaps",
+        "case"
+      ],
+      "code": 0,
+      "stdout_sha256": "b297cb251047517693a503998406d87ff8233b1f6846889bfa36acee09dd7e2e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "verify",
+        "case",
+        "--strict",
+        "--digest",
+        "2190a487ef29ff99f0501ce70a2494d9e3781ed126e60ff6d96211a65b946436"
+      ],
+      "code": 0,
+      "stdout_sha256": "012e0eb8b07b8104eb4e3eac24ec439d345a111b51dec71bbf4fb498545bd22c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "runwitness.exe",
+        "verify",
+        "case",
+        "--strict",
+        "--digest",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "code": 4,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "4889b129939fb4d4e292c66b2ee429a7b53e83b803072fa1805cf2d107a7e9e6"
+    },
+    {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "-v",
+        "artifacts:ro",
+        "golang:1.27.5-bookworm",
+        "sh",
+        "-c",
+        "set -eu; cp /artifacts/runwitness-linux-amd64 /tmp/runwitness; chmod +x /tmp/runwitness; cd /tmp; ./runwitness doctor --offline; ./runwitness demo --offline --output case; ./runwitness triage case; digest=$(sha256sum case/manifest.json | cut -d \" \" -f 1); ./runwitness verify case --strict --digest \"$digest\""
+      ],
+      "code": 0,
+      "stdout_sha256": "3614ef2114ec99e8aafedbf50dc77136d90b87aa8307c88bd5a1ce097e251ef2",
+      "stderr_sha256": "61d52f4a2e4b4a2c787c27d5844f1f49dd6d0a9ed86bfe389f9664e91514628e"
+    }
+  ],
+  "public_urls": {
+    "repository": {
+      "url": "https://github.com/trungvt1108/RunWitness",
+      "status": 200,
+      "sha256": "b1579c2cd0ab3b8e201c288e4ed05360bb5c357f9f8be1d63a78f4485077dd6d"
+    },
+    "release": {
+      "url": "https://github.com/trungvt1108/RunWitness/releases/tag/v0.1.0-beta.1",
+      "status": 200,
+      "sha256": "d32f0c80ac9b67ce26d8a67d5c45a10787b302be9fdbea1ced2fe997f67d2f07"
+    },
+    "README": {
+      "url": "https://raw.githubusercontent.com/trungvt1108/RunWitness/main/README.md",
+      "status": 200,
+      "sha256": "b26848c3c2a3e1fc8a77ee964fc824b8f643e201bcb0a6e5c2b23913720490ee"
+    },
+    "GIF": {
+      "url": "https://raw.githubusercontent.com/trungvt1108/RunWitness/main/docs/media/product.gif",
+      "status": 200,
+      "sha256": "d47664631977849802a044ea9da951b5d0fe9b3a5dbeae6a51810d044239079d"
+    }
+  }
+}
